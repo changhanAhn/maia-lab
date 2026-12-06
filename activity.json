@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T11:31:09+09:00",
-  "content_updated_at": "2026-11-27T11:14:41+09:00",
-  "source_revision": "2d6bc410a6cc7f4c7a6582d54e8f3c59d3afd340",
+  "generated_at": "2026-12-06T19:47:40+09:00",
+  "content_updated_at": "2026-12-06T19:47:40+09:00",
+  "source_revision": "9c8bafcfdabcf3ca6933618752d058a84617243e",
   "cards": [
     {
       "id": "inline",
@@ -14,10 +14,10 @@
         "在线检测引擎"
       ],
       "now": [
-        "심사 중",
-        "In review",
-        "査読中",
-        "审稿中"
+        "수정 중",
+        "Revising",
+        "修正中",
+        "修改中"
       ],
       "last": [
         "투고",
@@ -26,14 +26,14 @@
         "投稿"
       ],
       "next": [
-        "심사 결과·수정 요청 확인",
-        "Review decision or revision request",
-        "査読結果・修正依頼の確認",
-        "查看审稿结果或修改要求"
+        "재투고 원고·응답서 작성",
+        "Resubmission manuscript and responses",
+        "再投稿原稿・回答書の作成",
+        "撰写重投稿件与答复"
       ],
       "href": "record.html#inline",
       "date": "2026-10-15",
-      "fingerprint": "1fac3c8564b68bfb"
+      "fingerprint": "f0bfe690cfe0c559"
     },
     {
       "id": "repeat",
@@ -377,19 +377,19 @@
       "fingerprint": "004cd3eee3f0e003"
     },
     {
-      "id": "research-C-3",
-      "group": "research",
+      "id": "dc800v",
+      "group": "papers",
       "name": [
-        "직류 배전 단락전류 계산 검증 · 48 V 축소 시험대",
-        "DC short-circuit current check · 48 V scaled testbed",
-        "直流配電の短絡電流計算の検証・48 V縮小試験台",
-        "直流配电短路电流计算验证 · 48 V缩比试验台"
+        "800 V 직류 배전 단락전류 계산 검증",
+        "Short-circuit calculation check for 800 V DC distribution",
+        "800 V直流配電の短絡電流計算の検証",
+        "800 V直流配电短路电流计算验证"
       ],
       "now": [
-        "설계",
-        "Design",
-        "設計",
-        "设计"
+        "투고",
+        "Submitted",
+        "投稿",
+        "投稿"
       ],
       "last": [
         "단계 기록 확인",
@@ -398,14 +398,45 @@
         "已有阶段记录，暂无里程碑日期"
       ],
       "next": [
-        "시험대 부품 입고·1단계 실측",
-        "Testbed parts and stage-1 measurement",
-        "試験台部品の入荷・第1段階実測",
-        "试验台部件到货与第一阶段实测"
+        "편집부 접수·심사 배정 확인",
+        "Editorial intake and reviewer assignment",
+        "編集部の受付・査読割当の確認",
+        "核实编辑部受理与审稿分配"
+      ],
+      "href": "record.html#dc800v",
+      "date": "",
+      "fingerprint": "286445ce0adc81b0"
+    },
+    {
+      "id": "research-C-6",
+      "group": "research",
+      "name": [
+        "전력계통 안정화 설비 대수 타당성 분석 · 전압표 기반",
+        "Grid-stabilisation equipment sizing · voltage-table analysis",
+        "電力系統安定化設備の台数妥当性分析・電圧表ベース",
+        "电网稳定设备台数可行性分析 · 基于电压表"
+      ],
+      "now": [
+        "진행 중",
+        "In progress",
+        "進行中",
+        "进行中"
+      ],
+      "last": [
+        "단계 기록 확인",
+        "Stage recorded; no dated milestone",
+        "段階記録あり・日付なし",
+        "已有阶段记录，暂无里程碑日期"
+      ],
+      "next": [
+        "확증 계산 정리·논문 투고",
+        "Confirmatory runs and paper submission",
+        "確証計算の整理・論文投稿",
+        "整理验证计算并投稿论文"
       ],
       "href": "research-energy.html",
       "date": "",
-      "fingerprint": "751468a1774f2041"
+      "fingerprint": "c3e644078e100433"
     },
     {
       "id": "research-C-4",
@@ -535,16 +566,16 @@
       "id": "research-E-2",
       "group": "research",
       "name": [
-        "중진공 재직자 로봇 PLC 교육 11.19",
-        "KOSME robot PLC course for workers, 19 Nov",
-        "中小企業振興公団 在職者ロボットPLC研修 11.19",
-        "中小企业振兴公团 在职人员机器人PLC培训 11.19"
+        "중진공 재직자 로봇 PLC 교육",
+        "KOSME robot PLC course for workers",
+        "中小企業振興公団 在職者ロボットPLC研修",
+        "中小企业振兴公团 在职人员机器人PLC培训"
       ],
       "now": [
-        "예정",
-        "Scheduled",
-        "予定",
-        "计划中"
+        "교육 실시",
+        "Course held",
+        "研修実施",
+        "已开课"
       ],
       "last": [
         "단계 기록 확인",
@@ -560,7 +591,38 @@
       ],
       "href": "research-education.html",
       "date": "",
-      "fingerprint": "b5211d2b324b8b76"
+      "fingerprint": "b7800915c8ca3116"
+    },
+    {
+      "id": "research-E-6",
+      "group": "research",
+      "name": [
+        "코인셀 공정 시스템 구축 기술지원 · 영남공업고등학교",
+        "Coin-cell process system support · Yeungnam Technical High School",
+        "コインセル工程システム構築の技術支援・嶺南工業高校",
+        "纽扣电池工艺系统建设技术支持 · 岭南工业高中"
+      ],
+      "now": [
+        "예정",
+        "Scheduled",
+        "予定",
+        "计划中"
+      ],
+      "last": [
+        "단계 기록 확인",
+        "Stage recorded; no dated milestone",
+        "段階記録あり・日付なし",
+        "已有阶段记录，暂无里程碑日期"
+      ],
+      "next": [
+        "12/7 납품 현장 기술지원(하이로젠)",
+        "On-site support at delivery, 7 Dec (with Hirogen)",
+        "12/7 納品現場での技術支援(ハイロジェン)",
+        "12/7 交付现场技术支持(与Hirogen合作)"
+      ],
+      "href": "research-education.html",
+      "date": "",
+      "fingerprint": "e9ddc0a32a008169"
     },
     {
       "id": "research-E-3",
@@ -584,14 +646,14 @@
         "获奖"
       ],
       "next": [
-        "다음 실험·검증",
-        "Next experiment or check",
-        "次の実験・検証",
-        "下一项实验或验证"
+        "12/11 전국 본선 발표·시연",
+        "National final presentation and demo, 11 Dec",
+        "12/11 全国本選の発表・実演",
+        "12/11 全国决赛展示与演示"
       ],
       "href": "research-education.html",
       "date": "2026-10-27",
-      "fingerprint": "9e99cc6ef5a86c29"
+      "fingerprint": "6a3403f3382e7562"
     },
     {
       "id": "research-E-5",
@@ -671,20 +733,20 @@
         "启动"
       ],
       "last": [
-        "전력계통 안정화 설비 사업 · 수요 분야 · 11/25 착수회의",
-        "Grid-stabilisation equipment project · demand analysis · kickoff 25 Nov",
-        "電力系統安定化設備事業・需要分野・11/25 キックオフ会議",
-        "电网稳定化设备项目·需求领域·11/25 启动会议"
+        "전압표 기반 설비 대수 타당성 분석",
+        "Voltage-table sizing analysis",
+        "電圧表ベースの設備台数妥当性分析",
+        "基于电压表的设备台数可行性分析"
       ],
       "next": [
-        "수요 분석 수행",
-        "Demand analysis under way",
-        "需要分析の実施",
-        "开展需求分析"
+        "분석 결과 보고",
+        "Report of analysis results",
+        "分析結果の報告",
+        "提交分析结果报告"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2",
-      "date": "2026-11-25",
-      "fingerprint": "5705f58c01f2e2b3"
+      "date": "2026-12-06",
+      "fingerprint": "271e12797805e118"
     },
     {
       "id": "KETEP-PLANNING2027",
@@ -888,20 +950,20 @@
         "准备中"
       ],
       "last": [
-        "배전망 운전가능영역 · 연구계획서 작성",
-        "distribution-grid operating envelope · drafting",
-        "配電網の運転可能領域 · 研究計画書作成中",
-        "配电网可运行域 · 撰写研究计划书"
+        "연구책임자 제출 완료",
+        "Submitted by the principal investigator",
+        "研究責任者の提出完了",
+        "项目负责人已提交"
       ],
       "next": [
-        "연구계획서 작성·검토",
-        "Draft and check research plan",
-        "研究計画の作成・確認",
-        "撰写并检查研究计划"
+        "12/8 기관 제출",
+        "Institutional submission, 8 Dec",
+        "12/8 機関提出",
+        "12/8 机构提交"
       ],
       "href": "grants.html#NRF2027",
-      "date": "",
-      "fingerprint": "cfebeb3872267e83"
+      "date": "2026-12-03",
+      "fingerprint": "7bd8255194db9f3c"
     },
     {
       "id": "DGTP-PLANSUPPORT",
@@ -995,6 +1057,37 @@
       "href": "grants.html#PTP-DIGITAL2027",
       "date": "",
       "fingerprint": "2057fd471109dd49"
+    },
+    {
+      "id": "LGES-BIC2027",
+      "group": "grants",
+      "name": [
+        "LG에너지솔루션 BIC-K",
+        "LG Energy Solution BIC-K",
+        "LGエナジーソリューション BIC-K",
+        "LG新能源 BIC-K"
+      ],
+      "now": [
+        "준비",
+        "Preparing",
+        "準備中",
+        "准备中"
+      ],
+      "last": [
+        "제안 주제·입력 초안 작성",
+        "Topic and form draft prepared",
+        "提案テーマ・入力草稿の作成",
+        "已拟定提案主题与填报草稿"
+      ],
+      "next": [
+        "12/8 제안서 제출",
+        "Proposal submission, 8 Dec",
+        "12/8 提案書提出",
+        "12/8 提交提案书"
+      ],
+      "href": "grants.html#LGES-BIC2027",
+      "date": "2026-12-03",
+      "fingerprint": "f6186e16723e7a2f"
     },
     {
       "id": "SAMSUNG_STF_2027",
@@ -1651,7 +1744,7 @@
   "events": [
     {
       "id": "KDI-PREEVAL2026-2",
-      "date": "2026-11-25",
+      "date": "2026-12-06",
       "name": [
         "KDI 예타·사업계획 적정성 검토 외부연구진",
         "KDI feasibility and project-plan review team",
@@ -1659,12 +1752,46 @@
         "KDI 预可研与项目计划适当性审查外部研究人员"
       ],
       "text": [
-        "전력계통 안정화 설비 사업 · 수요 분야 · 11/25 착수회의",
-        "Grid-stabilisation equipment project · demand analysis · kickoff 25 Nov",
-        "電力系統安定化設備事業・需要分野・11/25 キックオフ会議",
-        "电网稳定化设备项目·需求领域·11/25 启动会议"
+        "전압표 기반 설비 대수 타당성 분석",
+        "Voltage-table sizing analysis",
+        "電圧表ベースの設備台数妥当性分析",
+        "基于电压表的设备台数可行性分析"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2"
+    },
+    {
+      "id": "NRF2027",
+      "date": "2026-12-03",
+      "name": [
+        "NRF 2027 개인기초연구",
+        "NRF 2027 basic research",
+        "NRF 2027 個人基礎研究",
+        "NRF 2027 个人基础研究"
+      ],
+      "text": [
+        "연구책임자 제출 완료",
+        "Submitted by the principal investigator",
+        "研究責任者の提出完了",
+        "项目负责人已提交"
+      ],
+      "href": "grants.html#NRF2027"
+    },
+    {
+      "id": "LGES-BIC2027",
+      "date": "2026-12-03",
+      "name": [
+        "LG에너지솔루션 BIC-K",
+        "LG Energy Solution BIC-K",
+        "LGエナジーソリューション BIC-K",
+        "LG新能源 BIC-K"
+      ],
+      "text": [
+        "제안 주제·입력 초안 작성",
+        "Topic and form draft prepared",
+        "提案テーマ・入力草稿の作成",
+        "已拟定提案主题与填报草稿"
+      ],
+      "href": "grants.html#LGES-BIC2027"
     },
     {
       "id": "maia-index",
@@ -2076,29 +2203,18 @@
     }
   ],
   "focus": [
-    "AMAZON-ARA-FALL2026",
+    "dc800v",
     "KDI-PREEVAL2026-2",
-    "repeat",
-    "research-D-0",
+    "NRF2027",
+    "research-E-6",
     "ANTHROPIC-AIS2026"
   ],
-  "content_hash": "1d2168925a893f65",
+  "content_hash": "56d0c86f6943b937",
   "work": {
-    "collected_at": "2026-11-27T11:31:09+09:00",
+    "collected_at": "2026-12-06T19:47:40+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
-      {
-        "id": "dcfault",
-        "name": [
-          "직류 단락전류 검증",
-          "DC short-circuit check",
-          "直流短絡電流の検証",
-          "直流短路电流验证"
-        ],
-        "pending": 0,
-        "last_at": "2026-11-27T11:23:19+09:00"
-      },
       {
         "id": "web",
         "name": [
@@ -2108,18 +2224,18 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-11-27T11:22:43+09:00"
+        "last_at": "2026-12-06T19:47:25+09:00"
       },
       {
-        "id": "runtime",
+        "id": "dcfault",
         "name": [
-          "검사·계측 런타임",
-          "Inspection and measurement runtime",
-          "検査・計測ランタイム",
-          "检测与测量运行环境"
+          "직류 단락전류 검증",
+          "DC short-circuit check",
+          "直流短絡電流の検証",
+          "直流短路电流验证"
         ],
         "pending": 0,
-        "last_at": "2026-11-27T11:15:12+09:00"
+        "last_at": "2026-12-06T18:39:16+09:00"
       },
       {
         "id": "grants",
@@ -2130,80 +2246,247 @@
           "政府与民间项目申请"
         ],
         "pending": 0,
-        "last_at": "2026-11-27T11:11:52+09:00"
+        "last_at": "2026-12-04T18:22:47+09:00"
       },
       {
-        "id": "energy",
+        "id": "inline",
         "name": [
-          "에너지 관리",
-          "Energy management",
-          "エネルギー管理",
-          "能源管理"
+          "인라인 비전검사",
+          "Inline vision inspection",
+          "インライン検査",
+          "在线视觉检测"
         ],
         "pending": 0,
-        "last_at": "2026-11-20T10:07:21+09:00"
+        "last_at": "2026-12-04T12:02:32+09:00"
       },
       {
-        "id": "maia",
+        "id": "runtime",
         "name": [
-          "AI 업무분담 연구",
-          "AI task-allocation research",
-          "AI作業分担研究",
-          "AI任务分配研究"
+          "검사·계측 런타임",
+          "Inspection and measurement runtime",
+          "検査・計測ランタイム",
+          "检测与测量运行环境"
         ],
         "pending": 0,
-        "last_at": "2026-11-17T23:43:30+09:00"
-      },
-      {
-        "id": "repeat",
-        "name": [
-          "반복 비전검사",
-          "Repeat vision inspection",
-          "反復ビジョン検査",
-          "重复视觉检测"
-        ],
-        "pending": 0,
-        "last_at": "2026-11-13T18:03:54+09:00"
-      },
-      {
-        "id": "ladder",
-        "name": [
-          "래더 적합성 검증",
-          "Ladder conformance",
-          "ラダー適合性検証",
-          "梯形图符合性验证"
-        ],
-        "pending": 0,
-        "last_at": "2026-11-13T18:03:54+09:00"
-      },
-      {
-        "id": "hari",
-        "name": [
-          "AI 관문·판정 도구",
-          "AI gate and decision tools",
-          "AIゲート・判定ツール",
-          "AI门控与判定工具"
-        ],
-        "pending": 0,
-        "last_at": "2026-11-13T18:03:54+09:00"
-      },
-      {
-        "id": "cellcontract",
-        "name": [
-          "로봇–PLC 계약 판정",
-          "Robot–PLC contract oracle",
-          "ロボット–PLC契約判定",
-          "机器人–PLC契约判定"
-        ],
-        "pending": 0,
-        "last_at": "2026-11-13T18:03:54+09:00"
+        "last_at": "2026-12-01T15:09:37+09:00"
       }
     ],
     "entries": [
       {
-        "id": "42d2833662fb7f5d",
-        "at": "2026-11-27T11:23:19+09:00",
+        "id": "722006b3708e998f",
+        "at": "2026-12-06T19:47:25+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "6c0fdc9fb556ef44",
+        "at": "2026-12-06T19:16:37+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 10
+      },
+      {
+        "id": "82543689e71c951f",
+        "at": "2026-12-06T18:41:25+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "9d1999ea4a5ec92e",
+        "at": "2026-12-06T18:39:16+09:00",
         "topic": "dcfault",
+        "kinds": [
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "62792a6db5f7ff23",
+        "at": "2026-12-06T18:39:16+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 4
+      },
+      {
+        "id": "17d77a2f8798ae02",
+        "at": "2026-12-04T18:22:47+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 4
+      },
+      {
+        "id": "914e40758459414f",
+        "at": "2026-12-04T16:58:53+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "a67416ca9cae59c8",
+        "at": "2026-12-04T15:02:44+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "c1d19c05a3390732",
+        "at": "2026-12-04T13:24:04+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "972377bde311147f",
+        "at": "2026-12-04T13:02:52+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "33a853e990897654",
+        "at": "2026-12-04T12:29:39+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 1
+      },
+      {
+        "id": "d8bc283cfce3b1bf",
+        "at": "2026-12-04T12:02:32+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "e2c5b7a1817dda1a",
+        "at": "2026-12-04T11:44:29+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "a3acd01d093f5855",
+        "at": "2026-12-04T10:42:12+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "373f90cc234230b2",
+        "at": "2026-12-04T10:20:57+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "b4986314e5411723",
+        "at": "2026-12-04T09:42:03+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 1
+      },
+      {
+        "id": "1f2d387646de95f0",
+        "at": "2026-12-04T08:58:29+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "3ce97adbd9fa7a47",
+        "at": "2026-12-03T17:02:38+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "b2710c5b77fd5a44",
+        "at": "2026-12-03T13:02:03+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "a2ec83eff25fb849",
+        "at": "2026-12-03T09:04:22+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "44c90e0d6ea2fce3",
+        "at": "2026-12-02T17:07:06+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "6d6b6d5c6ecf0374",
+        "at": "2026-12-02T16:59:05+09:00",
+        "topic": "grants",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "0640ae70a2115aa7",
+        "at": "2026-12-02T16:49:54+09:00",
+        "topic": "grants",
         "kinds": [
           "code",
           "document"
@@ -2211,91 +2494,26 @@
         "files": 4
       },
       {
-        "id": "941332ea93de4f37",
-        "at": "2026-11-27T11:22:43+09:00",
-        "topic": "web",
+        "id": "eaf29f30b15431bd",
+        "at": "2026-12-02T16:19:50+09:00",
+        "topic": "grants",
         "kinds": [
-          "code"
-        ],
-        "files": 2
-      },
-      {
-        "id": "fb08113b66c853ff",
-        "at": "2026-11-27T11:20:02+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "code"
-        ],
-        "files": 2
-      },
-      {
-        "id": "ec1260351f5b5077",
-        "at": "2026-11-27T11:15:45+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "code",
-          "data",
           "document"
         ],
         "files": 5
       },
       {
-        "id": "3cebb44af731ee12",
-        "at": "2026-11-27T11:15:12+09:00",
-        "topic": "runtime",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "7f04d71f655080b0",
-        "at": "2026-11-27T11:11:52+09:00",
+        "id": "7fe87063120e2369",
+        "at": "2026-12-02T16:11:32+09:00",
         "topic": "grants",
         "kinds": [
           "document"
         ],
-        "files": 6
+        "files": 7
       },
       {
-        "id": "f2533c59facb5088",
-        "at": "2026-11-27T11:03:53+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "762c27d3e78a3bf6",
-        "at": "2026-11-26T22:52:53+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "bc48f1f1fb0b5025",
-        "at": "2026-11-26T22:50:45+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "a5141873aab40398",
-        "at": "2026-11-26T21:50:31+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "65c4da665bcb5ba3",
-        "at": "2026-11-26T17:51:40+09:00",
+        "id": "f46a7f804c71974d",
+        "at": "2026-12-02T15:48:47+09:00",
         "topic": "grants",
         "kinds": [
           "document"
@@ -2303,130 +2521,71 @@
         "files": 2
       },
       {
-        "id": "986f882b2bf2c2f9",
-        "at": "2026-11-26T16:57:56+09:00",
+        "id": "c1d9abccc4bc3088",
+        "at": "2026-12-02T15:33:48+09:00",
         "topic": "grants",
         "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "e84e39706d1c24b3",
-        "at": "2026-11-26T16:49:19+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
           "document"
         ],
         "files": 2
       },
       {
-        "id": "21089c8309f035eb",
-        "at": "2026-11-26T16:46:34+09:00",
+        "id": "138db62710aa65fb",
+        "at": "2026-12-02T15:30:06+09:00",
         "topic": "grants",
         "kinds": [
-          "code",
           "document"
         ],
         "files": 2
       },
       {
-        "id": "6a2d741c01b0255a",
-        "at": "2026-11-26T16:33:03+09:00",
+        "id": "98414ea6e14cec18",
+        "at": "2026-12-02T15:29:30+09:00",
         "topic": "grants",
         "kinds": [
-          "code",
           "document"
         ],
         "files": 2
       },
       {
-        "id": "93ad1e7e7eeb16da",
-        "at": "2026-11-26T16:25:55+09:00",
+        "id": "2719c87417ab2a66",
+        "at": "2026-12-02T15:25:18+09:00",
         "topic": "grants",
         "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 9
-      },
-      {
-        "id": "3fdceaf13c9d478e",
-        "at": "2026-11-26T16:08:49+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "0f04367fdcb60eb0",
-        "at": "2026-11-26T16:07:49+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "232425afbc329490",
-        "at": "2026-11-26T15:59:18+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
           "document"
         ],
         "files": 2
       },
       {
-        "id": "9058edbc0f8ff2ca",
-        "at": "2026-11-26T15:30:03+09:00",
+        "id": "90fa10fe82915884",
+        "at": "2026-12-02T15:23:51+09:00",
         "topic": "grants",
         "kinds": [
           "document"
         ],
-        "files": 1
+        "files": 2
       },
       {
-        "id": "b4b7e9863647c1ff",
-        "at": "2026-11-26T14:09:57+09:00",
+        "id": "cf042619a9e884a3",
+        "at": "2026-12-02T15:22:30+09:00",
         "topic": "grants",
         "kinds": [
           "document"
         ],
-        "files": 1
+        "files": 2
       },
       {
-        "id": "d434d547283d25fa",
-        "at": "2026-11-26T14:09:11+09:00",
+        "id": "3751f45bd9c4ecaa",
+        "at": "2026-12-02T15:19:03+09:00",
         "topic": "grants",
         "kinds": [
           "document"
         ],
-        "files": 1
+        "files": 2
       },
       {
-        "id": "4de5eae9f2b6be8b",
-        "at": "2026-11-26T13:49:09+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "b15d2155c4c90746",
-        "at": "2026-11-26T13:48:59+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "f665d6792942b72c",
-        "at": "2026-11-26T13:43:12+09:00",
+        "id": "911fadedf8708e0d",
+        "at": "2026-12-02T15:15:44+09:00",
         "topic": "grants",
         "kinds": [
           "document"
@@ -2434,26 +2593,44 @@
         "files": 3
       },
       {
-        "id": "1dffa56293286b25",
-        "at": "2026-11-26T12:32:24+09:00",
+        "id": "c0b23eb93f7e608d",
+        "at": "2026-12-02T15:13:56+09:00",
         "topic": "grants",
         "kinds": [
           "document"
         ],
-        "files": 1
+        "files": 3
       },
       {
-        "id": "c356d3044cb75a11",
-        "at": "2026-11-26T12:16:06+09:00",
+        "id": "fe1aa683df076031",
+        "at": "2026-12-02T15:12:16+09:00",
         "topic": "grants",
         "kinds": [
           "document"
         ],
-        "files": 1
+        "files": 8
       },
       {
-        "id": "946cd2eff88dd12d",
-        "at": "2026-11-26T12:14:36+09:00",
+        "id": "9b4845fd973f822d",
+        "at": "2026-12-02T15:05:50+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "30c55496ff8796a5",
+        "at": "2026-12-02T15:05:25+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "ea0bfb72597fdb84",
+        "at": "2026-12-02T14:54:18+09:00",
         "topic": "grants",
         "kinds": [
           "document"
@@ -2461,69 +2638,117 @@
         "files": 4
       },
       {
-        "id": "19bb9b52b6b7133d",
-        "at": "2026-11-26T12:02:34+09:00",
+        "id": "165951974b163940",
+        "at": "2026-12-02T14:36:34+09:00",
         "topic": "grants",
         "kinds": [
-          "data",
           "document"
         ],
-        "files": 8
+        "files": 4
       },
       {
-        "id": "f772037112cfb33f",
-        "at": "2026-11-26T12:00:07+09:00",
+        "id": "863c38b47705fe39",
+        "at": "2026-12-02T14:16:06+09:00",
         "topic": "grants",
         "kinds": [
-          "data",
           "document"
         ],
         "files": 3
       },
       {
-        "id": "f6b8613ce3e6f9b3",
-        "at": "2026-11-26T11:40:57+09:00",
+        "id": "94591edfc88e3f27",
+        "at": "2026-12-02T13:43:51+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "4dfafa297bdde81d",
+        "at": "2026-12-02T13:14:41+09:00",
         "topic": "grants",
         "kinds": [
           "data",
           "document"
         ],
-        "files": 8
+        "files": 6
       },
       {
-        "id": "d5718b099f420862",
-        "at": "2026-11-26T11:39:18+09:00",
+        "id": "37559726367bf80b",
+        "at": "2026-12-02T13:06:21+09:00",
         "topic": "grants",
         "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "3a883984695eb952",
+        "at": "2026-12-02T12:51:50+09:00",
+        "topic": "inline",
+        "kinds": [
+          "code",
           "data",
           "document"
         ],
         "files": 9
       },
       {
-        "id": "8cb60db857bd3e23",
-        "at": "2026-11-26T11:36:22+09:00",
-        "topic": "grants",
+        "id": "41207aa70b68019b",
+        "at": "2026-12-02T12:42:11+09:00",
+        "topic": "inline",
         "kinds": [
           "data",
           "document"
         ],
-        "files": 2
+        "files": 10
       },
       {
-        "id": "242041493a1aace5",
-        "at": "2026-11-26T11:31:51+09:00",
-        "topic": "grants",
+        "id": "4cfa887fef63883f",
+        "at": "2026-12-02T12:15:32+09:00",
+        "topic": "inline",
         "kinds": [
+          "code",
           "data",
           "document"
         ],
-        "files": 11
+        "files": 6
       },
       {
-        "id": "33761e44c720aeb4",
-        "at": "2026-11-26T11:23:50+09:00",
-        "topic": "grants",
+        "id": "6be681a80af52876",
+        "at": "2026-12-02T12:05:52+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data"
+        ],
+        "files": 6
+      },
+      {
+        "id": "29884aa57e4458be",
+        "at": "2026-12-02T12:01:54+09:00",
+        "topic": "inline",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 22
+      },
+      {
+        "id": "bd72b8b321a5705f",
+        "at": "2026-12-02T11:40:00+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "40677c87ca7af6d3",
+        "at": "2026-12-02T11:36:55+09:00",
+        "topic": "inline",
         "kinds": [
           "data",
           "document"
@@ -2531,434 +2756,291 @@
         "files": 6
       },
       {
-        "id": "bc3a5342600843e4",
-        "at": "2026-11-26T11:20:38+09:00",
-        "topic": "grants",
+        "id": "1d22e91f91c229ea",
+        "at": "2026-12-02T11:35:17+09:00",
+        "topic": "inline",
         "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "f60fdb75b40c1c00",
-        "at": "2026-11-25T22:05:54+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "ddedd86a8ba216be",
-        "at": "2026-11-25T22:04:40+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "5469a3ccf8ced7f8",
-        "at": "2026-11-25T21:59:29+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "4d0de16b56252afb",
-        "at": "2026-11-25T21:56:46+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "fd45a5a0efc01aba",
-        "at": "2026-11-25T21:41:41+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "4e6fd5caa510f479",
-        "at": "2026-11-25T21:36:16+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "8acf3d4ccb909ee5",
-        "at": "2026-11-25T21:26:56+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "f6dc7611bc2afa62",
-        "at": "2026-11-25T21:26:35+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 14
-      },
-      {
-        "id": "f38b9f77a2312b5f",
-        "at": "2026-11-25T21:23:44+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "b3e9e7a9091afa9c",
-        "at": "2026-11-25T21:23:08+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data"
-        ],
-        "files": 1
-      },
-      {
-        "id": "1677501d88f19f52",
-        "at": "2026-11-25T21:21:26+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data"
-        ],
-        "files": 2
-      },
-      {
-        "id": "f8baa2c455a90a17",
-        "at": "2026-11-25T21:20:14+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "7c4470b59b3f25af",
-        "at": "2026-11-25T21:19:26+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document",
-          "figure"
-        ],
-        "files": 6
-      },
-      {
-        "id": "f9b289ba0cd4fab4",
-        "at": "2026-11-25T21:11:03+09:00",
-        "topic": "grants",
-        "kinds": [
+          "code",
           "data",
           "document"
         ],
         "files": 11
       },
       {
-        "id": "1dc646216765227a",
-        "at": "2026-11-25T21:02:50+09:00",
-        "topic": "grants",
+        "id": "caa758ae59743db0",
+        "at": "2026-12-02T11:30:16+09:00",
+        "topic": "inline",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 54
+      },
+      {
+        "id": "77388ea0b4d74870",
+        "at": "2026-12-02T11:10:34+09:00",
+        "topic": "inline",
         "kinds": [
           "data",
+          "document"
+        ],
+        "files": 25
+      },
+      {
+        "id": "464a2dca1ff6bc18",
+        "at": "2026-12-02T10:37:30+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "075aa5e890d5c2f6",
+        "at": "2026-12-02T10:36:47+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "b3ac79b7bcdf0beb",
+        "at": "2026-12-02T10:33:16+09:00",
+        "topic": "inline",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 22
+      },
+      {
+        "id": "c2cf624cd223cd13",
+        "at": "2026-12-02T10:19:19+09:00",
+        "topic": "inline",
+        "kinds": [
           "document"
         ],
         "files": 2
       },
       {
-        "id": "1f771f3fa075b03d",
-        "at": "2026-11-25T20:19:36+09:00",
-        "topic": "grants",
+        "id": "63de959f17c59081",
+        "at": "2026-12-02T10:18:28+09:00",
+        "topic": "inline",
         "kinds": [
           "data",
-          "document"
-        ],
-        "files": 13
-      },
-      {
-        "id": "72b8a6ceb70a6217",
-        "at": "2026-11-25T20:15:22+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 3
-      },
-      {
-        "id": "ca07c2dd9abe6037",
-        "at": "2026-11-25T17:18:23+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "b4eee60c52693023",
-        "at": "2026-11-25T10:17:26+09:00",
-        "topic": "grants",
-        "kinds": [
           "document"
         ],
         "files": 5
       },
       {
-        "id": "61b8f40c131194ca",
-        "at": "2026-11-25T10:07:06+09:00",
-        "topic": "web",
+        "id": "6d7ac5f3501c1889",
+        "at": "2026-12-02T10:08:56+09:00",
+        "topic": "inline",
         "kinds": [
           "code",
           "data",
-          "figure"
+          "document"
         ],
-        "files": 16
+        "files": 9
       },
       {
-        "id": "59241a9b230626af",
-        "at": "2026-11-25T10:07:06+09:00",
+        "id": "adb5884784b0b79d",
+        "at": "2026-12-02T09:04:52+09:00",
         "topic": "grants",
         "kinds": [
-          "data"
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "2f871fcd8056073d",
+        "at": "2026-12-01T19:42:06+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
         ],
         "files": 1
       },
       {
-        "id": "f6c2d269c87886d7",
-        "at": "2026-11-24T21:49:17+09:00",
+        "id": "aa51766b4c2da306",
+        "at": "2026-12-01T19:41:41+09:00",
+        "topic": "inline",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 20
+      },
+      {
+        "id": "8f7bd1c8dc43602a",
+        "at": "2026-12-01T19:07:36+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 22
+      },
+      {
+        "id": "100448e3ef90f05c",
+        "at": "2026-12-01T18:55:25+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 4
+      },
+      {
+        "id": "0e60569a6248a199",
+        "at": "2026-12-01T17:05:38+09:00",
         "topic": "grants",
         "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "2a75053ac920e55c",
+        "at": "2026-12-01T16:56:27+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 4
+      },
+      {
+        "id": "630142986e6ebf37",
+        "at": "2026-12-01T16:39:15+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data",
           "document"
         ],
         "files": 6
       },
       {
-        "id": "0b57884b820e3631",
-        "at": "2026-11-24T18:15:07+09:00",
-        "topic": "grants",
+        "id": "47be70f579120f89",
+        "at": "2026-12-01T16:29:44+09:00",
+        "topic": "inline",
         "kinds": [
-          "code"
+          "document"
         ],
         "files": 1
       },
       {
-        "id": "18e9b66d30b4b0e7",
-        "at": "2026-11-24T18:09:29+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "69904a47fd20b549",
-        "at": "2026-11-24T18:05:35+09:00",
-        "topic": "grants",
+        "id": "54a71dbed5e67a5f",
+        "at": "2026-12-01T16:27:12+09:00",
+        "topic": "inline",
         "kinds": [
           "code",
-          "document"
-        ],
-        "files": 8
-      },
-      {
-        "id": "ec5b93d07600309e",
-        "at": "2026-11-24T18:01:24+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 8
-      },
-      {
-        "id": "baba0fb44792f9f0",
-        "at": "2026-11-24T17:53:27+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
+          "data",
           "document"
         ],
         "files": 12
       },
       {
-        "id": "86023d14761be42b",
-        "at": "2026-11-24T17:53:27+09:00",
-        "topic": "grants",
+        "id": "792ca0f9867f0bfc",
+        "at": "2026-12-01T16:01:02+09:00",
+        "topic": "inline",
         "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "31b6ae097a68deb6",
-        "at": "2026-11-24T17:53:27+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "fcf93a8ea91692b9",
-        "at": "2026-11-24T16:58:20+09:00",
-        "topic": "grants",
-        "kinds": [
+          "code",
           "data",
+          "document"
+        ],
+        "files": 34
+      },
+      {
+        "id": "bda280e8dde54388",
+        "at": "2026-12-01T15:57:17+09:00",
+        "topic": "inline",
+        "kinds": [
           "document"
         ],
         "files": 2
       },
       {
-        "id": "e49600afe387cbfc",
-        "at": "2026-11-24T15:39:15+09:00",
-        "topic": "grants",
+        "id": "163dab3e81e16f1b",
+        "at": "2026-12-01T15:39:07+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 7
+      },
+      {
+        "id": "0b34fba7e163bb80",
+        "at": "2026-12-01T15:34:48+09:00",
+        "topic": "inline",
         "kinds": [
           "code",
+          "data",
+          "document"
+        ],
+        "files": 63
+      },
+      {
+        "id": "04f7a4e29d123bb7",
+        "at": "2026-12-01T15:26:47+09:00",
+        "topic": "inline",
+        "kinds": [
+          "data",
           "document"
         ],
         "files": 5
       },
       {
-        "id": "6ed783a06698a86f",
-        "at": "2026-11-24T15:00:21+09:00",
-        "topic": "grants",
+        "id": "153b26bd4268d650",
+        "at": "2026-12-01T15:13:06+09:00",
+        "topic": "inline",
         "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "fc9c425527657ff1",
-        "at": "2026-11-24T14:46:23+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 8
-      },
-      {
-        "id": "f35c026fcc758529",
-        "at": "2026-11-24T14:46:23+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
           "document"
         ],
         "files": 2
       },
       {
-        "id": "e38c4312de2e3139",
-        "at": "2026-11-24T14:46:23+09:00",
-        "topic": "runtime",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "bcac0da6b4413f09",
-        "at": "2026-11-24T14:46:23+09:00",
-        "topic": "runtime",
+        "id": "85a0a843147c0205",
+        "at": "2026-12-01T15:10:42+09:00",
+        "topic": "inline",
         "kinds": [
           "document"
         ],
         "files": 1
       },
       {
-        "id": "a68d050ef33453ae",
-        "at": "2026-11-24T14:46:23+09:00",
-        "topic": "grants",
+        "id": "6e3959d5c2907877",
+        "at": "2026-12-01T15:09:37+09:00",
+        "topic": "inline",
         "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "10f7a75efba058bc",
+        "at": "2026-12-01T15:09:37+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code",
           "data"
         ],
-        "files": 1
+        "files": 14
       },
       {
-        "id": "bf71b95e3c902f8a",
-        "at": "2026-11-24T13:00:50+09:00",
-        "topic": "grants",
+        "id": "aa3b31ac58e214fc",
+        "at": "2026-12-01T15:06:00+09:00",
+        "topic": "inline",
         "kinds": [
           "data",
           "document"
         ],
-        "files": 2
-      },
-      {
-        "id": "22a063c9b7a6ff25",
-        "at": "2026-11-24T10:34:31+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "3c2a756f2a104a90",
-        "at": "2026-11-24T08:56:19+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "08f50231eb2c7dcf",
-        "at": "2026-11-23T19:29:22+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 21
-      },
-      {
-        "id": "c64e5f7b5fcc012b",
-        "at": "2026-11-23T18:12:33+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "142a5f517dbe6509",
-        "at": "2026-11-23T18:10:02+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "255c5021ed0a85f6",
-        "at": "2026-11-23T18:07:53+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
+        "files": 4
       }
     ],
     "pending_files": 0

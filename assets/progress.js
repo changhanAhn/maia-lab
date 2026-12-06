@@ -25,12 +25,13 @@ const DATA=
     "dev": ["진행 중", "In progress", "進行中", "进行中"],
     "run": ["운영 중", "In use", "運用中", "运行中"],
     "sched": ["예정", "Scheduled", "予定", "计划中"],
+    "held": ["교육 실시", "Course held", "研修実施", "已开课"],
     "award": ["수상", "Award", "受賞", "获奖"],
     "final": ["전국 본선 12.11 · 지역 1위 8팀", "National final, 11 Dec · eight regional winners", "全国本選 12.11・地域1位の8チーム", "全国决赛 12.11 · 8支地区冠军队"]
   },
   "projects": [
-    {"leaf": ["B", 0], "st": "rev", "rec": "inline", "name": ["인라인 검사 엔진", "Inline inspection engine", "インライン検査エンジン", "在线检测引擎"],
-     "steps": [["line", "2026-10-15", "done"], ["data", "2026-10-15", "done"], ["sub", "2026-10-15", "done"], ["review", "", "now"]]},
+    {"leaf": ["B", 0], "st": "fix", "rec": "inline", "name": ["인라인 검사 엔진", "Inline inspection engine", "インライン検査エンジン", "在线检测引擎"],
+     "steps": [["line", "2026-10-15", "done"], ["data", "2026-10-15", "done"], ["sub", "2026-10-15", "done"], ["review", "", "done"], ["revise", "", "now"], ["resub", "", "next"]]},
     {"leaf": ["B", 1], "st": "rev", "rec": "repeat", "name": ["반복 검사 정밀도", "Repeat-inspection precision", "繰り返し検査の精度", "重复检测精度"],
      "steps": [["data", "2026-10-11", "done"], ["sub", "2026-10-25", "done"], ["screen", "", "done"], ["review", "", "now"]]},
     {"leaf": ["B", 2], "st": "rev", "rec": "ladder", "name": ["래더 적합성 검사", "Ladder conformance checking", "ラダー適合性検査", "梯形图符合性检查"],
@@ -53,8 +54,10 @@ const DATA=
      "steps": [["dev", "", "now"]]},
     {"leaf": ["C", 2], "st": "dev", "name": ["엣지 AI 부하 전력 계측", "Edge-AI load power measurement", "エッジAI負荷の電力計測", "边缘AI负荷电力测量"],
      "steps": [["dev", "", "now"]]},
-    {"leaf": ["C", 3], "st": "dev", "name": ["직류 배전 단락전류 계산 검증 · 48 V 축소 시험대", "DC short-circuit current check · 48 V scaled testbed", "直流配電の短絡電流計算の検証・48 V縮小試験台", "直流配电短路电流计算验证 · 48 V缩比试验台"],
-     "steps": [["design", "", "now"], ["measure", "", "next"]]},
+    {"leaf": ["C", 3], "st": "sub", "rec": "dc800v", "name": ["800 V 직류 배전 단락전류 계산 검증", "Short-circuit calculation check for 800 V DC distribution", "800 V直流配電の短絡電流計算の検証", "800 V直流配电短路电流计算验证"],
+     "steps": [["design", "", "done"], ["sub", "2026-12-06", "now"], ["measure", "", "next"]]},
+    {"leaf": ["C", 6], "st": "dev", "name": ["전력계통 안정화 설비 대수 타당성 분석 · 전압표 기반", "Grid-stabilisation equipment sizing · voltage-table analysis", "電力系統安定化設備の台数妥当性分析・電圧表ベース", "电网稳定设备台数可行性分析 · 基于电压表"],
+     "steps": [["dev", "", "now"], ["prepare", "", "next"]]},
     {"leaf": ["C", 4], "st": "dev", "name": ["실계통 데이터 기반 배전망 동적특성 해석", "Distribution-grid dynamics from field data", "実系統データに基づく配電網の動特性解析", "基于实际电网数据的配电网动态特性分析"],
      "steps": [["design", "", "now"]]},
     {"leaf": ["C", 5], "st": "dev", "name": ["분산자원 배전망 운전가능영역", "Operating envelope of a distribution grid", "分散電源を含む配電網の運転可能領域", "含分布式资源配电网的运行可行域"],
@@ -63,8 +66,10 @@ const DATA=
      "steps": [["run", "", "now"]]},
     {"leaf": ["E", 0], "st": "run", "name": ["PLC·비전·데이터 실습", "PLC, vision and data practice", "PLC・ビジョン・データ実習", "PLC、视觉与数据实训"],
      "steps": [["run", "", "now"]]},
-    {"leaf": ["E", 2], "st": "run", "name": ["중진공 재직자 로봇 PLC 교육 11.19", "KOSME robot PLC course for workers, 19 Nov", "中小企業振興公団 在職者ロボットPLC研修 11.19", "中小企业振兴公团 在职人员机器人PLC培训 11.19"],
-     "steps": [["sched", "", "now"]]},
+    {"leaf": ["E", 2], "st": "run", "name": ["중진공 재직자 로봇 PLC 교육", "KOSME robot PLC course for workers", "中小企業振興公団 在職者ロボットPLC研修", "中小企业振兴公团 在职人员机器人PLC培训"],
+     "steps": [["held", "2026-11-19", "now"]]},
+    {"leaf": ["E", 6], "st": "dev", "name": ["코인셀 공정 시스템 구축 기술지원 · 영남공업고등학교", "Coin-cell process system support · Yeungnam Technical High School", "コインセル工程システム構築の技術支援・嶺南工業高校", "纽扣电池工艺系统建设技术支持 · 岭南工业高中"],
+     "steps": [["design", "", "done"], ["sched", "2026-12-07", "now"]]},
     {"leaf": ["E", 3], "st": "win", "name": ["캡스톤 작품대회 최우수상", "Capstone competition top award", "キャップストーン作品大会 最優秀賞", "毕业设计作品大赛 最优秀奖"],
      "steps": [["award", "2026-10-27", "done"], ["final", "", "now"]]},
     {"leaf": ["E", 5], "st": "win", "name": ["MECA KOREA CUP 미쓰비시전기 최우수상", "MECA KOREA CUP Mitsubishi Electric top award", "MECA KOREA CUP 三菱電機 最優秀賞", "MECA KOREA CUP 三菱电机 最优秀奖"],
@@ -75,5 +80,5 @@ const DATA=
 }
 ;
 function freeze(x){Object.values(x).forEach(v=>{if(v&&typeof v==='object')freeze(v)});return Object.freeze(x)}
-window.PROGRESS=freeze({asof:'2026-10-31',steps:DATA.steps,projects:DATA.projects});
+window.PROGRESS=freeze({asof:'2026-12-06',steps:DATA.steps,projects:DATA.projects});
 })();
