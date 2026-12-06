@@ -13,7 +13,7 @@ const TR=[
    leaves:[['공정 이벤트 동기 전력 분해','Event-synchronized power disaggregation','dev']],short:[['공정 동기 전력 분해','Event-synced power']]},
   {id:'C',c:'#b9976a',ko:'에너지·계통',en:'Energy & grid',q:[['전력 제약 하의','의사결정'],['Decisions under','power constraints']],
    wko:'요금 구간 제어와 순간 보호를 나눠 공장 마이크로그리드를 운영합니다.',wen:'Billing-window control and instant protection, kept in separate layers.',
-   leaves:[['로봇 공장 마이크로그리드 계층형 에너지 관리','Hierarchical energy management for a robotic factory microgrid','editor'],['PV·ESS·라인 부하 트윈','PV · storage · line-load twin','dev'],['엣지 AI 부하 전력 계측','Edge-AI load power measurement','dev'],['800 V 직류 배전 단락전류 계산 검증(IEC 61660-1 적용성)','Short-circuit calculation check for 800 V DC distribution (IEC 61660-1)','sub'],['실계통 데이터 기반 배전망 동적특성 해석(디지털트윈·AI 서로게이트)','Grid dynamics: digital twin · AI surrogate','dev'],['분산자원 배전망 운전가능영역','Grid operating envelope with DERs','dev'],['전력계통 안정화 설비 대수 타당성 분석(전압표 기반)','Grid-stabilisation equipment sizing: voltage-table feasibility analysis','dev']],short:[['마이크로그리드 EMS','Microgrid EMS'],['PV·ESS 트윈','PV·ESS twin'],['엣지 AI 부하','Edge-AI load'],['직류 단락전류','DC short circuit'],['배전망 동특성','Grid dynamics'],['운전가능영역','Operating envelope'],['안정화 설비 대수','Equipment sizing']]},
+   leaves:[['로봇 공장 마이크로그리드 계층형 에너지 관리','Hierarchical energy management for a robotic factory microgrid','editor'],['PV·ESS·라인 부하 트윈','PV · storage · line-load twin','dev'],['엣지 AI 부하 전력 계측','Edge-AI load power measurement','dev'],['800 V 직류 배전 단락전류 계산 검증(IEC 61660-1 적용성)','Short-circuit calculation check for 800 V DC distribution (IEC 61660-1)','sub'],['실계통 데이터 기반 배전망 동적특성 해석(디지털트윈·AI 서로게이트)','Grid dynamics: digital twin · AI surrogate','dev'],['분산자원 배전망 운전가능영역','Grid operating envelope with DERs','dev'],['전력계통 안정화 설비 대수 타당성 분석(전압표 기반)','Grid-stabilisation equipment sizing: voltage-table feasibility analysis','sub']],short:[['마이크로그리드 EMS','Microgrid EMS'],['PV·ESS 트윈','PV·ESS twin'],['엣지 AI 부하','Edge-AI load'],['직류 단락전류','DC short circuit'],['배전망 동특성','Grid dynamics'],['운전가능영역','Operating envelope'],['안정화 설비 대수','Equipment sizing']]},
   {id:'E',c:'#8fae9a',ko:'교육·기술이전',en:'Education',q:[['판단 기준의','교육·이전'],['Teaching and','transferring the rules']],
    wko:'검증된 방법을 수업과 실습으로 옮깁니다.',wen:'We turn verified methods into courses and hands-on work.',
    leaves:[['PLC·비전·데이터 실습','Hands-on PLC, vision and data','run'],['학생 포트폴리오','Student portfolios','run'],['재직자·직업계고 PLC 교육(중소벤처기업진흥공단)','PLC training for workers and vocational students (KOSME)','run'],['폴리텍Ⅵ대학 캡스톤 작품대회 최우수상(10.27) · 전국 본선(12.11, 지역 1위 8팀) · 스마트안경 시연 추가','Capstone competition, Korea Polytechnic VI: top award (27 Oct) · national final of eight regional winners (11 Dec) with a smart-glasses demo','win'],['교내 융합프로젝트 경진대회 은상(11.08) · 롤프레스 Y-Δ 전환 인터록','In-school competition silver award · roll-press star-delta interlock','win'],['MECA KOREA CUP 미쓰비시전기 최우수상(08.06)','MECA KOREA CUP top award (6 Aug)','win'],['영남공업고등학교 코인셀 공정 시스템 구축 기술지원(12.07)','Coin-cell process system support for Yeungnam Technical High School (7 Dec)','dev']],short:[['PLC·비전 실습','Hands-on courses'],['학생 포트폴리오','Student portfolios'],['재직자 교육','Industry training'],['캡스톤 최우수상','Capstone award'],['융합 은상','Silver award'],['MECA 최우수상','MECA top award'],['코인셀 공정 지원','Coin-cell line support']]}
@@ -114,7 +114,7 @@ const EXTRA={
       "record.html#dc800v",
       null,
       "grants.html",
-      "grants.html"
+      "record.html#reactor"
     ],
     "action": [
       "work.html",

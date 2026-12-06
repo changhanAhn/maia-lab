@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T22:00:06+09:00",
-  "content_updated_at": "2026-12-06T22:00:06+09:00",
-  "source_revision": "9c8bafcfdabcf3ca6933618752d058a84617243e",
+  "generated_at": "2026-12-07T00:02:14+09:00",
+  "content_updated_at": "2026-12-07T00:02:14+09:00",
+  "source_revision": "62ed78422cad6280c6ea0313b3ead62416526855",
   "cards": [
     {
       "id": "inline",
@@ -408,8 +408,8 @@
       "fingerprint": "286445ce0adc81b0"
     },
     {
-      "id": "research-C-6",
-      "group": "research",
+      "id": "reactor",
+      "group": "papers",
       "name": [
         "전력계통 안정화 설비 대수 타당성 분석 · 전압표 기반",
         "Grid-stabilisation equipment sizing · voltage-table analysis",
@@ -417,10 +417,10 @@
         "电网稳定设备台数可行性分析 · 基于电压表"
       ],
       "now": [
-        "진행 중",
-        "In progress",
-        "進行中",
-        "进行中"
+        "투고",
+        "Submitted",
+        "投稿",
+        "投稿"
       ],
       "last": [
         "단계 기록 확인",
@@ -429,14 +429,14 @@
         "已有阶段记录，暂无里程碑日期"
       ],
       "next": [
-        "확증 계산 정리·논문 투고",
-        "Confirmatory runs and paper submission",
-        "確証計算の整理・論文投稿",
-        "整理验证计算并投稿论文"
+        "편집부 접수·심사 배정 확인",
+        "Editorial intake and reviewer assignment",
+        "編集部の受付・査読割当の確認",
+        "核实编辑部受理与审稿分配"
       ],
-      "href": "research-energy.html",
+      "href": "record.html#reactor",
       "date": "",
-      "fingerprint": "c3e644078e100433"
+      "fingerprint": "c943b02ec04747ff"
     },
     {
       "id": "research-C-4",
@@ -2203,15 +2203,16 @@
     }
   ],
   "focus": [
+    "reactor",
     "dc800v",
     "KDI-PREEVAL2026-2",
     "NRF2027",
     "research-E-6",
     "ANTHROPIC-AIS2026"
   ],
-  "content_hash": "56d0c86f6943b937",
+  "content_hash": "a6158368011fa465",
   "work": {
-    "collected_at": "2026-12-06T22:00:06+09:00",
+    "collected_at": "2026-12-07T00:02:14+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
@@ -2224,7 +2225,18 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-06T19:47:25+09:00"
+        "last_at": "2026-12-07T00:01:55+09:00"
+      },
+      {
+        "id": "grants",
+        "name": [
+          "정부·민간 과제",
+          "Public and private applications",
+          "政府・民間研究申請",
+          "政府与民间项目申请"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-06T23:28:28+09:00"
       },
       {
         "id": "dcfault",
@@ -2236,17 +2248,6 @@
         ],
         "pending": 0,
         "last_at": "2026-12-06T18:39:16+09:00"
-      },
-      {
-        "id": "grants",
-        "name": [
-          "정부·민간 과제",
-          "Public and private applications",
-          "政府・民間研究申請",
-          "政府与民间项目申请"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-04T18:22:47+09:00"
       },
       {
         "id": "inline",
@@ -2272,6 +2273,43 @@
       }
     ],
     "entries": [
+      {
+        "id": "22d2bb66ee2eec82",
+        "at": "2026-12-07T00:01:55+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "a99f4e9a73396eb1",
+        "at": "2026-12-06T23:31:41+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "d88460954003ad65",
+        "at": "2026-12-06T23:28:28+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "b1e2a63d88fda8d4",
+        "at": "2026-12-06T23:28:28+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 8
+      },
       {
         "id": "722006b3708e998f",
         "at": "2026-12-06T19:47:25+09:00",
@@ -3003,44 +3041,6 @@
           "document"
         ],
         "files": 2
-      },
-      {
-        "id": "85a0a843147c0205",
-        "at": "2026-12-01T15:10:42+09:00",
-        "topic": "inline",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "6e3959d5c2907877",
-        "at": "2026-12-01T15:09:37+09:00",
-        "topic": "inline",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "10f7a75efba058bc",
-        "at": "2026-12-01T15:09:37+09:00",
-        "topic": "runtime",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 14
-      },
-      {
-        "id": "aa3b31ac58e214fc",
-        "at": "2026-12-01T15:06:00+09:00",
-        "topic": "inline",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 4
       }
     ],
     "pending_files": 0
