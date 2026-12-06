@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:47:40+09:00",
-  "content_updated_at": "2026-12-06T19:47:40+09:00",
+  "generated_at": "2026-12-06T22:00:06+09:00",
+  "content_updated_at": "2026-12-06T22:00:06+09:00",
   "source_revision": "9c8bafcfdabcf3ca6933618752d058a84617243e",
   "cards": [
     {
@@ -2211,7 +2211,7 @@
   ],
   "content_hash": "56d0c86f6943b937",
   "work": {
-    "collected_at": "2026-12-06T19:47:40+09:00",
+    "collected_at": "2026-12-06T22:00:06+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
