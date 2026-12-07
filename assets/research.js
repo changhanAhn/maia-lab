@@ -1,10 +1,10 @@
 /* Shared research content. Map state belongs to map.html, not this object. */
 (function(){
-const ST={screen:["초기 검토 중", "In screening", "#9fb8d0"],check:["초기 검수 중", "Initial checks", "#9fb8d0"],editor:["편집 검토 중", "With editor", "#9fb8d0"],sub:['접수 완료','Received','#9fb8d0'],rev:['심사 중','In review','#c9a96e'],fix:['수정 중','Revising','#b4b1aa'],pre:['사전등록','Pre-registered','#8fae9a'],run:['운영 중','In use','#8fae9a'],dev:['진행 중','In progress','#b4b1aa'],win:['수상','Award','#b9a37a'],open:['공개','Open','#9fb8d0']};
+const ST={screen:["초기 검토 중", "In screening", "#9fb8d0"],check:["초기 검수 중", "Initial checks", "#9fb8d0"],editor:["편집 검토 중", "With editor", "#9fb8d0"],sub:['접수 완료','Received','#9fb8d0'],rev:['심사 중','In review','#c9a96e'],acc:['게재 확정','Accepted','#b9a37a'],fix:['수정 중','Revising','#b4b1aa'],pre:['사전등록','Pre-registered','#8fae9a'],run:['운영 중','In use','#8fae9a'],dev:['진행 중','In progress','#b4b1aa'],win:['수상','Award','#b9a37a'],open:['공개','Open','#9fb8d0']};
 const TR=[
   {id:'A',c:'#b9a37a',ko:'AI 적용성',en:'AI applicability',q:[['작업별','AI·사람 배분'],['Task allocation','between AI and people']],
    wko:'작업마다 점수와 관문으로 AI·협업·사람을 가립니다.',wen:'Scores and gates decide AI, together, or a person for each task.',
-   leaves:[['MAIA 적용성 지수','MAIA applicability index','rev'],['비보상 관문 계약','Non-compensatory gate contract','rev'],['MAIA 진단 체험','Try the MAIA check','open','maia.html']],short:[['MAIA 지수','MAIA index'],['비보상 관문','Gate contract'],['MAIA 진단','MAIA check']]},
+   leaves:[['MAIA 적용성 지수','MAIA applicability index','acc'],['비보상 관문 계약','Non-compensatory gate contract','rev'],['MAIA 진단 체험','Try the MAIA check','open','maia.html'],['증거 결속 개발 계약 (MAIA 2.0)','Evidence-bound development contract (MAIA 2.0)','sub']],short:[['MAIA 지수','MAIA index'],['비보상 관문','Gate contract'],['MAIA 진단','MAIA check'],['MAIA 2.0','MAIA 2.0']]},
   {id:'B',c:'#a3b5c6',ko:'제조·피지컬 AI',en:'Physical AI',q:[['현장 AI 판정의','안전 확보'],['Safe AI decisions','on the shop floor']],
    wko:'AI는 판정만 하고, 제어는 PLC가 맡는 구조를 실제 라인에서 시험합니다.',wen:'AI only judges and the PLC keeps control — tested on a real line.',
    leaves:[['인라인 검사: 차단 경로와 PLC 관측 지연','Inline inspection: fail-closed routing and PLC-observed latency','fix'],['고정 검사의 반복 정밀도','Precision of a frozen inspection procedure','rev'],['래더 프로그램 적합성 검사','Ladder-program conformance checking','rev'],['코인셀 시험 라인','Coin-cell test line','run'],['래더 로그 모호성·관측 선택','Ladder-log ambiguity and observation selection','sub'],['로봇–PLC 통합 로직 계약 판정기','Contract oracle for robot–PLC integration logic','sub'],['작업자 스마트안경: 공정 상태·검사 근거 표시·음성 판정 기록','Operator smart glasses: process state, inspection evidence and voice verdicts','dev']],short:[['인라인 검사','Inline inspection'],['반복 정밀도','Repeat precision'],['래더 적합성','Ladder conformance'],['코인셀 시험 라인','Coin-cell test line'],['로그 모호성','Log ambiguity'],['계약 판정기','Contract oracle'],['스마트안경','Smart glasses']]},
@@ -16,7 +16,7 @@ const TR=[
    leaves:[['로봇 공장 마이크로그리드 계층형 에너지 관리','Hierarchical energy management for a robotic factory microgrid','editor'],['PV·ESS·라인 부하 트윈','PV · storage · line-load twin','dev'],['엣지 AI 부하 전력 계측','Edge-AI load power measurement','dev'],['800 V 직류 배전 단락전류 계산 검증(IEC 61660-1 적용성)','Short-circuit calculation check for 800 V DC distribution (IEC 61660-1)','sub'],['실계통 데이터 기반 배전망 동적특성 해석(디지털트윈·AI 서로게이트)','Grid dynamics: digital twin · AI surrogate','dev'],['분산자원 배전망 운전가능영역','Grid operating envelope with DERs','dev'],['전력계통 안정화 설비 대수 타당성 분석(전압표 기반)','Grid-stabilisation equipment sizing: voltage-table feasibility analysis','sub']],short:[['마이크로그리드 EMS','Microgrid EMS'],['PV·ESS 트윈','PV·ESS twin'],['엣지 AI 부하','Edge-AI load'],['직류 단락전류','DC short circuit'],['배전망 동특성','Grid dynamics'],['운전가능영역','Operating envelope'],['안정화 설비 대수','Equipment sizing']]},
   {id:'E',c:'#8fae9a',ko:'교육·기술이전',en:'Education',q:[['판단 기준의','교육·이전'],['Teaching and','transferring the rules']],
    wko:'검증된 방법을 수업과 실습으로 옮깁니다.',wen:'We turn verified methods into courses and hands-on work.',
-   leaves:[['PLC·비전·데이터 실습','Hands-on PLC, vision and data','run'],['학생 포트폴리오','Student portfolios','run'],['재직자·직업계고 PLC 교육(중소벤처기업진흥공단)','PLC training for workers and vocational students (KOSME)','run'],['폴리텍Ⅵ대학 캡스톤 작품대회 최우수상(10.27) · 전국 본선(12.11, 지역 1위 8팀) · 스마트안경 시연 추가','Capstone competition, Korea Polytechnic VI: top award (27 Oct) · national final of eight regional winners (11 Dec) with a smart-glasses demo','win'],['교내 융합프로젝트 경진대회 은상(11.08) · 롤프레스 Y-Δ 전환 인터록','In-school competition silver award · roll-press star-delta interlock','win'],['MECA KOREA CUP 미쓰비시전기 최우수상(08.06)','MECA KOREA CUP top award (6 Aug)','win'],['영남공업고등학교 코인셀 공정 시스템 구축 기술지원(12.07)','Coin-cell process system support for Yeungnam Technical High School (7 Dec)','dev']],short:[['PLC·비전 실습','Hands-on courses'],['학생 포트폴리오','Student portfolios'],['재직자 교육','Industry training'],['캡스톤 최우수상','Capstone award'],['융합 은상','Silver award'],['MECA 최우수상','MECA top award'],['코인셀 공정 지원','Coin-cell line support']]}
+   leaves:[['PLC·비전·데이터 실습','Hands-on PLC, vision and data','run'],['학생 포트폴리오','Student portfolios','run'],['재직자·직업계고 PLC 교육(중소벤처기업진흥공단)','PLC training for workers and vocational students (KOSME)','run'],['폴리텍Ⅵ대학 캡스톤 작품대회 최우수상(10.27) · 전국 본선(12.11, 지역 1위 8팀) · 스마트안경 시연 추가','Capstone competition, Korea Polytechnic VI: top award (27 Oct) · national final of eight regional winners (11 Dec) with a smart-glasses demo','win'],['교내 융합프로젝트 경진대회 은상(11.08) · 롤프레스 Y-Δ 전환 인터록','In-school competition silver award · roll-press star-delta interlock','win'],['MECA KOREA CUP 미쓰비시전기 최우수상(08.06)','MECA KOREA CUP top award (6 Aug)','win']],short:[['PLC·비전 실습','Hands-on courses'],['학생 포트폴리오','Student portfolios'],['재직자 교육','Industry training'],['캡스톤 최우수상','Capstone award'],['융합 은상','Silver award'],['MECA 최우수상','MECA top award']]}
 ];
 
 
@@ -44,7 +44,8 @@ const EXTRA={
     "links": [
       "record.html#maia-index",
       "record.html#hari",
-      "maia.html"
+      "maia.html",
+      "record.html#maia2"
     ],
     "action": [
       "maia.html",
@@ -172,7 +173,6 @@ const EXTRA={
       "These are teaching, practice and outside training cases. Learning outputs are distinct from evidence of equipment performance."
     ],
     "links": [
-      null,
       null,
       null,
       null,

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T22:00:11+09:00",
-  "content_updated_at": "2026-12-07T22:00:11+09:00",
-  "source_revision": "16c2347f07a79d1d2a1cc3fee8f5ecdb647a85d3",
+  "generated_at": "2026-12-07T23:16:45+09:00",
+  "content_updated_at": "2026-12-07T23:07:53+09:00",
+  "source_revision": "1b069d23d77cc5f41acd1f6e65c07479ad61d71a",
   "cards": [
     {
       "id": "inline",
@@ -107,10 +107,10 @@
         "MAIA适用性指数"
       ],
       "now": [
-        "심사 중",
-        "In review",
-        "査読中",
-        "审稿中"
+        "게재 확정",
+        "Accepted",
+        "掲載決定",
+        "录用"
       ],
       "last": [
         "재투고",
@@ -119,14 +119,14 @@
         "重新投稿"
       ],
       "next": [
-        "심사 결과 확인",
-        "Review decision",
-        "査読結果の確認",
-        "查看审稿结果"
+        "카메라레디 최종 파일 제출",
+        "Camera-ready final files",
+        "カメラレディ最終ファイルの提出",
+        "提交定稿文件"
       ],
       "href": "record.html#maia-index",
       "date": "2026-11-15",
-      "fingerprint": "f6caf01c3e15c56d"
+      "fingerprint": "99bda401a2b19cee"
     },
     {
       "id": "hari",
@@ -158,6 +158,37 @@
       "href": "record.html#hari",
       "date": "2026-11-12",
       "fingerprint": "bfe25fc86d1f6611"
+    },
+    {
+      "id": "maia2",
+      "group": "papers",
+      "name": [
+        "증거 결속 개발 계약 (MAIA 2.0)",
+        "Evidence-bound development contract (MAIA 2.0)",
+        "証拠結束型の開発契約（MAIA 2.0）",
+        "证据绑定的开发契约（MAIA 2.0）"
+      ],
+      "now": [
+        "투고",
+        "Submitted",
+        "投稿",
+        "投稿"
+      ],
+      "last": [
+        "단계 기록 확인",
+        "Stage recorded; no dated milestone",
+        "段階記録あり・日付なし",
+        "已有阶段记录，暂无里程碑日期"
+      ],
+      "next": [
+        "편집부 접수·심사 배정 확인",
+        "Editorial intake and reviewer assignment",
+        "編集部の受付・査読割当の確認",
+        "核实编辑部受理与审稿分配"
+      ],
+      "href": "record.html#maia2",
+      "date": "",
+      "fingerprint": "d1077c9e903b8302"
     },
     {
       "id": "energy",
@@ -594,37 +625,6 @@
       "fingerprint": "b7800915c8ca3116"
     },
     {
-      "id": "research-E-6",
-      "group": "research",
-      "name": [
-        "코인셀 공정 시스템 구축 기술지원 · 영남공업고등학교",
-        "Coin-cell process system support · Yeungnam Technical High School",
-        "コインセル工程システム構築の技術支援・嶺南工業高校",
-        "纽扣电池工艺系统建设技术支持 · 岭南工业高中"
-      ],
-      "now": [
-        "예정",
-        "Scheduled",
-        "予定",
-        "计划中"
-      ],
-      "last": [
-        "단계 기록 확인",
-        "Stage recorded; no dated milestone",
-        "段階記録あり・日付なし",
-        "已有阶段记录，暂无里程碑日期"
-      ],
-      "next": [
-        "12/7 납품 현장 기술지원(하이로젠)",
-        "On-site support at delivery, 7 Dec (with Hirogen)",
-        "12/7 納品現場での技術支援(ハイロジェン)",
-        "12/7 交付现场技术支持(与Hirogen合作)"
-      ],
-      "href": "research-education.html",
-      "date": "",
-      "fingerprint": "e9ddc0a32a008169"
-    },
-    {
       "id": "research-E-3",
       "group": "research",
       "name": [
@@ -733,10 +733,10 @@
         "启动"
       ],
       "last": [
-        "전압표 기반 설비 대수 타당성 분석",
-        "Voltage-table sizing analysis",
-        "電圧表ベースの設備台数妥当性分析",
-        "基于电压表的设备台数可行性分析"
+        "계통해석(V7.8) 완료",
+        "Power-flow analysis (V7.8) completed",
+        "系統解析（V7.8）完了",
+        "电网潮流分析（V7.8）完成"
       ],
       "next": [
         "분석 결과 보고",
@@ -745,8 +745,8 @@
         "提交分析结果报告"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2",
-      "date": "2026-12-06",
-      "fingerprint": "271e12797805e118"
+      "date": "2026-12-07",
+      "fingerprint": "f7abdb95307d61e0"
     },
     {
       "id": "KETEP-PLANNING2027",
@@ -956,14 +956,14 @@
         "项目负责人已提交"
       ],
       "next": [
-        "12/8 기관 제출",
-        "Institutional submission, 8 Dec",
-        "12/8 機関提出",
-        "12/8 机构提交"
+        "12/8 기관 승인",
+        "Institutional approval, 8 Dec",
+        "12/8 機関承認",
+        "12/8 机构审批"
       ],
       "href": "grants.html#NRF2027",
       "date": "2026-12-03",
-      "fingerprint": "7bd8255194db9f3c"
+      "fingerprint": "26994598ad279920"
     },
     {
       "id": "DGTP-PLANSUPPORT",
@@ -1074,20 +1074,20 @@
         "准备中"
       ],
       "last": [
-        "제안 주제·입력 초안 작성",
-        "Topic and form draft prepared",
-        "提案テーマ・入力草稿の作成",
-        "已拟定提案主题与填报草稿"
+        "주제 변경 · 직류 보호협조 입력 초안",
+        "Topic changed · DC protection draft",
+        "テーマ変更・直流保護協調の入力草稿",
+        "主题变更 · 直流保护协调填报草稿"
       ],
       "next": [
-        "12/8 제안서 제출",
-        "Proposal submission, 8 Dec",
-        "12/8 提案書提出",
-        "12/8 提交提案书"
+        "12/18 회원가입 · 12/31 제안서 제출",
+        "Registration 18 Dec · proposal 31 Dec",
+        "12/18 会員登録・12/31 提案書提出",
+        "12/18 注册 · 12/31 提交提案书"
       ],
       "href": "grants.html#LGES-BIC2027",
-      "date": "2026-12-03",
-      "fingerprint": "f6186e16723e7a2f"
+      "date": "2026-12-04",
+      "fingerprint": "ce95feae8ee9908e"
     },
     {
       "id": "SAMSUNG_STF_2027",
@@ -1744,7 +1744,7 @@
   "events": [
     {
       "id": "KDI-PREEVAL2026-2",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "name": [
         "KDI 예타·사업계획 적정성 검토 외부연구진",
         "KDI feasibility and project-plan review team",
@@ -1752,12 +1752,29 @@
         "KDI 预可研与项目计划适当性审查外部研究人员"
       ],
       "text": [
-        "전압표 기반 설비 대수 타당성 분석",
-        "Voltage-table sizing analysis",
-        "電圧表ベースの設備台数妥当性分析",
-        "基于电压表的设备台数可行性分析"
+        "계통해석(V7.8) 완료",
+        "Power-flow analysis (V7.8) completed",
+        "系統解析（V7.8）完了",
+        "电网潮流分析（V7.8）完成"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2"
+    },
+    {
+      "id": "LGES-BIC2027",
+      "date": "2026-12-04",
+      "name": [
+        "LG에너지솔루션 BIC-K",
+        "LG Energy Solution BIC-K",
+        "LGエナジーソリューション BIC-K",
+        "LG新能源 BIC-K"
+      ],
+      "text": [
+        "주제 변경 · 직류 보호협조 입력 초안",
+        "Topic changed · DC protection draft",
+        "テーマ変更・直流保護協調の入力草稿",
+        "主题变更 · 直流保护协调填报草稿"
+      ],
+      "href": "grants.html#LGES-BIC2027"
     },
     {
       "id": "NRF2027",
@@ -1775,23 +1792,6 @@
         "项目负责人已提交"
       ],
       "href": "grants.html#NRF2027"
-    },
-    {
-      "id": "LGES-BIC2027",
-      "date": "2026-12-03",
-      "name": [
-        "LG에너지솔루션 BIC-K",
-        "LG Energy Solution BIC-K",
-        "LGエナジーソリューション BIC-K",
-        "LG新能源 BIC-K"
-      ],
-      "text": [
-        "제안 주제·입력 초안 작성",
-        "Topic and form draft prepared",
-        "提案テーマ・入力草稿の作成",
-        "已拟定提案主题与填报草稿"
-      ],
-      "href": "grants.html#LGES-BIC2027"
     },
     {
       "id": "maia-index",
@@ -2203,30 +2203,21 @@
     }
   ],
   "focus": [
+    "maia-index",
+    "maia2",
     "reactor",
     "dc800v",
     "KDI-PREEVAL2026-2",
     "NRF2027",
-    "research-E-6",
+    "research-E-3",
     "ANTHROPIC-AIS2026"
   ],
-  "content_hash": "a6158368011fa465",
+  "content_hash": "cd1353359474f606",
   "work": {
-    "collected_at": "2026-12-07T22:00:11+09:00",
+    "collected_at": "2026-12-07T23:16:45+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
-      {
-        "id": "maia",
-        "name": [
-          "AI 업무분담 연구",
-          "AI task-allocation research",
-          "AI作業分担研究",
-          "AI任务分配研究"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-07T21:57:51+09:00"
-      },
       {
         "id": "grants",
         "name": [
@@ -2235,7 +2226,7 @@
           "政府・民間研究申請",
           "政府与民间项目申请"
         ],
-        "pending": 0,
+        "pending": 2,
         "last_at": "2026-12-07T09:45:33+09:00"
       },
       {
@@ -2247,7 +2238,18 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-07T00:02:02+09:00"
+        "last_at": "2026-12-07T23:15:30+09:00"
+      },
+      {
+        "id": "maia",
+        "name": [
+          "AI 업무분담 연구",
+          "AI task-allocation research",
+          "AI作業分担研究",
+          "AI任务分配研究"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-07T23:00:34+09:00"
       },
       {
         "id": "dcfault",
@@ -2284,6 +2286,25 @@
       }
     ],
     "entries": [
+      {
+        "id": "d3cc01a4183119f6",
+        "at": "2026-12-07T23:15:30+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 10
+      },
+      {
+        "id": "f8975ec733f58f42",
+        "at": "2026-12-07T23:00:34+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 12
+      },
       {
         "id": "0da5d41f7cdc57cf",
         "at": "2026-12-07T21:57:51+09:00",
@@ -3054,27 +3075,8 @@
           "document"
         ],
         "files": 4
-      },
-      {
-        "id": "914e40758459414f",
-        "at": "2026-12-04T16:58:53+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "a67416ca9cae59c8",
-        "at": "2026-12-04T15:02:44+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 3
       }
     ],
-    "pending_files": 0
+    "pending_files": 2
   }
 }
