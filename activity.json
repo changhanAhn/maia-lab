@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T21:14:47+09:00",
+  "generated_at": "2026-12-08T22:00:14+09:00",
   "content_updated_at": "2026-12-08T16:22:52+09:00",
-  "source_revision": "64b862185f30967bba0eff29ad29a6b6f2f3af5e",
+  "source_revision": "37ff025f58481f8bb21230e89683a35af6adb2ee",
   "cards": [
     {
       "id": "inline",
@@ -1822,20 +1822,20 @@
   ],
   "content_hash": "19554d54eb8009b9",
   "work": {
-    "collected_at": "2026-12-08T21:14:47+09:00",
+    "collected_at": "2026-12-08T22:00:14+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
       {
-        "id": "grants",
+        "id": "kdi",
         "name": [
-          "정부·민간 과제",
-          "Public and private applications",
-          "政府・民間研究申請",
-          "政府与民间项目申请"
+          "KDI 계통해석 프로그램 V7.8",
+          "KDI power-flow program V7.8",
+          "KDI 系統解析プログラム V7.8",
+          "KDI 电网潮流分析程序 V7.8"
         ],
-        "pending": 2,
-        "last_at": "2026-12-08T15:16:27+09:00"
+        "pending": 0,
+        "last_at": "2026-12-08T21:16:40+09:00"
       },
       {
         "id": "web",
@@ -1849,15 +1849,15 @@
         "last_at": "2026-12-08T21:11:59+09:00"
       },
       {
-        "id": "kdi",
+        "id": "grants",
         "name": [
-          "KDI 계통해석 프로그램 V7.8",
-          "KDI power-flow program V7.8",
-          "KDI 系統解析プログラム V7.8",
-          "KDI 电网潮流分析程序 V7.8"
+          "정부·민간 과제",
+          "Public and private applications",
+          "政府・民間研究申請",
+          "政府与民间项目申请"
         ],
         "pending": 0,
-        "last_at": "2026-12-08T17:57:04+09:00"
+        "last_at": "2026-12-08T15:16:27+09:00"
       },
       {
         "id": "runtime",
@@ -1905,6 +1905,15 @@
       }
     ],
     "entries": [
+      {
+        "id": "a7f7c02179103c03",
+        "at": "2026-12-08T21:16:40+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
       {
         "id": "2035b0723c56b676",
         "at": "2026-12-08T21:11:59+09:00",
@@ -2677,17 +2686,8 @@
           "data"
         ],
         "files": 2
-      },
-      {
-        "id": "8e5b04eda3d4135b",
-        "at": "2026-12-05T17:20:49+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 4
       }
     ],
-    "pending_files": 2
+    "pending_files": 0
   }
 }
