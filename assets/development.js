@@ -39,11 +39,11 @@ const AREAS=[
   field:['c:research-B-3'],tool:['t:ladder','t:runtime','t:inline','t:repeat','t:cellcontract','c:research-B-6'],meas:['c:AMAZON-ARA-FALL2026','t:amazon'],
   papers:['inline','repeat','ladder','sttt','cellcontract'],dataset:true},
  {id:'C',w:222,sub:['마이크로그리드 EMS · PV/ESS','Microgrid EMS · PV/ESS','マイクログリッドEMS・PV/ESS','微电网EMS · PV/ESS'],
-  tool:['t:energy','t:dcfault','c:research-C-3','c:research-C-4','c:research-C-5'],meas:['c:research-C-1','c:research-C-2','c:research-C-6'],papers:['energy','dc800v','reactor']},
+  tool:['t:kdi','t:energy','t:dcfault','c:research-C-3','c:research-C-4','c:research-C-5'],meas:['c:KDI-PREEVAL2026-2','c:research-C-1','c:research-C-2','c:research-C-6'],papers:['energy','dc800v','reactor']},
  {id:'D',w:148,sub:['공정 이벤트 동기 전력','Event-synced power','工程イベント同期電力','工序事件同步电力'],tool:['c:research-D-0']},
  {id:'E',w:152,sub:['PLC · 비전 · 데이터 실습','PLC · vision · data','PLC・ビジョン・データ実習','PLC · 视觉 · 数据实训'],field:['c:research-E-0','c:research-E-2'],papers:['research-E-3','research-E-4','research-E-5']}
 ];
-const TOPIC_AREA={ladder:'B',inline:'B',repeat:'B',runtime:'B',amazon:'B',cellcontract:'B',maia:'A',hari:'A',energy:'C',dcfault:'C'};
+const TOPIC_AREA={ladder:'B',inline:'B',repeat:'B',runtime:'B',amazon:'B',cellcontract:'B',maia:'A',hari:'A',energy:'C',dcfault:'C',kdi:'C'};
 const BANDS=[
  {id:'field',name:['현장·운영','On site','現場・運用','现场与运行'],sub:['설비·실습 운영','Equipment and classes in use','設備・実習の運用','设备与实训运行']},
  {id:'tool',name:['코드·도구','Code & tools','コード・ツール','代码与工具'],sub:['바뀌는 코드·자료','Code and data in change','更新中のコード・資料','修改中的代码与资料']},

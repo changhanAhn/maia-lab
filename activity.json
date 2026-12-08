@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:51:34+09:00",
+  "generated_at": "2026-12-08T21:14:47+09:00",
   "content_updated_at": "2026-12-08T16:22:52+09:00",
-  "source_revision": "e830ccd0dfa3f73cf078e0f77da7b9475d99745c",
+  "source_revision": "64b862185f30967bba0eff29ad29a6b6f2f3af5e",
   "cards": [
     {
       "id": "inline",
@@ -1822,10 +1822,21 @@
   ],
   "content_hash": "19554d54eb8009b9",
   "work": {
-    "collected_at": "2026-12-08T16:51:34+09:00",
+    "collected_at": "2026-12-08T21:14:47+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
+      {
+        "id": "grants",
+        "name": [
+          "정부·민간 과제",
+          "Public and private applications",
+          "政府・民間研究申請",
+          "政府与民间项目申请"
+        ],
+        "pending": 2,
+        "last_at": "2026-12-08T15:16:27+09:00"
+      },
       {
         "id": "web",
         "name": [
@@ -1835,18 +1846,18 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-08T16:51:06+09:00"
+        "last_at": "2026-12-08T21:11:59+09:00"
       },
       {
-        "id": "grants",
+        "id": "kdi",
         "name": [
-          "정부·민간 과제",
-          "Public and private applications",
-          "政府・民間研究申請",
-          "政府与民间项目申请"
+          "KDI 계통해석 프로그램 V7.8",
+          "KDI power-flow program V7.8",
+          "KDI 系統解析プログラム V7.8",
+          "KDI 电网潮流分析程序 V7.8"
         ],
         "pending": 0,
-        "last_at": "2026-12-08T15:16:27+09:00"
+        "last_at": "2026-12-08T17:57:04+09:00"
       },
       {
         "id": "runtime",
@@ -1894,6 +1905,42 @@
       }
     ],
     "entries": [
+      {
+        "id": "2035b0723c56b676",
+        "at": "2026-12-08T21:11:59+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 4
+      },
+      {
+        "id": "09573484dc035fb9",
+        "at": "2026-12-08T21:05:13+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "90a33df0a07451c2",
+        "at": "2026-12-08T21:03:05+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "f5b578ed8d4a7a93",
+        "at": "2026-12-08T17:57:04+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 3
+      },
       {
         "id": "6c9a79ed5d1e3738",
         "at": "2026-12-08T16:51:06+09:00",
@@ -1980,18 +2027,18 @@
         "files": 12
       },
       {
-        "id": "54170c06368c6eae",
+        "id": "3eed6035592a07e0",
         "at": "2026-12-08T12:22:47+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "data"
         ],
         "files": 129
       },
       {
-        "id": "64c29fbad57278e7",
+        "id": "d643f61ac956631e",
         "at": "2026-12-08T12:21:39+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2000,9 +2047,9 @@
         "files": 88
       },
       {
-        "id": "8098ee9a0185eb5c",
+        "id": "b696db67f8049308",
         "at": "2026-12-08T12:19:12+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2108,15 +2155,6 @@
         "files": 1
       },
       {
-        "id": "d88460954003ad65",
-        "at": "2026-12-06T23:28:28+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
         "id": "b1e2a63d88fda8d4",
         "at": "2026-12-06T23:28:28+09:00",
         "topic": "web",
@@ -2125,6 +2163,15 @@
           "data"
         ],
         "files": 8
+      },
+      {
+        "id": "8c8ce5dd9c53bf8b",
+        "at": "2026-12-06T23:28:28+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
       },
       {
         "id": "866a596c4d14f747",
@@ -2137,9 +2184,9 @@
         "files": 8
       },
       {
-        "id": "35d620f4eaa30341",
+        "id": "d980fa6053ec208b",
         "at": "2026-12-06T23:22:58+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
@@ -2164,9 +2211,9 @@
         "files": 1
       },
       {
-        "id": "b59d910159f3af4f",
+        "id": "77aee586a31636b9",
         "at": "2026-12-06T19:31:24+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2301,9 +2348,9 @@
         "files": 3
       },
       {
-        "id": "1d5e483fe9f69e9e",
+        "id": "03d97c37d0499c20",
         "at": "2026-12-06T17:18:17+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
@@ -2319,9 +2366,9 @@
         "files": 1
       },
       {
-        "id": "2a7ce35025a9e0d4",
+        "id": "03c7de3c5f6a36e5",
         "at": "2026-12-06T17:11:59+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
@@ -2408,27 +2455,27 @@
         "files": 5
       },
       {
-        "id": "9dbac7ed57c565f1",
+        "id": "de6d71ff8b7068e1",
         "at": "2026-12-06T15:37:12+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 1
       },
       {
-        "id": "61aca78f3c934dec",
+        "id": "05bd4e5eebe96291",
         "at": "2026-12-06T15:29:08+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 2
       },
       {
-        "id": "4cbf847ea171b64b",
+        "id": "135ebe8d9a422112",
         "at": "2026-12-06T15:26:56+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2437,9 +2484,9 @@
         "files": 283
       },
       {
-        "id": "3b48e5b88e8405ec",
+        "id": "f64fbf1126ac2a4e",
         "at": "2026-12-06T01:44:51+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2448,9 +2495,9 @@
         "files": 3
       },
       {
-        "id": "b92c796fade2689e",
+        "id": "4adbf10ff9d7af61",
         "at": "2026-12-06T01:41:19+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2459,9 +2506,9 @@
         "files": 3
       },
       {
-        "id": "7c0130fa80313757",
+        "id": "4998d0c3dbdedc77",
         "at": "2026-12-06T01:27:53+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2470,9 +2517,9 @@
         "files": 85
       },
       {
-        "id": "1dfb555fe8227434",
+        "id": "65206fae9fdf54ab",
         "at": "2026-12-05T19:40:44+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2481,9 +2528,9 @@
         "files": 35
       },
       {
-        "id": "02b5ae95c8a2f724",
+        "id": "68722613b15838f7",
         "at": "2026-12-05T19:08:05+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2491,9 +2538,9 @@
         "files": 2
       },
       {
-        "id": "e152ca8319a397f4",
+        "id": "f19531cead9d74c5",
         "at": "2026-12-05T19:04:09+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "document"
@@ -2501,9 +2548,9 @@
         "files": 3
       },
       {
-        "id": "d5cad1d87e2f6b36",
+        "id": "68befe3020d6ccf5",
         "at": "2026-12-05T18:53:57+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2511,9 +2558,9 @@
         "files": 2
       },
       {
-        "id": "75cb86895067a4e2",
+        "id": "7c0d628fdfdcbde9",
         "at": "2026-12-05T18:51:11+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2522,9 +2569,9 @@
         "files": 17
       },
       {
-        "id": "f197952cc0307c5c",
+        "id": "4a89a2d6717616a5",
         "at": "2026-12-05T18:47:29+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2532,9 +2579,9 @@
         "files": 2
       },
       {
-        "id": "05bd2f772b61d60f",
+        "id": "34beccaa343b17c3",
         "at": "2026-12-05T18:37:49+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2542,9 +2589,9 @@
         "files": 2
       },
       {
-        "id": "3f9337a60f19cbaf",
+        "id": "260b6774b40fafae",
         "at": "2026-12-05T18:31:49+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2553,9 +2600,9 @@
         "files": 14
       },
       {
-        "id": "5a5308d25116e77a",
+        "id": "f292084d74cd4bb9",
         "at": "2026-12-05T18:31:02+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2563,9 +2610,9 @@
         "files": 2
       },
       {
-        "id": "7dcfc0cd1dbee328",
+        "id": "8e31c8c0d6061f20",
         "at": "2026-12-05T18:23:24+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2573,9 +2620,9 @@
         "files": 2
       },
       {
-        "id": "301e0c697c90106b",
+        "id": "34cbfebb63fb1709",
         "at": "2026-12-05T18:16:34+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2583,9 +2630,9 @@
         "files": 2
       },
       {
-        "id": "b3bda2aa0ec0920e",
+        "id": "6805e3d34b2c79b4",
         "at": "2026-12-05T18:10:56+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2593,18 +2640,18 @@
         "files": 2
       },
       {
-        "id": "1dc764c679f8f769",
+        "id": "fee9b6a28ea725a3",
         "at": "2026-12-05T18:03:25+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 7
       },
       {
-        "id": "8c9cc3db8860e44b",
+        "id": "b330ba10c60200a0",
         "at": "2026-12-05T17:59:14+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2612,9 +2659,9 @@
         "files": 2
       },
       {
-        "id": "9fd13662000e8005",
+        "id": "287ab64f92638c09",
         "at": "2026-12-05T17:48:31+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2622,9 +2669,9 @@
         "files": 2
       },
       {
-        "id": "fbe683cd3c88042b",
+        "id": "f05d107998e6ab63",
         "at": "2026-12-05T17:30:15+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data"
@@ -2632,54 +2679,15 @@
         "files": 2
       },
       {
-        "id": "ae145d352ccf67a2",
+        "id": "8e5b04eda3d4135b",
         "at": "2026-12-05T17:20:49+09:00",
-        "topic": "grants",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 4
-      },
-      {
-        "id": "625abb56f36d8e3a",
-        "at": "2026-12-05T17:15:52+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "1d60fd77744c89d7",
-        "at": "2026-12-05T17:04:46+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "4c7a11a309ddff92",
-        "at": "2026-12-05T17:02:42+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "752319fdd7689265",
-        "at": "2026-12-05T11:49:55+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 2
       }
     ],
-    "pending_files": 0
+    "pending_files": 2
   }
 }
