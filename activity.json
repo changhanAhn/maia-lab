@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:16:45+09:00",
-  "content_updated_at": "2026-12-07T23:07:53+09:00",
-  "source_revision": "1b069d23d77cc5f41acd1f6e65c07479ad61d71a",
+  "generated_at": "2026-12-08T16:51:34+09:00",
+  "content_updated_at": "2026-12-08T16:22:52+09:00",
+  "source_revision": "e830ccd0dfa3f73cf078e0f77da7b9475d99745c",
   "cards": [
     {
       "id": "inline",
@@ -780,37 +780,6 @@
       "fingerprint": "07afb775f11f6455"
     },
     {
-      "id": "KERI-ACDC2026",
-      "group": "grants",
-      "name": [
-        "한국전기연구원 · 광역 AC/DC 하이브리드 배전계통 기준모델",
-        "KERI · wide-area AC/DC hybrid distribution reference model",
-        "韓国電気研究院・広域AC/DCハイブリッド配電系統の基準モデル",
-        "韩国电气研究院 · 广域AC/DC混合配电系统基准模型"
-      ],
-      "now": [
-        "준비",
-        "Preparing",
-        "準備中",
-        "准备中"
-      ],
-      "last": [
-        "실시간 시뮬레이터 기반 기준모델 · 기술제안서 작성",
-        "reference model on a real-time simulator · proposal drafting",
-        "リアルタイムシミュレータによる基準モデル・技術提案書作成",
-        "基于实时仿真器的基准模型 · 技术建议书撰写"
-      ],
-      "next": [
-        "연구계획서 작성·검토",
-        "Draft and check research plan",
-        "研究計画の作成・確認",
-        "撰写并检查研究计划"
-      ],
-      "href": "grants.html#KERI-ACDC2026",
-      "date": "",
-      "fingerprint": "456b93d213ad09b7"
-    },
-    {
       "id": "GBTP-TECHDOCTOR",
       "group": "grants",
       "name": [
@@ -873,37 +842,6 @@
       "fingerprint": "78c431ba425d5cba"
     },
     {
-      "id": "KEIT661-ITEM5",
-      "group": "grants",
-      "name": [
-        "산업부 기계장비 AI 품질검사",
-        "MOTIE machinery call · AI quality inspection",
-        "産業通商部 機械装備 AI品質検査",
-        "产业通商部 机械装备 AI质量检测"
-      ],
-      "now": [
-        "기관 협의",
-        "Partner talks",
-        "機関連携協議",
-        "机构协商"
-      ],
-      "last": [
-        "품질검사 범용화·패키지화 · 참여기관 협의",
-        "generalised, packaged inspection · partner talks",
-        "品質検査の汎用化・パッケージ化 · 参加機関と協議中",
-        "质量检测通用化与打包 · 与参与单位协商中"
-      ],
-      "next": [
-        "참여기관·역할 협의",
-        "Agree partners and roles",
-        "参加機関・役割の協議",
-        "商定参与机构与分工"
-      ],
-      "href": "grants.html#KEIT661-ITEM5",
-      "date": "",
-      "fingerprint": "547b0b09887d6f02"
-    },
-    {
       "id": "MFGAX2027",
       "group": "grants",
       "name": [
@@ -944,119 +882,26 @@
         "NRF 2027 个人基础研究"
       ],
       "now": [
-        "준비",
-        "Preparing",
-        "準備中",
-        "准备中"
+        "제출 완료",
+        "Submitted",
+        "提出済み",
+        "已提交"
       ],
       "last": [
-        "연구책임자 제출 완료",
-        "Submitted by the principal investigator",
-        "研究責任者の提出完了",
-        "项目负责人已提交"
+        "기관 승인 · 접수 완료",
+        "Institution approved · application lodged",
+        "機関承認・受付完了",
+        "机构审批通过 · 已完成受理"
       ],
       "next": [
-        "12/8 기관 승인",
-        "Institutional approval, 8 Dec",
-        "12/8 機関承認",
-        "12/8 机构审批"
+        "선정평가 결과 확인",
+        "Selection review result",
+        "選定評価の結果確認",
+        "查看遴选评审结果"
       ],
       "href": "grants.html#NRF2027",
-      "date": "2026-12-03",
-      "fingerprint": "26994598ad279920"
-    },
-    {
-      "id": "DGTP-PLANSUPPORT",
-      "group": "grants",
-      "name": [
-        "대구TP R&D 과제 발굴·기획 지원",
-        "Daegu TP R&D planning support",
-        "大邱TP R&D課題発掘・企画支援",
-        "大邱TP研发项目发掘与规划支持"
-      ],
-      "now": [
-        "회신 대기",
-        "Awaiting reply",
-        "回答待ち",
-        "等待回复"
-      ],
-      "last": [
-        "신청서 초안 작성 · 접수 가능 여부 회신 대기",
-        "application drafted · awaiting intake confirmation",
-        "申請書の草稿作成 · 受付可否の回答待ち",
-        "已撰写申请草稿 · 等待受理条件答复"
-      ],
-      "next": [
-        "기관 회신 확인",
-        "Check partner reply",
-        "機関からの回答確認",
-        "查看机构回复"
-      ],
-      "href": "grants.html#DGTP-PLANSUPPORT",
-      "date": "",
-      "fingerprint": "ab3a073829c40d23"
-    },
-    {
-      "id": "DIP-AIROBOT2026",
-      "group": "grants",
-      "name": [
-        "DIP 대구 글로벌 AI로봇 특화지구",
-        "DIP Daegu global AI-robotics district",
-        "DIP 大邱グローバルAIロボット特化地区",
-        "DIP大邱全球AI机器人特色区"
-      ],
-      "now": [
-        "초안 작성",
-        "Drafted",
-        "草稿作成",
-        "草稿已编写"
-      ],
-      "last": [
-        "제안 초안 작성 · 주관 로봇기업·AI 기업 협력 필요",
-        "proposal drafted · lead robot and AI partners needed",
-        "提案草稿作成 · 主幹ロボット企業・AI企業との連携が必要",
-        "已撰写提案草稿 · 需落实牵头机器人企业与AI企业"
-      ],
-      "next": [
-        "신청 조건 확인·제안 검토",
-        "Check terms and proposal",
-        "申請条件・提案の確認",
-        "核实申请条件并检查提案"
-      ],
-      "href": "grants.html#DIP-AIROBOT2026",
-      "date": "",
-      "fingerprint": "61d38b7247bca568"
-    },
-    {
-      "id": "PTP-DIGITAL2027",
-      "group": "grants",
-      "name": [
-        "포항TP 지역 자율형 디지털 혁신프로젝트",
-        "Pohang TP regional digital project",
-        "浦項TP 地域自律型デジタル事業",
-        "浦项TP区域自主数字化项目"
-      ],
-      "now": [
-        "초안 작성",
-        "Drafted",
-        "草稿作成",
-        "草稿已编写"
-      ],
-      "last": [
-        "제안 초안 작성 · 경북 공급기업·수요처 협력 필요",
-        "proposal drafted · Gyeongbuk supplier and user partners needed",
-        "提案草稿作成 · 慶北の供給企業・需要先との連携が必要",
-        "已撰写提案草稿 · 需落实庆北供应企业与需求方"
-      ],
-      "next": [
-        "신청 조건 확인·제안 검토",
-        "Check terms and proposal",
-        "申請条件・提案の確認",
-        "核实申请条件并检查提案"
-      ],
-      "href": "grants.html#PTP-DIGITAL2027",
-      "date": "",
-      "fingerprint": "2057fd471109dd49"
+      "date": "2026-12-08",
+      "fingerprint": "34c6b5f025fcd4e5"
     },
     {
       "id": "LGES-BIC2027",
@@ -1074,20 +919,20 @@
         "准备中"
       ],
       "last": [
-        "주제 변경 · 직류 보호협조 입력 초안",
-        "Topic changed · DC protection draft",
-        "テーマ変更・直流保護協調の入力草稿",
-        "主题变更 · 直流保护协调填报草稿"
+        "연구책임자 가입 신청",
+        "PI registration requested",
+        "研究責任者の登録申請",
+        "已申请项目负责人注册"
       ],
       "next": [
-        "12/18 회원가입 · 12/31 제안서 제출",
-        "Registration 18 Dec · proposal 31 Dec",
-        "12/18 会員登録・12/31 提案書提出",
-        "12/18 注册 · 12/31 提交提案书"
+        "가입 승인 · 12/31 제안서 제출",
+        "Registration approval · proposal 31 Dec",
+        "登録承認・12/31 提案書提出",
+        "注册批准 · 12/31 提交提案书"
       ],
       "href": "grants.html#LGES-BIC2027",
-      "date": "2026-12-04",
-      "fingerprint": "ce95feae8ee9908e"
+      "date": "2026-12-08",
+      "fingerprint": "e9ce36d0cc1dbf99"
     },
     {
       "id": "SAMSUNG_STF_2027",
@@ -1183,37 +1028,6 @@
       "fingerprint": "ea20d105a8190be3"
     },
     {
-      "id": "CISCO-SEMIREL",
-      "group": "grants",
-      "name": [
-        "Cisco Research · 반도체 신뢰성 RFP",
-        "Cisco Research · Semiconductor Reliability RFP",
-        "Cisco Research · 半導体信頼性 RFP",
-        "Cisco Research · 半导体可靠性 RFP"
-      ],
-      "now": [
-        "제출 완료",
-        "Submitted",
-        "提出済み",
-        "已提交"
-      ],
-      "last": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "next": [
-        "심사·선정 결과 확인",
-        "Application decision",
-        "審査・採択結果の確認",
-        "查看评审或遴选结果"
-      ],
-      "href": "grants.html#CISCO-SEMIREL",
-      "date": "2026-10-26",
-      "fingerprint": "24ce776c88c883af"
-    },
-    {
       "id": "MOZILLA-HSAI2027",
       "group": "grants",
       "name": [
@@ -1243,37 +1057,6 @@
       "href": "grants.html#MOZILLA-HSAI2027",
       "date": "2026-10-26",
       "fingerprint": "234a3c469375a68d"
-    },
-    {
-      "id": "RENAISSANCE-AIMATH2026",
-      "group": "grants",
-      "name": [
-        "Renaissance Philanthropy · AI for Math Fund",
-        "Renaissance Philanthropy · AI for Math Fund",
-        "Renaissance Philanthropy · AI for Math Fund",
-        "Renaissance Philanthropy · AI for Math Fund"
-      ],
-      "now": [
-        "제출 완료",
-        "Submitted",
-        "提出済み",
-        "已提交"
-      ],
-      "last": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "next": [
-        "심사·선정 결과 확인",
-        "Application decision",
-        "審査・採択結果の確認",
-        "查看评审或遴选结果"
-      ],
-      "href": "grants.html#RENAISSANCE-AIMATH2026",
-      "date": "2026-10-26",
-      "fingerprint": "87d0399190b110ae"
     },
     {
       "id": "AIEI4-2026",
@@ -1493,99 +1276,6 @@
       "fingerprint": "c644d717f43a8519"
     },
     {
-      "id": "SLOAN-TECH2027",
-      "group": "grants",
-      "name": [
-        "Alfred P. Sloan Foundation · Technology",
-        "Alfred P. Sloan Foundation · Technology",
-        "Alfred P. Sloan Foundation · Technology",
-        "Alfred P. Sloan Foundation · Technology"
-      ],
-      "now": [
-        "초안 작성",
-        "Drafted",
-        "草稿作成",
-        "草稿已编写"
-      ],
-      "last": [
-        "래더 검증 공개 벤치마크 · 의향서 초안·공식 조건 확인 중",
-        "open ladder benchmark · LOI draft and terms verification",
-        "ラダー検証の公開ベンチマーク · 意向書草稿・公式条件を確認中",
-        "梯形图验证公开基准 · 意向书草稿与官方条件核实中"
-      ],
-      "next": [
-        "신청 조건 확인·제안 검토",
-        "Check terms and proposal",
-        "申請条件・提案の確認",
-        "核实申请条件并检查提案"
-      ],
-      "href": "grants.html#SLOAN-TECH2027",
-      "date": "",
-      "fingerprint": "653caf77a13e8ca1"
-    },
-    {
-      "id": "CRF-ROUND2",
-      "group": "grants",
-      "name": [
-        "Corrigibility Research Fund · Round 2",
-        "Corrigibility Research Fund · Round 2",
-        "Corrigibility Research Fund · Round 2",
-        "Corrigibility Research Fund · Round 2"
-      ],
-      "now": [
-        "제출 완료",
-        "Submitted",
-        "提出済み",
-        "已提交"
-      ],
-      "last": [
-        "신청서 제출 · 심사 결과 대기",
-        "application submitted · awaiting decision",
-        "申請書提出済み · 審査結果待ち",
-        "已提交申请书 · 等待评审结果"
-      ],
-      "next": [
-        "심사·선정 결과 확인",
-        "Application decision",
-        "審査・採択結果の確認",
-        "查看评审或遴选结果"
-      ],
-      "href": "grants.html#CRF-ROUND2",
-      "date": "",
-      "fingerprint": "82d4be879df37bba"
-    },
-    {
-      "id": "ETH-ESP2026",
-      "group": "grants",
-      "name": [
-        "Ethereum Foundation · ESP",
-        "Ethereum Foundation · ESP",
-        "Ethereum Foundation · ESP",
-        "Ethereum Foundation · ESP"
-      ],
-      "now": [
-        "초안 작성",
-        "Drafted",
-        "草稿作成",
-        "草稿已编写"
-      ],
-      "last": [
-        "형식검증 트랙 영문 제안서 초안 · 미제출",
-        "formal-verification proposal drafted · not submitted",
-        "形式検証の英文提案草稿 · 未提出",
-        "形式化验证英文提案草稿 · 尚未提交"
-      ],
-      "next": [
-        "신청 조건 확인·제안 검토",
-        "Check terms and proposal",
-        "申請条件・提案の確認",
-        "核实申请条件并检查提案"
-      ],
-      "href": "grants.html#ETH-ESP2026",
-      "date": "",
-      "fingerprint": "3814daa2de382758"
-    },
-    {
       "id": "MAZAK-RD2026",
       "group": "grants",
       "name": [
@@ -1595,26 +1285,26 @@
         "Mazak Foundation · 研发资助"
       ],
       "now": [
-        "초안 작성",
-        "Drafted",
-        "草稿作成",
-        "草稿已编写"
+        "제출 완료",
+        "Submitted",
+        "提出済み",
+        "已提交"
       ],
       "last": [
-        "제조 교육 라인 실측 기반 제안서 초안 · 미제출",
-        "proposal drafted from measurements on our training line · not yet submitted",
-        "製造教育ラインの実測に基づく提案書草稿 · 未提出",
-        "基于制造教学产线实测的提案草稿 · 尚未提交"
+        "제조 교육 라인 실측 기반 제안서 제출 · 2027년 3월 결과 통보",
+        "proposal based on measurements on our training line submitted · results due March 2027",
+        "製造教育ラインの実測に基づく提案書を提出・2027年3月に結果通知",
+        "已提交基于制造教学产线实测的提案 · 2027年3月通知结果"
       ],
       "next": [
-        "신청 조건 확인·제안 검토",
-        "Check terms and proposal",
-        "申請条件・提案の確認",
-        "核实申请条件并检查提案"
+        "심사·선정 결과 확인",
+        "Application decision",
+        "審査・採択結果の確認",
+        "查看评审或遴选结果"
       ],
       "href": "grants.html#MAZAK-RD2026",
       "date": "",
-      "fingerprint": "f37d7dfbe98040e2"
+      "fingerprint": "b644fdd699d85f40"
     },
     {
       "id": "MITSOLVE-LEARNING2027",
@@ -1646,37 +1336,6 @@
       "href": "grants.html#MITSOLVE-LEARNING2027",
       "date": "",
       "fingerprint": "f6c992e1eb44a4ff"
-    },
-    {
-      "id": "ANTHROPIC-AIS2026",
-      "group": "support",
-      "name": [
-        "Anthropic · AI for Science",
-        "Anthropic · AI for Science",
-        "Anthropic · AI for Science",
-        "Anthropic · AI for Science"
-      ],
-      "now": [
-        "제출 완료",
-        "Submitted",
-        "提出済み",
-        "已提交"
-      ],
-      "last": [
-        "연구지원 신청 제출",
-        "Research-support application sent",
-        "研究支援申請を提出",
-        "已提交研究支持申请"
-      ],
-      "next": [
-        "심사·선정 결과 확인",
-        "Application decision",
-        "審査・採択結果の確認",
-        "查看评审或遴选结果"
-      ],
-      "href": "grants.html#ANTHROPIC-AIS2026",
-      "date": "2026-10-28",
-      "fingerprint": "dae01a2510d8d8fa"
     },
     {
       "id": "GEMINI-ACAD2026",
@@ -1743,6 +1402,40 @@
   ],
   "events": [
     {
+      "id": "NRF2027",
+      "date": "2026-12-08",
+      "name": [
+        "NRF 2027 개인기초연구",
+        "NRF 2027 basic research",
+        "NRF 2027 個人基礎研究",
+        "NRF 2027 个人基础研究"
+      ],
+      "text": [
+        "기관 승인 · 접수 완료",
+        "Institution approved · application lodged",
+        "機関承認・受付完了",
+        "机构审批通过 · 已完成受理"
+      ],
+      "href": "grants.html#NRF2027"
+    },
+    {
+      "id": "LGES-BIC2027",
+      "date": "2026-12-08",
+      "name": [
+        "LG에너지솔루션 BIC-K",
+        "LG Energy Solution BIC-K",
+        "LGエナジーソリューション BIC-K",
+        "LG新能源 BIC-K"
+      ],
+      "text": [
+        "연구책임자 가입 신청",
+        "PI registration requested",
+        "研究責任者の登録申請",
+        "已申请项目负责人注册"
+      ],
+      "href": "grants.html#LGES-BIC2027"
+    },
+    {
       "id": "KDI-PREEVAL2026-2",
       "date": "2026-12-07",
       "name": [
@@ -1758,40 +1451,6 @@
         "电网潮流分析（V7.8）完成"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2"
-    },
-    {
-      "id": "LGES-BIC2027",
-      "date": "2026-12-04",
-      "name": [
-        "LG에너지솔루션 BIC-K",
-        "LG Energy Solution BIC-K",
-        "LGエナジーソリューション BIC-K",
-        "LG新能源 BIC-K"
-      ],
-      "text": [
-        "주제 변경 · 직류 보호협조 입력 초안",
-        "Topic changed · DC protection draft",
-        "テーマ変更・直流保護協調の入力草稿",
-        "主题变更 · 直流保护协调填报草稿"
-      ],
-      "href": "grants.html#LGES-BIC2027"
-    },
-    {
-      "id": "NRF2027",
-      "date": "2026-12-03",
-      "name": [
-        "NRF 2027 개인기초연구",
-        "NRF 2027 basic research",
-        "NRF 2027 個人基礎研究",
-        "NRF 2027 个人基础研究"
-      ],
-      "text": [
-        "연구책임자 제출 완료",
-        "Submitted by the principal investigator",
-        "研究責任者の提出完了",
-        "项目负责人已提交"
-      ],
-      "href": "grants.html#NRF2027"
     },
     {
       "id": "maia-index",
@@ -1913,23 +1572,6 @@
       "href": "grants.html#GEMINI-ACAD2026"
     },
     {
-      "id": "ANTHROPIC-AIS2026",
-      "date": "2026-10-28",
-      "name": [
-        "Anthropic · AI for Science",
-        "Anthropic · AI for Science",
-        "Anthropic · AI for Science",
-        "Anthropic · AI for Science"
-      ],
-      "text": [
-        "연구지원 신청 제출",
-        "Research-support application sent",
-        "研究支援申請を提出",
-        "已提交研究支持申请"
-      ],
-      "href": "grants.html#ANTHROPIC-AIS2026"
-    },
-    {
       "id": "AIEI4-2026",
       "date": "2026-10-28",
       "name": [
@@ -2015,23 +1657,6 @@
       "href": "grants.html#SAMSUNG_STF_2027"
     },
     {
-      "id": "RENAISSANCE-AIMATH2026",
-      "date": "2026-10-26",
-      "name": [
-        "Renaissance Philanthropy · AI for Math Fund",
-        "Renaissance Philanthropy · AI for Math Fund",
-        "Renaissance Philanthropy · AI for Math Fund",
-        "Renaissance Philanthropy · AI for Math Fund"
-      ],
-      "text": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "href": "grants.html#RENAISSANCE-AIMATH2026"
-    },
-    {
       "id": "MOZILLA-HSAI2027",
       "date": "2026-10-26",
       "name": [
@@ -2098,23 +1723,6 @@
         "已提交申请"
       ],
       "href": "grants.html#FORESIGHT-NODES2026"
-    },
-    {
-      "id": "CISCO-SEMIREL",
-      "date": "2026-10-26",
-      "name": [
-        "Cisco Research · 반도체 신뢰성 RFP",
-        "Cisco Research · Semiconductor Reliability RFP",
-        "Cisco Research · 半導体信頼性 RFP",
-        "Cisco Research · 半导体可靠性 RFP"
-      ],
-      "text": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "href": "grants.html#CISCO-SEMIREL"
     },
     {
       "id": "AMAZON-ARA-FALL2026",
@@ -2210,25 +1818,14 @@
     "KDI-PREEVAL2026-2",
     "NRF2027",
     "research-E-3",
-    "ANTHROPIC-AIS2026"
+    "OPENAI-RAP2026"
   ],
-  "content_hash": "cd1353359474f606",
+  "content_hash": "19554d54eb8009b9",
   "work": {
-    "collected_at": "2026-12-07T23:16:45+09:00",
+    "collected_at": "2026-12-08T16:51:34+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
-      {
-        "id": "grants",
-        "name": [
-          "정부·민간 과제",
-          "Public and private applications",
-          "政府・民間研究申請",
-          "政府与民间项目申请"
-        ],
-        "pending": 2,
-        "last_at": "2026-12-07T09:45:33+09:00"
-      },
       {
         "id": "web",
         "name": [
@@ -2238,7 +1835,29 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-07T23:15:30+09:00"
+        "last_at": "2026-12-08T16:51:06+09:00"
+      },
+      {
+        "id": "grants",
+        "name": [
+          "정부·민간 과제",
+          "Public and private applications",
+          "政府・民間研究申請",
+          "政府与民间项目申请"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-08T15:16:27+09:00"
+      },
+      {
+        "id": "runtime",
+        "name": [
+          "검사·계측 런타임",
+          "Inspection and measurement runtime",
+          "検査・計測ランタイム",
+          "检测与测量运行环境"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-08T12:54:15+09:00"
       },
       {
         "id": "maia",
@@ -2272,20 +1891,134 @@
         ],
         "pending": 0,
         "last_at": "2026-12-04T12:02:32+09:00"
-      },
-      {
-        "id": "runtime",
-        "name": [
-          "검사·계측 런타임",
-          "Inspection and measurement runtime",
-          "検査・計測ランタイム",
-          "检测与测量运行环境"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-01T15:09:37+09:00"
       }
     ],
     "entries": [
+      {
+        "id": "6c9a79ed5d1e3738",
+        "at": "2026-12-08T16:51:06+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 21
+      },
+      {
+        "id": "c88bde82f92fa923",
+        "at": "2026-12-08T15:48:59+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "503ae4c6fb865c86",
+        "at": "2026-12-08T15:48:36+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "c02b8de88517ccdb",
+        "at": "2026-12-08T15:46:49+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 4
+      },
+      {
+        "id": "9d27c2ac72167a51",
+        "at": "2026-12-08T15:16:27+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 2
+      },
+      {
+        "id": "a0a5d43eed9e115b",
+        "at": "2026-12-08T15:00:26+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "bbc486d8103c0a66",
+        "at": "2026-12-08T14:38:36+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 2
+      },
+      {
+        "id": "e8e876b1483a6330",
+        "at": "2026-12-08T13:36:39+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 2
+      },
+      {
+        "id": "0cb0021333065f73",
+        "at": "2026-12-08T12:54:15+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 12
+      },
+      {
+        "id": "54170c06368c6eae",
+        "at": "2026-12-08T12:22:47+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 129
+      },
+      {
+        "id": "64c29fbad57278e7",
+        "at": "2026-12-08T12:21:39+09:00",
+        "topic": "grants",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 88
+      },
+      {
+        "id": "8098ee9a0185eb5c",
+        "at": "2026-12-08T12:19:12+09:00",
+        "topic": "grants",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 6
+      },
+      {
+        "id": "2472e9e1434f4f23",
+        "at": "2026-12-08T11:34:41+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
       {
         "id": "d3cc01a4183119f6",
         "at": "2026-12-07T23:15:30+09:00",
@@ -2945,138 +2678,8 @@
           "data"
         ],
         "files": 2
-      },
-      {
-        "id": "ac7034962f745de8",
-        "at": "2026-12-05T10:05:05+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 4
-      },
-      {
-        "id": "36f39f7bd1596092",
-        "at": "2026-12-05T09:12:11+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data"
-        ],
-        "files": 1
-      },
-      {
-        "id": "7b9f0c2f5996d76f",
-        "at": "2026-12-05T09:07:03+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 4
-      },
-      {
-        "id": "d308301d7039b55a",
-        "at": "2026-12-05T08:57:45+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 5
-      },
-      {
-        "id": "f39ebeb73aa3d8de",
-        "at": "2026-12-05T08:53:38+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 2
-      },
-      {
-        "id": "58dd334ee59fb389",
-        "at": "2026-12-04T23:48:13+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 4
-      },
-      {
-        "id": "14186b66eac4a62c",
-        "at": "2026-12-04T23:36:07+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "6554855a801956a8",
-        "at": "2026-12-04T23:35:23+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 5
-      },
-      {
-        "id": "d70755a82891c9c9",
-        "at": "2026-12-04T23:25:26+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 8
-      },
-      {
-        "id": "a88e9e106064cb95",
-        "at": "2026-12-04T23:24:31+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "113ae6dd566f978c",
-        "at": "2026-12-04T23:06:41+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 11
-      },
-      {
-        "id": "58fbeeca108f74f4",
-        "at": "2026-12-04T22:17:38+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "17d77a2f8798ae02",
-        "at": "2026-12-04T18:22:47+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 4
       }
     ],
-    "pending_files": 2
+    "pending_files": 0
   }
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-published="2026-12-07" lang="ko">
+<html data-published="2026-12-08" lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="AI for Energy &amp; Manufacturing Lab">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="assets/site.css?v=20261024a">
+<link rel="stylesheet" href="assets/site.css?v=20261208a">
 <style>
 .head{position:absolute;left:56px;top:68px;width:1168px}
 .head .ck{color:var(--acc);font-size:12px}
@@ -28,6 +28,8 @@
 .dem{position:absolute;left:868px;top:184px;width:356px;height:478px;display:flex;flex-direction:column}
 .rows{display:flex;flex-direction:column;margin-top:5px;flex:1;min-height:0;justify-content:space-between;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(236,232,225,.25) transparent}
 .gov .rows,.prv .rows,.dem .rows{justify-content:flex-start;padding-right:4px}
+/* the shorter government and survey lists spread over their card so each item has room; they only scroll if they outgrow it */
+.gov .gr,.dem .gr{flex:1 0 auto;max-height:96px}
 .gr{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:5px 0;border-top:1px solid rgba(236,232,225,.07)}
 .gr:first-child{border-top:0}
 .gr .d{font-family:var(--mono);font-size:11.5px;color:#9fb8d0}
@@ -37,7 +39,7 @@
 .prv .gr{padding:2px 0}
 .prv .gr b{font-size:12px;line-height:1.2}
 .prv .gr small{font-size:10.5px;line-height:1.25;margin-top:0}
-.dem .gr{grid-template-columns:44px 1fr;padding:0}
+.dem .gr{grid-template-columns:44px 1fr;padding:4px 0}
 .dem .gr b{font-size:11.5px;line-height:1.2}
 .dem .gr small{font-size:10.5px;margin-top:0;line-height:1.25}
 .s-sub,.s-ini,.s-loi{color:#9fb8d0;border-color:rgba(159,184,208,.5)}
@@ -47,6 +49,7 @@
 @media (max-width:900px),(max-height:500px){
   .rows,.gov .rows,.prv .rows,.dem .rows{overflow:visible;padding-right:0;justify-content:flex-start}
   .gr{padding:7px 0!important}
+  .gov .gr,.dem .gr{flex:none;max-height:none}
 }
 </style>
 </head>
@@ -74,14 +77,14 @@
     <div class="rows" id="demRows"></div>
   </div>
 
-  <div class="foot"><a href="record.html" data-ko="← 실적" data-en="← Track record">← 실적</a><span>Esc</span><span class="r" data-asof data-ko="2026년 10월 29일 기준" data-en="As of 29 October 2026">2026년 12월 7일 기준</span></div>
+  <div class="foot"><a href="record.html" data-ko="← 실적" data-en="← Track record">← 실적</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 8일 기준" data-en="As of 8 December 2026" data-ja="2026年12月8日時点" data-zh="截至2026年12月8日">2026년 12월 8일 기준</span></div>
 
 </div></div>
 <script>
 // [when, ko title, en title, ko detail, en detail, status]
 const GOV = [
   [
-    "11/05",
+    "11/25",
     "KDI 예타·사업계획 적정성 검토 외부연구진",
     "KDI feasibility and project-plan review team",
     "전력계통 안정화 설비 사업 · 수요 분야 · 전압표 기반 설비 대수 타당성 분석 · 계통해석(V7.8) 완료",
@@ -97,15 +100,6 @@ const GOV = [
     "planning-member application sent",
     "sub",
     "KETEP-PLANNING2027"
-  ],
-  [
-    "11/20",
-    "한국전기연구원 · 광역 AC/DC 하이브리드 배전계통 기준모델",
-    "KERI · wide-area AC/DC hybrid distribution reference model",
-    "실시간 시뮬레이터 기반 기준모델 · 기술제안서 작성",
-    "reference model on a real-time simulator · proposal drafting",
-    "pre",
-    "KERI-ACDC2026"
   ],
   [
     "11/14",
@@ -126,15 +120,6 @@ const GOV = [
     "GRAIL-GENESIS-T8"
   ],
   [
-    "11/20",
-    "산업부 기계장비 AI 품질검사",
-    "MOTIE machinery call · AI quality inspection",
-    "품질검사 범용화·패키지화 · 참여기관 협의",
-    "generalised, packaged inspection · partner talks",
-    "partner",
-    "KEIT661-ITEM5"
-  ],
-  [
     "2027",
     "KEIT 2027 제조AX 산업기술R&D",
     "KEIT 2027 manufacturing-AX R&amp;D",
@@ -147,37 +132,10 @@ const GOV = [
     "12/08",
     "NRF 2027 개인기초연구",
     "NRF 2027 basic research",
-    "배전망 운전가능영역 · 연구책임자 제출 완료 · 기관 승인(12/8)",
-    "distribution-grid operating envelope · submitted by the PI · institutional approval (8 Dec)",
-    "pre",
+    "배전망 운전가능영역 · 연구책임자 제출(12/3) · 기관 승인 완료(12/8)",
+    "distribution-grid operating envelope · submitted by the PI (3 Dec) · institution approved (8 Dec)",
+    "sub",
     "NRF2027"
-  ],
-  [
-    "10/27",
-    "대구TP R&D 과제 발굴·기획 지원",
-    "Daegu TP R&D planning support",
-    "신청서 초안 작성 · 접수 가능 여부 회신 대기",
-    "application drafted · awaiting intake confirmation",
-    "wait",
-    "DGTP-PLANSUPPORT"
-  ],
-  [
-    "11/16",
-    "DIP 대구 글로벌 AI로봇 특화지구",
-    "DIP Daegu global AI-robotics district",
-    "제안 초안 작성 · 주관 로봇기업·AI 기업 협력 필요",
-    "proposal drafted · lead robot and AI partners needed",
-    "draft",
-    "DIP-AIROBOT2026"
-  ],
-  [
-    "11/05",
-    "포항TP 지역 자율형 디지털 혁신프로젝트",
-    "Pohang TP regional digital project",
-    "제안 초안 작성 · 경북 공급기업·수요처 협력 필요",
-    "proposal drafted · Gyeongbuk supplier and user partners needed",
-    "draft",
-    "PTP-DIGITAL2027"
   ]
 ];
 const PRV = [
@@ -185,8 +143,8 @@ const PRV = [
     "12/31",
     "LG에너지솔루션 BIC-K",
     "LG Energy Solution BIC-K",
-    "1,500 V급 LFP ESS 랙 직류 보호협조 · 제안 준비(마감 12/31)",
-    "DC protection coordination for 1,500 V LFP ESS racks · proposal in preparation (due 31 Dec)",
+    "1,500 V급 LFP ESS 랙 직류 보호협조 · 연구책임자 가입 승인 대기 · 제안서 마감 12/31",
+    "DC protection coordination for 1,500 V LFP ESS racks · PI registration awaiting approval · proposal due 31 Dec",
     "pre",
     "LGES-BIC2027"
   ],
@@ -219,30 +177,12 @@ const PRV = [
   ],
   [
     "10/26",
-    "Cisco Research · 반도체 신뢰성 RFP",
-    "Cisco Research · Semiconductor Reliability RFP",
-    "전력반도체 마모·잔여수명 예측과 보정된 불확실도",
-    "power-device wear-out and remaining life",
-    "sub",
-    "CISCO-SEMIREL"
-  ],
-  [
-    "10/26",
     "Mozilla Foundation · Human-Scale AI Incubator",
     "Mozilla Foundation · Human-Scale AI Incubator",
     "교육생에게 재촬영 시점을 알리는 소형 비전 검사",
     "local vision check that tells trainees to re-shoot",
     "ini",
     "MOZILLA-HSAI2027"
-  ],
-  [
-    "10/26",
-    "Renaissance Philanthropy · AI for Math Fund",
-    "Renaissance Philanthropy · AI for Math Fund",
-    "이산 전이계 불변량 합성의 기계 검증 공개 벤치마크",
-    "machine-checked invariant synthesis benchmark",
-    "sub",
-    "RENAISSANCE-AIMATH2026"
   ],
   [
     "10/28",
@@ -308,39 +248,12 @@ const PRV = [
     "LS-OPENRND2027"
   ],
   [
-    "10/28",
-    "Alfred P. Sloan Foundation · Technology",
-    "Alfred P. Sloan Foundation · Technology",
-    "래더 검증 공개 벤치마크 · 의향서 초안·공식 조건 확인 중",
-    "open ladder benchmark · LOI draft and terms verification",
-    "draft",
-    "SLOAN-TECH2027"
-  ],
-  [
-    "10/30",
-    "Corrigibility Research Fund · Round 2",
-    "Corrigibility Research Fund · Round 2",
-    "신청서 제출 · 심사 결과 대기",
-    "application submitted · awaiting decision",
-    "sub",
-    "CRF-ROUND2"
-  ],
-  [
-    "10/28",
-    "Ethereum Foundation · ESP",
-    "Ethereum Foundation · ESP",
-    "형식검증 트랙 영문 제안서 초안 · 미제출",
-    "formal-verification proposal drafted · not submitted",
-    "draft",
-    "ETH-ESP2026"
-  ],
-  [
     "11/05",
     "Mazak Foundation · 연구개발 조성",
     "Mazak Foundation · R&amp;D grant",
-    "제조 교육 라인 실측 기반 제안서 초안 · 미제출",
-    "proposal drafted from measurements on our training line · not yet submitted",
-    "draft",
+    "제조 교육 라인 실측 기반 제안서 제출 · 2027년 3월 결과 통보",
+    "proposal based on measurements on our training line submitted · results due March 2027",
+    "sub",
     "MAZAK-RD2026"
   ],
   [
@@ -354,15 +267,6 @@ const PRV = [
   ]
 ];
 const SUP = [
-  [
-    "10/28",
-    "Anthropic · AI for Science",
-    "Anthropic · AI for Science",
-    "API 크레딧 신청 제출 · 심사 결과 대기",
-    "API-credit application submitted · awaiting decision",
-    "sub",
-    "ANTHROPIC-AIS2026"
-  ],
   [
     "10/28",
     "Google · Gemini Academic Program",
@@ -383,17 +287,8 @@ const SUP = [
   ]
 ];
 const DEM = [
-  ['08/23', 'KEIT 제조AX', 'KEIT manufacturing AX', '자율제조 명령 허용성 판정·가상검증 런타임', 'Admissibility and virtual checks of commands'],
-  ['08/23', 'KEIT 자동차', 'KEIT automotive', '배터리 셀 선택형 양면 비전검사·이력 결속', 'Two-face cell inspection tied to history'],
-  ['08/23', 'KETEP 2028 에너지기술개발', 'KETEP 2028 energy technology', 'PV-ESS 수용가 설비 재현형 안전진단 트윈', 'Reproducible PV-ESS safety-diagnosis twin'],
-  ['08/25', 'KEIT 스마트전자', 'KEIT smart electronics', '배터리 검사 AI 판정의 증거 결속·독립 재검증', 'Evidence-bound, re-checkable AI battery tests'],
-  ['08/27', '행정안전부 재난안전', 'MOIS disaster safety', '동결 제어 기록·재현 모의로 사고원인 판정', 'Accident causes from frozen records and replay'],
-  ['08/28', 'KEIT 소재부품', 'KEIT materials and parts', '판정 근거 결속·재검증 내장 셀 검사장비', 'Cell testers with built-in decision evidence'],
-  ['08/28', '소방청 소방안전', 'NFA fire safety', '공정 제어 데이터·소방 감지 연계 화재 선행경보', 'Early fire warning from control and fire data'],
-  ['08/28', 'IPET 농림식품', 'IPET agri-food', '농산물 선별 AI 판정 근거 결속·이력 재현 검증', 'Evidence and replay checks for produce sorting'],
   ['10/13', 'KEIT 국가 제조데이터 라이브러리', 'KEIT national manufacturing-data library', '코인셀 조립·외관검사 공정 동기화 데이터셋', 'Synchronised coin-cell assembly and QC data'],
   ['10/15', 'KEIT 제품안전관리기술', 'KEIT product safety', '소형전지 제품 안전검사 누락 방지·출하 차단', 'Missed-check prevention and shipment blocking'],
-  ['10/15', 'KETEP 전력정보화·정책지원', 'KETEP power informatics and policy', '직류 수용가 시설·검사·인증 제도 공백 분석', 'Rule gaps for DC customer installations'],
   ['10/24', 'KEIT 국가표준기술력향상', 'KEIT national standards', 'AI 권고·제어 권한 분리 인터록 적합성 시험', 'AI-advice / control-authority interlock test'],
   ['10/24', 'KEIT 뿌리산업 공정장비', 'KEIT root-industry equipment', '저항용접 공정 무인화·지능화 모듈', 'Unmanned, smart resistance-welding module'],
   ['10/26', '국방기술품질원 민·군규격표준화', 'DTaQ civil-military standards', '리튬이차전지 직류 보호 퓨즈링크 규격 통일', 'One fuse-link standard for DC battery systems'],
@@ -410,11 +305,11 @@ const row = r =>
   '<div class="gr" id="' + r[6] + '"><span class="d">' + r[0] + '</span><div><b data-ko="' + r[1] + '" data-en="' + r[2] + '">' + r[1] + '</b><small data-ko="' + r[3] + '" data-en="' + r[4] + '">' + r[3] + '</small></div>' +
   '<span class="pill s-' + r[5] + '" data-ko="' + ST[r[5]][0] + '" data-en="' + ST[r[5]][1] + '">' + ST[r[5]][0] + '</span></div>';
 document.getElementById('govRows').innerHTML = GOV.map(row).join('');
-document.getElementById('prvRows').innerHTML = PRV.map(row).join('') + '<div class="ck" data-ko="연구지원 · API 크레딧 3건" data-en="Research support · 3 API-credit applications">연구지원 · API 크레딧 3건</div>' + SUP.map(row).join('');
+document.getElementById('prvRows').innerHTML = PRV.map(row).join('') + '<div class="ck" data-ko="연구지원 · API 크레딧 ' + SUP.length + '건" data-en="Research support · ' + SUP.length + ' API-credit applications" data-ja="研究支援 · APIクレジット申請' + SUP.length + '件" data-zh="研究支持 · ' + SUP.length + '项API额度申请">연구지원 · API 크레딧 ' + SUP.length + '건</div>' + SUP.map(row).join('');
 document.getElementById('demRows').innerHTML = DEM.map(r =>
   '<div class="gr"><span class="d">' + r[0] + '</span><div><b data-ko="' + r[1] + '" data-en="' + r[2] + '">' + r[1] + '</b><small data-ko="' + r[3] + '" data-en="' + r[4] + '">' + r[3] + '</small></div></div>').join('');
 </script>
-<script src="assets/i18n.js?v=20261031a"></script>
-<script src="assets/site.js?v=20261031a"></script>
+<script src="assets/i18n.js?v=20261208a"></script>
+<script src="assets/site.js?v=20261208a"></script>
 </body>
 </html>

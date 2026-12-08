@@ -110,8 +110,8 @@ html[lang="zh-Hans"] body{font-family:"Noto Sans SC","PingFang SC","Microsoft Ya
 .area-boundary p{font-size:14px;color:#c8c7c4;line-height:1.6;margin:12px 0 10px}
 .area-boundary small{font-size:11px;color:var(--mute)}
 .area-products{display:flex;flex-direction:column;padding:22px}
-#area-products{display:flex;flex-direction:column;gap:12px;margin-top:18px}
-.area-output{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:13px;line-height:1.5}
+#area-products{display:flex;flex-direction:column;gap:12px;margin-top:18px;flex:1 0 auto}
+.area-output{flex:1 0 auto;max-height:76px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:13px;line-height:1.5}
 .area-output a{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--acc) 60%,transparent);text-underline-offset:4px}
 .area-output .pill{font-size:10px;padding:2px 6px}
 #area-products.dense{gap:7px;margin-top:14px}
