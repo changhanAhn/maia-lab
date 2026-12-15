@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T23:59:08+09:00",
-  "content_updated_at": "2026-12-08T16:22:52+09:00",
-  "source_revision": "b861c46281efa691b6bd373ceb2649afbe76fe0d",
+  "generated_at": "2026-12-15T21:22:52+09:00",
+  "content_updated_at": "2026-12-15T21:22:52+09:00",
+  "source_revision": "9acdc138930f084ccb467d89aed1259c188e3f5e",
   "cards": [
     {
       "id": "inline",
@@ -107,16 +107,16 @@
         "MAIA适用性指数"
       ],
       "now": [
+        "게재",
+        "Published",
+        "掲載",
+        "已发表"
+      ],
+      "last": [
         "게재 확정",
         "Accepted",
         "掲載決定",
         "录用"
-      ],
-      "last": [
-        "재투고",
-        "Resubmitted",
-        "再投稿",
-        "重新投稿"
       ],
       "next": [
         "카메라레디 최종 파일 제출",
@@ -125,8 +125,8 @@
         "提交定稿文件"
       ],
       "href": "record.html#maia-index",
-      "date": "2026-11-15",
-      "fingerprint": "99bda401a2b19cee"
+      "date": "2026-12-07",
+      "fingerprint": "acb7fa29f9ac4569"
     },
     {
       "id": "hari",
@@ -597,63 +597,63 @@
       "id": "research-E-2",
       "group": "research",
       "name": [
-        "중진공 재직자 로봇 PLC 교육",
-        "KOSME robot PLC course for workers",
-        "中小企業振興公団 在職者ロボットPLC研修",
-        "中小企业振兴公团 在职人员机器人PLC培训"
+        "중진공 재직자 PLC 교육",
+        "KOSME PLC training for workers",
+        "中小ベンチャー企業振興公団 在職者PLC研修",
+        "中小风险企业振兴公团在职人员PLC培训"
       ],
       "now": [
+        "예정",
+        "Scheduled",
+        "予定",
+        "计划中"
+      ],
+      "last": [
         "교육 실시",
         "Course held",
         "研修実施",
         "已开课"
       ],
-      "last": [
-        "단계 기록 확인",
-        "Stage recorded; no dated milestone",
-        "段階記録あり・日付なし",
-        "已有阶段记录，暂无里程碑日期"
-      ],
       "next": [
-        "다음 실험·검증",
-        "Next experiment or check",
-        "次の実験・検証",
-        "下一项实验或验证"
+        "PLC·센서 설비제어와 고장진단 · 2027.4.12~13, 9.2~3 예정",
+        "PLC and sensor control and troubleshooting · 12–13 Apr and 2–3 Sep 2027",
+        "PLC・センサー設備制御と故障診断・2027年4月12～13日、9月2～3日予定",
+        "PLC与传感器设备控制和故障诊断 · 预计2027年4月12至13日、9月2至3日"
       ],
       "href": "research-education.html",
-      "date": "",
-      "fingerprint": "b7800915c8ca3116"
+      "date": "2026-11-19",
+      "fingerprint": "ead354f5aea7afc6"
     },
     {
       "id": "research-E-3",
       "group": "research",
       "name": [
-        "캡스톤 작품대회 최우수상",
-        "Capstone competition top award",
-        "キャップストーン作品大会 最優秀賞",
-        "毕业设计作品大赛 最优秀奖"
+        "캡스톤 전국 본선 동상",
+        "National capstone bronze",
+        "キャップストーン全国本選銅賞",
+        "毕业设计全国决赛铜奖"
       ],
       "now": [
-        "전국 본선 12.11 · 지역 1위 8팀",
-        "National final, 11 Dec · eight regional winners",
-        "全国本選 12.11・地域1位の8チーム",
-        "全国决赛 12.11 · 8支地区冠军队"
+        "대회 종료",
+        "Competition concluded",
+        "大会終了",
+        "比赛结束"
       ],
       "last": [
-        "수상",
-        "Award",
-        "受賞",
-        "获奖"
+        "전국 본선 동상",
+        "National final bronze",
+        "全国本選銅賞",
+        "全国决赛铜奖"
       ],
       "next": [
-        "12/11 전국 본선 발표·시연",
-        "National final presentation and demo, 11 Dec",
-        "12/11 全国本選の発表・実演",
-        "12/11 全国决赛展示与演示"
+        "대회 일정 완료",
+        "Competition finished",
+        "大会日程終了",
+        "赛事已结束"
       ],
       "href": "research-education.html",
-      "date": "2026-10-27",
-      "fingerprint": "6a3403f3382e7562"
+      "date": "2026-12-11",
+      "fingerprint": "d1753dfbfe7069aa"
     },
     {
       "id": "research-E-5",
@@ -749,68 +749,6 @@
       "fingerprint": "f7abdb95307d61e0"
     },
     {
-      "id": "KETEP-PLANNING2027",
-      "group": "grants",
-      "name": [
-        "KETEP 2027 에너지인력양성 연구개발과제 기획단",
-        "KETEP 2027 energy-workforce planning group",
-        "KETEP 2027 エネルギー人材育成 研究開発課題企画委員会",
-        "KETEP 2027 能源人才培养 研发项目规划组"
-      ],
-      "now": [
-        "제출 완료",
-        "Submitted",
-        "提出済み",
-        "已提交"
-      ],
-      "last": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "next": [
-        "심사·선정 결과 확인",
-        "Application decision",
-        "審査・採択結果の確認",
-        "查看评审或遴选结果"
-      ],
-      "href": "grants.html#KETEP-PLANNING2027",
-      "date": "2026-10-15",
-      "fingerprint": "07afb775f11f6455"
-    },
-    {
-      "id": "GBTP-TECHDOCTOR",
-      "group": "grants",
-      "name": [
-        "경북테크노파크 · 기술닥터제 현장애로기술 지원",
-        "Gyeongbuk Technopark · technology-doctor field support",
-        "慶北テクノパーク・技術ドクター制度による現場課題の技術支援",
-        "庆北科技园 · 技术医生制度现场技术难题支援"
-      ],
-      "now": [
-        "준비",
-        "Preparing",
-        "準備中",
-        "准备中"
-      ],
-      "last": [
-        "경북 제조기업 현장 애로기술 지원 · 신청서 준비",
-        "field problem-solving for a Gyeongbuk manufacturer · application in preparation",
-        "慶北の製造企業の現場課題を技術支援・申請書準備",
-        "为庆北制造企业解决现场技术难题 · 准备申请书"
-      ],
-      "next": [
-        "연구계획서 작성·검토",
-        "Draft and check research plan",
-        "研究計画の作成・確認",
-        "撰写并检查研究计划"
-      ],
-      "href": "grants.html#GBTP-TECHDOCTOR",
-      "date": "",
-      "fingerprint": "0a542c8e0c1dea15"
-    },
-    {
       "id": "GRAIL-GENESIS-T8",
       "group": "grants",
       "name": [
@@ -842,37 +780,6 @@
       "fingerprint": "78c431ba425d5cba"
     },
     {
-      "id": "MFGAX2027",
-      "group": "grants",
-      "name": [
-        "KEIT 2027 제조AX 산업기술R&D",
-        "KEIT 2027 manufacturing-AX R&amp;D",
-        "KEIT 2027 製造AX 産業技術R&D",
-        "KEIT 2027 制造AX 产业技术研发"
-      ],
-      "now": [
-        "공고 대기",
-        "Call pending",
-        "公募待ち",
-        "等待公告"
-      ],
-      "last": [
-        "래더 역추적·가상검증 플랫폼 · 공고 대기",
-        "ladder tracing and virtual checks · call pending",
-        "ラダー逆追跡・仮想検証プラットフォーム · 公募待ち",
-        "梯形图回溯与虚拟验证平台 · 等待公告"
-      ],
-      "next": [
-        "공고·공식 양식 확인",
-        "Check call and official form",
-        "公募・公式様式の確認",
-        "查看公告与官方格式"
-      ],
-      "href": "grants.html#MFGAX2027",
-      "date": "",
-      "fingerprint": "163816bbb65ea180"
-    },
-    {
       "id": "NRF2027",
       "group": "grants",
       "name": [
@@ -894,14 +801,14 @@
         "机构审批通过 · 已完成受理"
       ],
       "next": [
-        "선정평가 결과 확인",
-        "Selection review result",
-        "選定評価の結果確認",
-        "查看遴选评审结果"
+        "2027년 1~2월 평가 · 3월 최종선정 예정",
+        "Review Jan–Feb 2027 · final selection planned for March",
+        "2027年1～2月審査・3月最終選定予定",
+        "2027年1至2月评审 · 预计3月最终遴选"
       ],
       "href": "grants.html#NRF2027",
       "date": "2026-12-08",
-      "fingerprint": "34c6b5f025fcd4e5"
+      "fingerprint": "a4c7a344975b7aea"
     },
     {
       "id": "LGES-BIC2027",
@@ -964,37 +871,6 @@
       "href": "grants.html#SAMSUNG_STF_2027",
       "date": "2026-10-26",
       "fingerprint": "36c2dcf1d589e10e"
-    },
-    {
-      "id": "GTR-AISAFETY2026",
-      "group": "grants",
-      "name": [
-        "GTR Foundation · AI Safety Fund",
-        "GTR Foundation · AI Safety Fund",
-        "GTR Foundation · AI Safety Fund",
-        "GTR Foundation · AI Safety Fund"
-      ],
-      "now": [
-        "제출 완료",
-        "Submitted",
-        "提出済み",
-        "已提交"
-      ],
-      "last": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "next": [
-        "심사·선정 결과 확인",
-        "Application decision",
-        "審査・採択結果の確認",
-        "查看评审或遴选结果"
-      ],
-      "href": "grants.html#GTR-AISAFETY2026",
-      "date": "2026-10-26",
-      "fingerprint": "8882fa12eee26d36"
     },
     {
       "id": "FORESIGHT-NODES2026",
@@ -1402,6 +1278,23 @@
   ],
   "events": [
     {
+      "id": "research-E-3",
+      "date": "2026-12-11",
+      "name": [
+        "캡스톤 전국 본선 동상",
+        "National capstone bronze",
+        "キャップストーン全国本選銅賞",
+        "毕业设计全国决赛铜奖"
+      ],
+      "text": [
+        "전국 본선 동상",
+        "National final bronze",
+        "全国本選銅賞",
+        "全国决赛铜奖"
+      ],
+      "href": "research-education.html"
+    },
+    {
       "id": "NRF2027",
       "date": "2026-12-08",
       "name": [
@@ -1436,6 +1329,23 @@
       "href": "grants.html#LGES-BIC2027"
     },
     {
+      "id": "maia-index",
+      "date": "2026-12-07",
+      "name": [
+        "MAIA 적용성 지수",
+        "MAIA applicability index",
+        "MAIA適用性指数",
+        "MAIA适用性指数"
+      ],
+      "text": [
+        "게재 확정",
+        "Accepted",
+        "掲載決定",
+        "录用"
+      ],
+      "href": "record.html#maia-index"
+    },
+    {
       "id": "KDI-PREEVAL2026-2",
       "date": "2026-12-07",
       "name": [
@@ -1453,21 +1363,21 @@
       "href": "grants.html#KDI-PREEVAL2026-2"
     },
     {
-      "id": "maia-index",
-      "date": "2026-11-15",
+      "id": "research-E-2",
+      "date": "2026-11-19",
       "name": [
-        "MAIA 적용성 지수",
-        "MAIA applicability index",
-        "MAIA適用性指数",
-        "MAIA适用性指数"
+        "중진공 재직자 PLC 교육",
+        "KOSME PLC training for workers",
+        "中小ベンチャー企業振興公団 在職者PLC研修",
+        "中小风险企业振兴公团在职人员PLC培训"
       ],
       "text": [
-        "재투고",
-        "Resubmitted",
-        "再投稿",
-        "重新投稿"
+        "교육 실시",
+        "Course held",
+        "研修実施",
+        "已开课"
       ],
-      "href": "record.html#maia-index"
+      "href": "research-education.html"
     },
     {
       "id": "hari",
@@ -1589,23 +1499,6 @@
       "href": "grants.html#AIEI4-2026"
     },
     {
-      "id": "research-E-3",
-      "date": "2026-10-27",
-      "name": [
-        "캡스톤 작품대회 최우수상",
-        "Capstone competition top award",
-        "キャップストーン作品大会 最優秀賞",
-        "毕业设计作品大赛 最优秀奖"
-      ],
-      "text": [
-        "수상",
-        "Award",
-        "受賞",
-        "获奖"
-      ],
-      "href": "research-education.html"
-    },
-    {
       "id": "ladder",
       "date": "2026-10-26",
       "name": [
@@ -1691,23 +1584,6 @@
       "href": "grants.html#LS-OPENRND2027"
     },
     {
-      "id": "GTR-AISAFETY2026",
-      "date": "2026-10-26",
-      "name": [
-        "GTR Foundation · AI Safety Fund",
-        "GTR Foundation · AI Safety Fund",
-        "GTR Foundation · AI Safety Fund",
-        "GTR Foundation · AI Safety Fund"
-      ],
-      "text": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "href": "grants.html#GTR-AISAFETY2026"
-    },
-    {
       "id": "FORESIGHT-NODES2026",
       "date": "2026-10-26",
       "name": [
@@ -1791,23 +1667,6 @@
         "投稿"
       ],
       "href": "record.html#inline"
-    },
-    {
-      "id": "KETEP-PLANNING2027",
-      "date": "2026-10-15",
-      "name": [
-        "KETEP 2027 에너지인력양성 연구개발과제 기획단",
-        "KETEP 2027 energy-workforce planning group",
-        "KETEP 2027 エネルギー人材育成 研究開発課題企画委員会",
-        "KETEP 2027 能源人才培养 研发项目规划组"
-      ],
-      "text": [
-        "신청 제출",
-        "Application submitted",
-        "申請提出",
-        "已提交申请"
-      ],
-      "href": "grants.html#KETEP-PLANNING2027"
     }
   ],
   "focus": [
@@ -1820,9 +1679,9 @@
     "research-E-3",
     "OPENAI-RAP2026"
   ],
-  "content_hash": "19554d54eb8009b9",
+  "content_hash": "9dea540c21e30ee1",
   "work": {
-    "collected_at": "2026-12-09T23:59:08+09:00",
+    "collected_at": "2026-12-15T21:22:52+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
@@ -1835,40 +1694,7 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-09T23:58:39+09:00"
-      },
-      {
-        "id": "dcfault",
-        "name": [
-          "직류 단락전류 검증",
-          "DC short-circuit check",
-          "直流短絡電流の検証",
-          "直流短路电流验证"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-09T23:41:09+09:00"
-      },
-      {
-        "id": "maia",
-        "name": [
-          "AI 업무분담 연구",
-          "AI task-allocation research",
-          "AI作業分担研究",
-          "AI任务分配研究"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-09T23:18:50+09:00"
-      },
-      {
-        "id": "grants",
-        "name": [
-          "정부·민간 과제",
-          "Public and private applications",
-          "政府・民間研究申請",
-          "政府与民间项目申请"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-09T22:59:37+09:00"
+        "last_at": "2026-12-15T21:22:11+09:00"
       },
       {
         "id": "kdi",
@@ -1879,7 +1705,62 @@
           "KDI 电网潮流分析程序 V7.8"
         ],
         "pending": 0,
-        "last_at": "2026-12-09T13:18:34+09:00"
+        "last_at": "2026-12-15T11:20:41+09:00"
+      },
+      {
+        "id": "grants",
+        "name": [
+          "정부·민간 과제",
+          "Public and private applications",
+          "政府・民間研究申請",
+          "政府与民间项目申请"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-15T11:20:40+09:00"
+      },
+      {
+        "id": "runtime",
+        "name": [
+          "검사·계측 런타임",
+          "Inspection and measurement runtime",
+          "検査・計測ランタイム",
+          "检测与测量运行环境"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-15T10:05:51+09:00"
+      },
+      {
+        "id": "inline",
+        "name": [
+          "인라인 비전검사",
+          "Inline vision inspection",
+          "インライン検査",
+          "在线视觉检测"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-15T10:02:32+09:00"
+      },
+      {
+        "id": "maia",
+        "name": [
+          "AI 업무분담 연구",
+          "AI task-allocation research",
+          "AI作業分担研究",
+          "AI任务分配研究"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-13T15:35:02+09:00"
+      },
+      {
+        "id": "dcfault",
+        "name": [
+          "직류 단락전류 검증",
+          "DC short-circuit check",
+          "直流短絡電流の検証",
+          "直流短路电流验证"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-10T13:02:16+09:00"
       },
       {
         "id": "ladder",
@@ -1891,774 +1772,165 @@
         ],
         "pending": 0,
         "last_at": "2026-12-09T09:57:47+09:00"
-      },
-      {
-        "id": "runtime",
-        "name": [
-          "검사·계측 런타임",
-          "Inspection and measurement runtime",
-          "検査・計測ランタイム",
-          "检测与测量运行环境"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-08T12:54:15+09:00"
-      },
-      {
-        "id": "inline",
-        "name": [
-          "인라인 비전검사",
-          "Inline vision inspection",
-          "インライン検査",
-          "在线视觉检测"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-04T12:02:32+09:00"
       }
     ],
     "entries": [
       {
-        "id": "f570698b059db8ee",
-        "at": "2026-12-09T23:58:39+09:00",
+        "id": "406c73307541067c",
+        "at": "2026-12-15T21:22:11+09:00",
         "topic": "web",
         "kinds": [
+          "code"
+        ],
+        "files": 7
+      },
+      {
+        "id": "7a29e4f6e9deaa8d",
+        "at": "2026-12-15T11:20:41+09:00",
+        "topic": "kdi",
+        "kinds": [
           "code",
-          "data"
+          "data",
+          "document"
+        ],
+        "files": 27
+      },
+      {
+        "id": "27092d5f74c68868",
+        "at": "2026-12-15T11:20:41+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 11
+      },
+      {
+        "id": "df56c697cb46470f",
+        "at": "2026-12-15T11:20:40+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
         ],
         "files": 5
       },
       {
-        "id": "c0a1ad4043170883",
-        "at": "2026-12-09T23:41:09+09:00",
-        "topic": "dcfault",
+        "id": "81de3d8c862366f9",
+        "at": "2026-12-15T11:20:40+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 8
+      },
+      {
+        "id": "2520040fb2f1d80f",
+        "at": "2026-12-15T11:20:40+09:00",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 1
       },
       {
-        "id": "d50718494372be64",
-        "at": "2026-12-09T23:26:20+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "8ccdf225cb6093c9",
-        "at": "2026-12-09T23:18:50+09:00",
-        "topic": "maia",
+        "id": "6bf97402cd3b821d",
+        "at": "2026-12-15T11:20:39+09:00",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 1
       },
       {
-        "id": "9fa5e23b6965c6ca",
-        "at": "2026-12-09T23:14:59+09:00",
-        "topic": "maia",
+        "id": "f83f2ed58b3c3398",
+        "at": "2026-12-15T11:20:38+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "996a7565a25bcf8f",
+        "at": "2026-12-15T11:20:38+09:00",
+        "topic": "kdi",
         "kinds": [
           "document"
         ],
         "files": 1
       },
       {
-        "id": "fa9e247ae298fe06",
-        "at": "2026-12-09T22:59:37+09:00",
+        "id": "7aaa6a77c3e5f69a",
+        "at": "2026-12-15T11:20:38+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "30a7189c82be98ee",
+        "at": "2026-12-15T11:20:38+09:00",
         "topic": "grants",
         "kinds": [
+          "data"
+        ],
+        "files": 1
+      },
+      {
+        "id": "f365c6530818bb4e",
+        "at": "2026-12-15T10:48:56+09:00",
+        "topic": "kdi",
+        "kinds": [
           "document"
         ],
         "files": 1
       },
       {
-        "id": "8bc7f90f65fcc9d1",
-        "at": "2026-12-09T21:51:17+09:00",
-        "topic": "grants",
+        "id": "2534434caf179b97",
+        "at": "2026-12-15T10:25:22+09:00",
+        "topic": "kdi",
         "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 8
+      },
+      {
+        "id": "a4de78619647ec49",
+        "at": "2026-12-15T10:20:11+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
           "data",
           "document"
         ],
         "files": 7
       },
       {
-        "id": "5813988e40732e24",
-        "at": "2026-12-09T21:49:34+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "c9c649c5e042eceb",
-        "at": "2026-12-09T21:46:18+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 7
-      },
-      {
-        "id": "7c5554731250c2b5",
-        "at": "2026-12-09T21:38:20+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 4
-      },
-      {
-        "id": "09d6a96f41d745d8",
-        "at": "2026-12-09T13:18:34+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "4b2cb89c944acc24",
-        "at": "2026-12-09T13:17:59+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "data"
-        ],
-        "files": 1
-      },
-      {
-        "id": "ce9d081431f29823",
-        "at": "2026-12-09T13:17:34+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 18
-      },
-      {
-        "id": "c1cafed13e9c6758",
-        "at": "2026-12-09T13:07:50+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "b4cf514de26e40ef",
-        "at": "2026-12-09T13:03:17+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 37
-      },
-      {
-        "id": "badaa96fe877e1cd",
-        "at": "2026-12-09T10:08:28+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 22
-      },
-      {
-        "id": "e4da5e8807ad95da",
-        "at": "2026-12-09T09:57:47+09:00",
-        "topic": "ladder",
-        "kinds": [
-          "document",
-          "figure"
-        ],
-        "files": 2
-      },
-      {
-        "id": "66348db41bbb93ff",
-        "at": "2026-12-09T09:40:58+09:00",
-        "topic": "ladder",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "529b421bcf9c401d",
-        "at": "2026-12-09T07:00:14+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "9ce0713b890f8f14",
-        "at": "2026-12-09T06:40:18+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "84a147a83c30e54c",
-        "at": "2026-12-08T23:17:14+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "ea42a7d63b048eda",
-        "at": "2026-12-08T23:12:16+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "a7f7c02179103c03",
-        "at": "2026-12-08T21:16:40+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "2035b0723c56b676",
-        "at": "2026-12-08T21:11:59+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 4
-      },
-      {
-        "id": "09573484dc035fb9",
-        "at": "2026-12-08T21:05:13+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "90a33df0a07451c2",
-        "at": "2026-12-08T21:03:05+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "f5b578ed8d4a7a93",
-        "at": "2026-12-08T17:57:04+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "6c9a79ed5d1e3738",
-        "at": "2026-12-08T16:51:06+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 21
-      },
-      {
-        "id": "c88bde82f92fa923",
-        "at": "2026-12-08T15:48:59+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 2
-      },
-      {
-        "id": "503ae4c6fb865c86",
-        "at": "2026-12-08T15:48:36+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "c02b8de88517ccdb",
-        "at": "2026-12-08T15:46:49+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "document"
-        ],
-        "files": 4
-      },
-      {
-        "id": "9d27c2ac72167a51",
-        "at": "2026-12-08T15:16:27+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data"
-        ],
-        "files": 2
-      },
-      {
-        "id": "a0a5d43eed9e115b",
-        "at": "2026-12-08T15:00:26+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "bbc486d8103c0a66",
-        "at": "2026-12-08T14:38:36+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data"
-        ],
-        "files": 2
-      },
-      {
-        "id": "e8e876b1483a6330",
-        "at": "2026-12-08T13:36:39+09:00",
-        "topic": "grants",
-        "kinds": [
-          "data"
-        ],
-        "files": 2
-      },
-      {
-        "id": "0cb0021333065f73",
-        "at": "2026-12-08T12:54:15+09:00",
+        "id": "7b0003d0da7d4775",
+        "at": "2026-12-15T10:05:51+09:00",
         "topic": "runtime",
         "kinds": [
           "data",
-          "document"
-        ],
-        "files": 12
-      },
-      {
-        "id": "3eed6035592a07e0",
-        "at": "2026-12-08T12:22:47+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "data"
-        ],
-        "files": 129
-      },
-      {
-        "id": "d643f61ac956631e",
-        "at": "2026-12-08T12:21:39+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 88
-      },
-      {
-        "id": "b696db67f8049308",
-        "at": "2026-12-08T12:19:12+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "2472e9e1434f4f23",
-        "at": "2026-12-08T11:34:41+09:00",
-        "topic": "runtime",
-        "kinds": [
-          "code"
-        ],
-        "files": 2
-      },
-      {
-        "id": "d3cc01a4183119f6",
-        "at": "2026-12-07T23:15:30+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 10
-      },
-      {
-        "id": "f8975ec733f58f42",
-        "at": "2026-12-07T23:00:34+09:00",
-        "topic": "maia",
-        "kinds": [
-          "document"
-        ],
-        "files": 12
-      },
-      {
-        "id": "0da5d41f7cdc57cf",
-        "at": "2026-12-07T21:57:51+09:00",
-        "topic": "maia",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 31
-      },
-      {
-        "id": "0ec3d007e750d04c",
-        "at": "2026-12-07T20:46:56+09:00",
-        "topic": "maia",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 31
-      },
-      {
-        "id": "6afcaa7182caa2d7",
-        "at": "2026-12-07T09:45:33+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 4
-      },
-      {
-        "id": "c0dfedaa4ce7e615",
-        "at": "2026-12-07T00:02:02+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 2
-      },
-      {
-        "id": "22d2bb66ee2eec82",
-        "at": "2026-12-07T00:01:55+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 2
-      },
-      {
-        "id": "a1cdeccb57230525",
-        "at": "2026-12-06T23:31:49+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "a99f4e9a73396eb1",
-        "at": "2026-12-06T23:31:41+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "b1e2a63d88fda8d4",
-        "at": "2026-12-06T23:28:28+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 8
-      },
-      {
-        "id": "8c8ce5dd9c53bf8b",
-        "at": "2026-12-06T23:28:28+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "866a596c4d14f747",
-        "at": "2026-12-06T23:27:28+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 8
-      },
-      {
-        "id": "d980fa6053ec208b",
-        "at": "2026-12-06T23:22:58+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "722006b3708e998f",
-        "at": "2026-12-06T19:47:25+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "470dfd02032d15f9",
-        "at": "2026-12-06T19:47:21+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "77aee586a31636b9",
-        "at": "2026-12-06T19:31:24+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "b0170f21c254f845",
-        "at": "2026-12-06T19:17:53+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "6c0fdc9fb556ef44",
-        "at": "2026-12-06T19:16:37+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 10
-      },
-      {
-        "id": "d2dc4d50453c3239",
-        "at": "2026-12-06T19:16:32+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 10
-      },
-      {
-        "id": "82543689e71c951f",
-        "at": "2026-12-06T18:41:25+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "ecb58a4ea606327c",
-        "at": "2026-12-06T18:41:22+09:00",
-        "topic": "web",
-        "kinds": [
-          "code"
-        ],
-        "files": 1
-      },
-      {
-        "id": "9d1999ea4a5ec92e",
-        "at": "2026-12-06T18:39:16+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "62792a6db5f7ff23",
-        "at": "2026-12-06T18:39:16+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 4
-      },
-      {
-        "id": "3cca829b5c0cb9fa",
-        "at": "2026-12-06T18:27:21+09:00",
-        "topic": "web",
-        "kinds": [
-          "code",
-          "data"
-        ],
-        "files": 4
-      },
-      {
-        "id": "a33a26e22e21d433",
-        "at": "2026-12-06T18:25:24+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "6828eb65fc236d67",
-        "at": "2026-12-06T17:56:29+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "e5a12733fc40832b",
-        "at": "2026-12-06T17:55:30+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "code",
-          "document",
           "figure"
         ],
-        "files": 10
+        "files": 57
       },
       {
-        "id": "4d70c008b021814e",
-        "at": "2026-12-06T17:41:13+09:00",
-        "topic": "dcfault",
+        "id": "22af0dcfabced602",
+        "at": "2026-12-15T10:02:32+09:00",
+        "topic": "inline",
         "kinds": [
-          "code",
           "data",
-          "document",
-          "figure"
-        ],
-        "files": 14
-      },
-      {
-        "id": "6f668132a9bbb10f",
-        "at": "2026-12-06T17:25:53+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 3
-      },
-      {
-        "id": "03d97c37d0499c20",
-        "at": "2026-12-06T17:18:17+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "d5844e2fbcca8617",
-        "at": "2026-12-06T17:11:59+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "03c7de3c5f6a36e5",
-        "at": "2026-12-06T17:11:59+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "document"
-        ],
-        "files": 1
-      },
-      {
-        "id": "e405185ce6458877",
-        "at": "2026-12-06T16:25:41+09:00",
-        "topic": "dcfault",
-        "kinds": [
           "document"
         ],
         "files": 2
       },
       {
-        "id": "8a18cc60fc2b3713",
-        "at": "2026-12-06T16:25:17+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "643546a6037a6bf9",
-        "at": "2026-12-06T16:24:39+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "document"
-        ],
-        "files": 4
-      },
-      {
-        "id": "e3b2474624e34976",
-        "at": "2026-12-06T16:23:12+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 5
-      },
-      {
-        "id": "734b841116ae344b",
-        "at": "2026-12-06T16:18:25+09:00",
-        "topic": "dcfault",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "100a21de7ac7961a",
-        "at": "2026-12-06T16:12:42+09:00",
-        "topic": "dcfault",
+        "id": "5cbf24ec30a0d2a3",
+        "at": "2026-12-15T09:20:12+09:00",
+        "topic": "kdi",
         "kinds": [
           "code",
           "data",
@@ -2668,23 +1940,593 @@
         "files": 11
       },
       {
-        "id": "410500f60026d707",
-        "at": "2026-12-06T15:59:21+09:00",
-        "topic": "dcfault",
+        "id": "3e278a08ab399f07",
+        "at": "2026-12-15T09:17:59+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "data",
+          "document",
+          "figure"
+        ],
+        "files": 29
+      },
+      {
+        "id": "5596111954036373",
+        "at": "2026-12-15T09:05:32+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 12
+      },
+      {
+        "id": "91618c281a26e2c6",
+        "at": "2026-12-15T09:00:30+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "document",
+          "figure"
+        ],
+        "files": 4
+      },
+      {
+        "id": "ac0e1a2bfa2a5d40",
+        "at": "2026-12-15T08:59:31+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "data",
+          "document",
+          "figure"
+        ],
+        "files": 21
+      },
+      {
+        "id": "bb1c20ba0d50d9bf",
+        "at": "2026-12-15T08:48:48+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "data",
+          "document",
+          "figure"
+        ],
+        "files": 38
+      },
+      {
+        "id": "d3390d3f673071f0",
+        "at": "2026-12-14T21:33:37+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "eb7ad03ff0334062",
+        "at": "2026-12-14T20:40:46+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "d2029ec5246258ac",
+        "at": "2026-12-14T19:06:22+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "08d631b94720faac",
+        "at": "2026-12-14T19:04:20+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document",
+          "figure"
+        ],
+        "files": 4
+      },
+      {
+        "id": "dfde75ec47e3d416",
+        "at": "2026-12-14T18:39:04+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "3ab5a52094b6d67d",
+        "at": "2026-12-14T18:22:24+09:00",
+        "topic": "grants",
         "kinds": [
           "data",
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "1a52dc4443bdf745",
+        "at": "2026-12-14T18:22:24+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "199f5554951fdc32",
+        "at": "2026-12-14T18:11:29+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "fde3a31055ec6a6a",
+        "at": "2026-12-14T18:07:57+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "be8b9327ac9aa7fd",
+        "at": "2026-12-14T18:07:26+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "026ae2f11287245c",
+        "at": "2026-12-14T18:05:03+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "12369f39e93903fe",
+        "at": "2026-12-14T17:59:13+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "2fd23620c02a4d1d",
+        "at": "2026-12-14T17:53:22+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "946db05f27eb8af1",
+        "at": "2026-12-14T17:33:49+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "4561656098e3ab19",
+        "at": "2026-12-14T17:33:49+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 2
+      },
+      {
+        "id": "d5de9510b1a0aca9",
+        "at": "2026-12-14T17:21:44+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 2
+      },
+      {
+        "id": "0c78ed6e5444d274",
+        "at": "2026-12-14T14:32:03+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "b9766743d8623f95",
+        "at": "2026-12-14T10:37:33+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "be1114c19e9fe6b9",
+        "at": "2026-12-13T15:35:02+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "842bb522f4ea128b",
+        "at": "2026-12-13T14:55:28+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "2ef59fbd8693117f",
+        "at": "2026-12-13T14:29:02+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "b34620aa9b74f641",
+        "at": "2026-12-13T14:28:01+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "6a7286098d42cb11",
+        "at": "2026-12-13T14:25:42+09:00",
+        "topic": "maia",
+        "kinds": [
           "document"
         ],
         "files": 4
       },
       {
-        "id": "7087b8975fd96f4f",
-        "at": "2026-12-06T15:55:24+09:00",
-        "topic": "dcfault",
+        "id": "421b8c6973369f1c",
+        "at": "2026-12-13T14:10:25+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 4
+      },
+      {
+        "id": "2e9fe0c1a4ebf5c3",
+        "at": "2026-12-13T10:42:26+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "d83f435b93c0b3c4",
+        "at": "2026-12-13T10:35:09+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 4
+      },
+      {
+        "id": "d3e5fe1ce567fe03",
+        "at": "2026-12-13T10:28:48+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "68d3e9f62c93ed7d",
+        "at": "2026-12-13T10:28:39+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "5eccb6ec730aa32b",
+        "at": "2026-12-13T10:08:23+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "10068532a22c0ab2",
+        "at": "2026-12-13T09:39:15+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 3
+      },
+      {
+        "id": "28d2408bf04d9baa",
+        "at": "2026-12-12T23:24:40+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "15a08c4472ae04d0",
+        "at": "2026-12-12T23:08:38+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "fe08922d12c06a28",
+        "at": "2026-12-12T17:47:36+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 11
+      },
+      {
+        "id": "8a96a5ea21f20c2d",
+        "at": "2026-12-12T17:47:36+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 1
+      },
+      {
+        "id": "63b740ff4bcce848",
+        "at": "2026-12-12T17:07:20+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "ef87cfa47255d0c4",
+        "at": "2026-12-12T17:04:39+09:00",
+        "topic": "grants",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 9
+      },
+      {
+        "id": "112d95743424a98d",
+        "at": "2026-12-12T16:40:55+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "c617184541515175",
+        "at": "2026-12-12T16:36:20+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "d56525badd894ced",
+        "at": "2026-12-12T16:36:05+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "950139823b5f720d",
+        "at": "2026-12-12T16:35:42+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "4428c90dd9e796df",
+        "at": "2026-12-12T16:34:52+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document",
+          "figure"
+        ],
+        "files": 5
+      },
+      {
+        "id": "8c33159e9b6d16da",
+        "at": "2026-12-12T16:32:04+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "a2e52150ad4aaeaf",
+        "at": "2026-12-12T16:28:24+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 8
+      },
+      {
+        "id": "dd887999bcf8d78a",
+        "at": "2026-12-12T16:21:03+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "16eda492be094643",
+        "at": "2026-12-12T16:21:03+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 3
+      },
+      {
+        "id": "8d1ebd37dd1ccf0c",
+        "at": "2026-12-12T16:20:00+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "b6dea2447e996162",
+        "at": "2026-12-12T16:16:18+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "a69c957c6a51042d",
+        "at": "2026-12-12T16:16:18+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 3
+      },
+      {
+        "id": "375b4532106e6a38",
+        "at": "2026-12-12T16:08:34+09:00",
+        "topic": "maia",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 34
+      },
+      {
+        "id": "fd85fbccfd5295ca",
+        "at": "2026-12-12T16:03:12+09:00",
+        "topic": "grants",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "8b9c254814733996",
+        "at": "2026-12-12T15:55:58+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 3
+      },
+      {
+        "id": "dee488532e4eb3ca",
+        "at": "2026-12-12T15:51:55+09:00",
+        "topic": "grants",
         "kinds": [
           "document"
         ],
         "files": 5
+      },
+      {
+        "id": "6424fd506991eddf",
+        "at": "2026-12-12T15:45:53+09:00",
+        "topic": "inline",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
+      {
+        "id": "7311ffe82b37be2a",
+        "at": "2026-12-12T15:31:41+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 6
+      },
+      {
+        "id": "3654c0a1a9924ef4",
+        "at": "2026-12-12T15:10:18+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 2
+      },
+      {
+        "id": "5d8412f2b2dd36d1",
+        "at": "2026-12-12T12:09:35+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "f7f60cac9e649619",
+        "at": "2026-12-12T11:51:00+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 3
+      },
+      {
+        "id": "6968eeb037f1fa85",
+        "at": "2026-12-12T11:37:41+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code"
+        ],
+        "files": 4
       }
     ],
     "pending_files": 0

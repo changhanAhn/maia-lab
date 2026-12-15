@@ -20,6 +20,7 @@ const DATA=
     "revise": ["수정 중", "Revising", "修正中", "修改中"],
     "resub": ["재투고", "Resubmitted", "再投稿", "重新投稿"],
     "accept": ["게재 확정", "Accepted", "掲載決定", "录用"],
+    "publish": ["게재", "Published", "掲載", "已发表"],
     "prepare": ["투고 준비", "Preparing submission", "投稿準備", "准备投稿"],
     "design": ["설계", "Design", "設計", "设计"],
     "measure": ["실측", "Measurement", "実測", "实测"],
@@ -28,7 +29,8 @@ const DATA=
     "sched": ["예정", "Scheduled", "予定", "计划中"],
     "held": ["교육 실시", "Course held", "研修実施", "已开课"],
     "award": ["수상", "Award", "受賞", "获奖"],
-    "final": ["전국 본선 12.11 · 지역 1위 8팀", "National final, 11 Dec · eight regional winners", "全国本選 12.11・地域1位の8チーム", "全国决赛 12.11 · 8支地区冠军队"]
+    "bronze": ["전국 본선 동상", "National final bronze", "全国本選銅賞", "全国决赛铜奖"],
+    "concluded": ["대회 종료", "Competition concluded", "大会終了", "比赛结束"]
   },
   "projects": [
     {"leaf": ["B", 0], "st": "fix", "rec": "inline", "name": ["인라인 검사 엔진", "Inline inspection engine", "インライン検査エンジン", "在线检测引擎"],
@@ -37,8 +39,8 @@ const DATA=
      "steps": [["data", "2026-10-11", "done"], ["sub", "2026-10-25", "done"], ["screen", "", "done"], ["review", "", "now"]]},
     {"leaf": ["B", 2], "st": "rev", "rec": "ladder", "name": ["래더 적합성 검사", "Ladder conformance checking", "ラダー適合性検査", "梯形图符合性检查"],
      "steps": [["prereg", "", "done"], ["line", "2026-10-17", "done"], ["data", "2026-10-17", "done"], ["sub", "2026-10-26", "done"], ["received", "", "done"], ["review", "", "now"]]},
-    {"leaf": ["A", 0], "st": "acc", "rec": "maia-index", "name": ["MAIA 적용성 지수", "MAIA applicability index", "MAIA適用性指数", "MAIA适用性指数"],
-     "steps": [["sub", "2026-09-19", "done"], ["revise", "", "done"], ["resub", "2026-11-15", "done"], ["review", "", "done"], ["accept", "2026-12-07", "now"]]},
+    {"leaf": ["A", 0], "st": "pub", "rec": "maia-index", "name": ["MAIA 적용성 지수", "MAIA applicability index", "MAIA適用性指数", "MAIA适用性指数"],
+     "steps": [["sub", "2026-09-19", "done"], ["revise", "", "done"], ["resub", "2026-11-15", "done"], ["review", "", "done"], ["accept", "2026-12-07", "done"], ["publish", "2026-12-14", "now"]]},
     {"leaf": ["A", 1], "st": "rev", "rec": "hari", "name": ["비보상 관문 계약", "Non-compensatory gate contract", "非補償ゲート契約", "非补偿门控契约"],
      "steps": [["sub", "2026-11-12", "done"], ["screen", "", "done"], ["review", "", "now"]]},
     {"leaf": ["A", 3], "st": "sub", "rec": "maia2", "name": ["증거 결속 개발 계약 (MAIA 2.0)", "Evidence-bound development contract (MAIA 2.0)", "証拠結束型の開発契約（MAIA 2.0）", "证据绑定的开发契约（MAIA 2.0）"],
@@ -50,7 +52,7 @@ const DATA=
     {"leaf": ["B", 5], "st": "sub", "rec": "cellcontract", "name": ["로봇–PLC 통합 로직 계약 판정기", "Contract oracle for robot–PLC integration logic", "ロボット–PLC統合ロジックの契約判定器", "机器人–PLC集成逻辑契约判定器"],
      "steps": [["sub", "2026-11-06", "done"], ["received", "", "now"]]},
     {"leaf": ["B", 6], "st": "dev", "name": ["작업자 스마트안경 · 공정 상태·검사 근거 표시", "Operator smart glasses · process state and inspection evidence", "作業者スマートグラス・工程状態と検査根拠の表示", "作业员智能眼镜 · 工序状态与检测依据显示"],
-     "steps": [["dev", "", "now"], ["final", "", "next"]]},
+     "steps": [["dev", "", "now"]]},
     {"leaf": ["D", 0], "st": "dev", "name": ["공정 이벤트 동기 전력 분해", "Power split by process event", "工程イベント同期の電力分解", "工序事件同步的电力分解"],
      "steps": [["design", "", "now"], ["measure", "", "next"]]},
     {"leaf": ["C", 1], "st": "dev", "name": ["PV·ESS·라인 부하 트윈", "PV · storage · line-load twin", "PV・ESS・ライン負荷ツイン", "PV·ESS·产线负荷孪生"],
@@ -69,10 +71,10 @@ const DATA=
      "steps": [["run", "", "now"]]},
     {"leaf": ["E", 0], "st": "run", "name": ["PLC·비전·데이터 실습", "PLC, vision and data practice", "PLC・ビジョン・データ実習", "PLC、视觉与数据实训"],
      "steps": [["run", "", "now"]]},
-    {"leaf": ["E", 2], "st": "run", "name": ["중진공 재직자 로봇 PLC 교육", "KOSME robot PLC course for workers", "中小企業振興公団 在職者ロボットPLC研修", "中小企业振兴公团 在职人员机器人PLC培训"],
-     "steps": [["held", "2026-11-19", "now"]]},
-    {"leaf": ["E", 3], "st": "win", "name": ["캡스톤 작품대회 최우수상", "Capstone competition top award", "キャップストーン作品大会 最優秀賞", "毕业设计作品大赛 最优秀奖"],
-     "steps": [["award", "2026-10-27", "done"], ["final", "", "now"]]},
+    {"leaf": ["E", 2], "st": "run", "name": ["중진공 재직자 PLC 교육", "KOSME PLC training for workers", "中小ベンチャー企業振興公団 在職者PLC研修", "中小风险企业振兴公团在职人员PLC培训"],
+     "steps": [["held", "2026-11-19", "done"], ["sched", "", "now"]]},
+    {"leaf": ["E", 3], "st": "win", "name": ["캡스톤 전국 본선 동상", "National capstone bronze", "キャップストーン全国本選銅賞", "毕业设计全国决赛铜奖"],
+     "steps": [["award", "2026-10-27", "done"], ["bronze", "2026-12-11", "done"], ["concluded", "", "now"]]},
     {"leaf": ["E", 5], "st": "win", "name": ["MECA KOREA CUP 미쓰비시전기 최우수상", "MECA KOREA CUP Mitsubishi Electric top award", "MECA KOREA CUP 三菱電機 最優秀賞", "MECA KOREA CUP 三菱电机 最优秀奖"],
      "steps": [["award", "2026-08-06", "now"]]},
     {"leaf": ["E", 4], "st": "win", "name": ["교내 융합프로젝트 경진대회 은상", "In-school project competition silver award", "学内融合プロジェクト競技大会 銀賞", "校内融合项目竞赛 银奖"],
@@ -81,5 +83,5 @@ const DATA=
 }
 ;
 function freeze(x){Object.values(x).forEach(v=>{if(v&&typeof v==='object')freeze(v)});return Object.freeze(x)}
-window.PROGRESS=freeze({asof:'2026-12-06',steps:DATA.steps,projects:DATA.projects});
+window.PROGRESS=freeze({asof:'2026-12-12',steps:DATA.steps,projects:DATA.projects});
 })();

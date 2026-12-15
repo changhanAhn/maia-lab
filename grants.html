@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-published="2026-12-10" lang="ko">
+<html data-published="2026-12-15" lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -77,7 +77,7 @@
     <div class="rows" id="demRows"></div>
   </div>
 
-  <div class="foot"><a href="record.html" data-ko="← 실적" data-en="← Track record">← 실적</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 8일 기준" data-en="As of 8 December 2026" data-ja="2026年12月8日時点" data-zh="截至2026年12月8日">2026년 12월 10일 기준</span></div>
+  <div class="foot"><a href="record.html" data-ko="← 실적" data-en="← Track record">← 실적</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 12일 기준" data-en="As of 12 December 2026" data-ja="2026年12月12日時点" data-zh="截至2026年12月12日">2026년 12월 15일 기준</span></div>
 
 </div></div>
 <script>
@@ -93,24 +93,6 @@ const GOV = [
     "KDI-PREEVAL2026-2"
   ],
   [
-    "10/15",
-    "KETEP 2027 에너지인력양성 연구개발과제 기획단",
-    "KETEP 2027 energy-workforce planning group",
-    "기획위원 지원서 제출",
-    "planning-member application sent",
-    "sub",
-    "KETEP-PLANNING2027"
-  ],
-  [
-    "11/14",
-    "경북테크노파크 · 기술닥터제 현장애로기술 지원",
-    "Gyeongbuk Technopark · technology-doctor field support",
-    "경북 제조기업 현장 애로기술 지원 · 신청서 준비",
-    "field problem-solving for a Gyeongbuk manufacturer · application in preparation",
-    "pre",
-    "GBTP-TECHDOCTOR"
-  ],
-  [
     "11/17",
     "EU Horizon GRAIL Genesis 공모 · 주제 8",
     "EU Horizon GRAIL Genesis open call · topic 8",
@@ -120,20 +102,11 @@ const GOV = [
     "GRAIL-GENESIS-T8"
   ],
   [
-    "2027",
-    "KEIT 2027 제조AX 산업기술R&D",
-    "KEIT 2027 manufacturing-AX R&amp;D",
-    "래더 역추적·가상검증 플랫폼 · 공고 대기",
-    "ladder tracing and virtual checks · call pending",
-    "call",
-    "MFGAX2027"
-  ],
-  [
     "12/08",
     "NRF 2027 개인기초연구",
     "NRF 2027 basic research",
-    "배전망 운전가능영역 · 연구책임자 제출(12/3) · 기관 승인 완료(12/8)",
-    "distribution-grid operating envelope · submitted by the PI (3 Dec) · institution approved (8 Dec)",
+    "배전망 운전가능영역 · 12/8 기관 승인 · 2027년 1~2월 평가, 3월 최종선정 예정",
+    "Distribution-grid operating envelope · institution approved 8 Dec · review Jan–Feb 2027, final selection planned for March",
     "sub",
     "NRF2027"
   ]
@@ -156,15 +129,6 @@ const PRV = [
     "surface inspection as shooting conditions change",
     "sub",
     "SAMSUNG_STF_2027"
-  ],
-  [
-    "10/26",
-    "GTR Foundation · AI Safety Fund",
-    "GTR Foundation · AI Safety Fund",
-    "AI 에이전트 감독이 실제로 작동하는 조건 시험",
-    "when human oversight of AI agents actually works",
-    "sub",
-    "GTR-AISAFETY2026"
   ],
   [
     "10/26",
@@ -296,6 +260,8 @@ const DEM = [
   ['11/17', 'KEIT 2027 제조AX', 'KEIT 2027 manufacturing AX', '제조 암묵지 기반 판단기술·가상제조 AX 기반', 'Tacit-knowledge judgement and virtual-manufacturing AX'],
   ['11/18', 'KEIT 유망시험서비스', 'KEIT test-service development', '직류 배터리·배전 퓨즈 단락 I²t 보호협조 시험', 'DC battery and distribution fuse I²t coordination tests'],
   ['11/18', 'KEIT 미래모빌리티', 'KEIT future mobility', '800 V 전기차 고전압 회로 단락 보호협조 설계·검증', 'Short-circuit protection coordination for 800 V EV circuits'],
+  ['12/10', '국가기술표준원 · 제품안전정책', 'KATS · product safety policy', '직류 전기용품의 절연협조', 'Insulation coordination for DC electrical equipment'],
+  ['12/10', '국가기술표준원 · 표준정책', 'KATS · standards policy', 'IEC 표준의 KS 부합화 절차 개선', 'Improving the process for aligning KS with IEC standards'],
 ];
 const ST = {"sub": ["제출 완료", "Submitted"], "ini": ["1차 제출", "Stage 1"], "loi": ["의향서", "LOI"], "pre": ["준비", "Preparing"], "draft": ["초안 작성", "Drafted"], "wait": ["회신 대기", "Awaiting reply"], "partner": ["기관 협의", "Partner talks"], "call": ["공고 대기", "Call pending"], "supp": ["보완 중", "Supplementing"], "sel": ["선정", "Selected"], "kick": ["착수", "Under way"], "measure": ["실측 중", "Measuring"], "plan": ["신청 예정", "Planned"]};
 document.getElementById('govHead').outerHTML = '<div class="ck" data-ko="정부·공공 과제 ' + GOV.length + '건" data-en="GOVERNMENT AND PUBLIC · ' + GOV.length + '" data-ja="政府・公共の課題 ' + GOV.length + '件" data-zh="政府与公共项目 ' + GOV.length + '项">정부·공공 과제 ' + GOV.length + '건</div>';
