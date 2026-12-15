@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T21:45:15+09:00",
-  "content_updated_at": "2026-12-15T21:45:15+09:00",
-  "source_revision": "050dc9bd5d6d2bef46b41a9ef4569eed2024562c",
+  "generated_at": "2026-12-15T22:00:22+09:00",
+  "content_updated_at": "2026-12-15T22:00:22+09:00",
+  "source_revision": "d530301259b4f105b4da660b047c83f009c694fd",
   "cards": [
     {
       "id": "inline",
@@ -1681,20 +1681,20 @@
   ],
   "content_hash": "9dea540c21e30ee1",
   "work": {
-    "collected_at": "2026-12-15T21:45:15+09:00",
+    "collected_at": "2026-12-15T22:00:22+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
       {
-        "id": "web",
+        "id": "runtime",
         "name": [
-          "연구실 웹페이지",
-          "Lab website",
-          "研究室ウェブサイト",
-          "研究室网页"
+          "검사·계측 런타임",
+          "Inspection and measurement runtime",
+          "検査・計測ランタイム",
+          "检测与测量运行环境"
         ],
         "pending": 0,
-        "last_at": "2026-12-15T21:44:45+09:00"
+        "last_at": "2026-12-15T21:50:59+09:00"
       },
       {
         "id": "maia",
@@ -1705,7 +1705,18 @@
           "AI任务分配研究"
         ],
         "pending": 0,
-        "last_at": "2026-12-15T21:44:26+09:00"
+        "last_at": "2026-12-15T21:49:47+09:00"
+      },
+      {
+        "id": "web",
+        "name": [
+          "연구실 웹페이지",
+          "Lab website",
+          "研究室ウェブサイト",
+          "研究室网页"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-15T21:44:45+09:00"
       },
       {
         "id": "grants",
@@ -1728,17 +1739,6 @@
         ],
         "pending": 0,
         "last_at": "2026-12-15T11:20:41+09:00"
-      },
-      {
-        "id": "runtime",
-        "name": [
-          "검사·계측 런타임",
-          "Inspection and measurement runtime",
-          "検査・計測ランタイム",
-          "检测与测量运行环境"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-15T10:05:51+09:00"
       },
       {
         "id": "inline",
@@ -1775,6 +1775,37 @@
       }
     ],
     "entries": [
+      {
+        "id": "e943707394b55c46",
+        "at": "2026-12-15T21:50:59+09:00",
+        "topic": "runtime",
+        "kinds": [
+          "code",
+          "document"
+        ],
+        "files": 12
+      },
+      {
+        "id": "f5c455e80eb0c368",
+        "at": "2026-12-15T21:49:47+09:00",
+        "topic": "maia",
+        "kinds": [
+          "data",
+          "document"
+        ],
+        "files": 9
+      },
+      {
+        "id": "03f487ee5a26620d",
+        "at": "2026-12-15T21:47:19+09:00",
+        "topic": "maia",
+        "kinds": [
+          "code",
+          "data",
+          "document"
+        ],
+        "files": 7
+      },
       {
         "id": "4886901d427d0ef5",
         "at": "2026-12-15T21:44:45+09:00",
@@ -2508,33 +2539,6 @@
           "document"
         ],
         "files": 1
-      },
-      {
-        "id": "8b9c254814733996",
-        "at": "2026-12-12T15:55:58+09:00",
-        "topic": "runtime",
-        "kinds": [
-          "code"
-        ],
-        "files": 3
-      },
-      {
-        "id": "dee488532e4eb3ca",
-        "at": "2026-12-12T15:51:55+09:00",
-        "topic": "grants",
-        "kinds": [
-          "document"
-        ],
-        "files": 5
-      },
-      {
-        "id": "6424fd506991eddf",
-        "at": "2026-12-12T15:45:53+09:00",
-        "topic": "inline",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
       }
     ],
     "pending_files": 0
