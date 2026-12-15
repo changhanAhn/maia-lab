@@ -44,7 +44,7 @@ const DATA=
     {"leaf": ["A", 1], "st": "rev", "rec": "hari", "name": ["비보상 관문 계약", "Non-compensatory gate contract", "非補償ゲート契約", "非补偿门控契约"],
      "steps": [["sub", "2026-11-12", "done"], ["screen", "", "done"], ["review", "", "now"]]},
     {"leaf": ["A", 3], "st": "sub", "rec": "maia2", "name": ["증거 결속 개발 계약 (MAIA 2.0)", "Evidence-bound development contract (MAIA 2.0)", "証拠結束型の開発契約（MAIA 2.0）", "证据绑定的开发契约（MAIA 2.0）"],
-     "steps": [["prepare", "", "done"], ["sub", "2026-12-07", "now"]]},
+     "steps": [["prepare", "", "done"], ["sub", "2026-12-14", "now"]]},
     {"leaf": ["C", 0], "st": "editor", "rec": "energy", "name": ["마이크로그리드 계층형 에너지 관리", "Microgrid energy management", "マイクログリッドの階層型エネルギー管理", "微电网分层能量管理"],
      "steps": [["sub", "2026-11-11", "done"], ["received", "", "done"], ["editor", "", "now"]]},
     {"leaf": ["B", 4], "st": "sub", "rec": "sttt", "name": ["래더 로그 모호성·관측 선택", "Ladder-log ambiguity and observation selection", "ラダーログの曖昧性・観測選択", "梯形图日志歧义与观测选择"],

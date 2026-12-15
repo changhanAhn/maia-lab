@@ -22,6 +22,8 @@
 <style>
 .head{position:absolute;left:56px;top:68px;width:1168px}
 .head .ck{color:var(--acc);font-size:12px}
+.ver{position:absolute;right:0;top:20px;width:430px;margin:0;padding:8px 12px;border:1px solid color-mix(in srgb,var(--acc) 35%,transparent);border-radius:3px;font-size:12.5px;line-height:1.5;color:#cbd5e1}
+.ver a{color:var(--acc)}
 .left{position:absolute;left:56px;top:186px;width:660px;height:466px;display:flex;flex-direction:column;padding:14px 20px}
 .right{position:absolute;left:732px;top:186px;width:492px;height:466px;display:flex;flex-direction:column;background:var(--panel);border-color:color-mix(in srgb,var(--acc) 35%,transparent)}
 .prow{display:flex;align-items:center;gap:10px}
@@ -64,6 +66,7 @@
 .mbar b{color:var(--acc);white-space:nowrap}
 .foot .r a{color:var(--acc)}
 @media (max-width:900px),(max-height:500px){
+  .ver{position:static;width:auto;margin-top:12px}
   .prow{flex-direction:column;align-items:flex-start}
   .q{grid-template-columns:1fr;height:auto;gap:8px;padding:12px 0}
   .seg button{font-size:12.5px;padding:10px 2px}
@@ -85,6 +88,7 @@
     <div class="ck" data-ko="MAIA(작업별 AI 적용성 지수) · 직접 해 보기" data-en="MAIA (TASK-LEVEL AI APPLICABILITY INDEX) · TRY IT">MAIA(작업별 AI 적용성 지수) · 직접 해 보기</div>
     <div class="h2" data-ko="MAIA <em>작업 배분</em> 진단" data-en="MAIA <em>task allocation</em> check">MAIA <em>작업 배분</em> 진단</div>
     <p class="lead" data-ko="내 업무 하나를 떠올리고 8문항에 답하면, 가중합 점수 S로 AI·협업·사람 중 하나를 제안합니다. C7·C8이 가장 높은 단계면 점수와 관계없이 사람이 맡습니다." data-en="Answer eight questions on one task; a weighted score S proposes AI, together or a person. A top answer on C7 or C8 sends it to a person.">내 업무 하나를 떠올리고 8문항에 답하면, 가중합 점수 S로 AI·협업·사람 중 하나를 제안합니다. C7·C8이 가장 높은 단계면 점수와 관계없이 사람이 맡습니다.</p>
+    <p class="ver" data-ko="이 진단은 실무용 판이며, <a href=https://doi.org/10.1109/ACCESS.2026.3763165>IEEE Access 논문</a>의 v1.1과 문항·계산이 다릅니다." data-en="This is a working version: its questions and scoring differ from v1.1 in the <a href=https://doi.org/10.1109/ACCESS.2026.3763165>IEEE Access paper</a>.">이 진단은 실무용 판이며, <a href=https://doi.org/10.1109/ACCESS.2026.3763165>IEEE Access 논문</a>의 v1.1과 문항·계산이 다릅니다.</p>
   </div>
 
   <div class="card left">
