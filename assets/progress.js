@@ -33,18 +33,20 @@ const DATA=
     "concluded": ["대회 종료", "Competition concluded", "大会終了", "比赛结束"]
   },
   "projects": [
-    {"leaf": ["B", 0], "st": "fix", "rec": "inline", "name": ["인라인 검사 엔진", "Inline inspection engine", "インライン検査エンジン", "在线检测引擎"],
-     "steps": [["line", "2026-10-15", "done"], ["data", "2026-10-15", "done"], ["sub", "2026-10-15", "done"], ["review", "", "done"], ["revise", "", "now"], ["resub", "", "next"]]},
+    {"leaf": ["B", 0], "st": "sub", "rec": "inline", "name": ["인라인 검사 엔진", "Inline inspection engine", "インライン検査エンジン", "在线检测引擎"],
+     "steps": [["line", "2026-10-15", "done"], ["data", "2026-10-15", "done"], ["sub", "2026-10-15", "done"], ["review", "", "done"], ["revise", "", "done"], ["resub", "2026-12-19", "now"]]},
     {"leaf": ["B", 1], "st": "rev", "rec": "repeat", "name": ["반복 검사 정밀도", "Repeat-inspection precision", "繰り返し検査の精度", "重复检测精度"],
      "steps": [["data", "2026-10-11", "done"], ["sub", "2026-10-25", "done"], ["screen", "", "done"], ["review", "", "now"]]},
     {"leaf": ["B", 2], "st": "rev", "rec": "ladder", "name": ["래더 적합성 검사", "Ladder conformance checking", "ラダー適合性検査", "梯形图符合性检查"],
-     "steps": [["prereg", "", "done"], ["line", "2026-10-17", "done"], ["data", "2026-10-17", "done"], ["sub", "2026-10-26", "done"], ["received", "", "done"], ["review", "", "now"]]},
+     "steps": [["prereg", "", "done"], ["line", "2026-10-17", "done"], ["data", "2026-10-17", "done"], ["sub", "2026-10-26", "done"], ["resub", "2026-11-02", "done"], ["received", "", "done"], ["review", "", "now"]]},
     {"leaf": ["A", 0], "st": "pub", "rec": "maia-index", "name": ["MAIA 적용성 지수", "MAIA applicability index", "MAIA適用性指数", "MAIA适用性指数"],
      "steps": [["sub", "2026-09-19", "done"], ["revise", "", "done"], ["resub", "2026-11-15", "done"], ["review", "", "done"], ["accept", "2026-12-07", "done"], ["publish", "2026-12-14", "now"]]},
     {"leaf": ["A", 1], "st": "rev", "rec": "hari", "name": ["비보상 관문 계약", "Non-compensatory gate contract", "非補償ゲート契約", "非补偿门控契约"],
      "steps": [["sub", "2026-11-12", "done"], ["screen", "", "done"], ["review", "", "now"]]},
-    {"leaf": ["A", 3], "st": "sub", "rec": "maia2", "name": ["증거 결속 개발 계약 (MAIA 2.0)", "Evidence-bound development contract (MAIA 2.0)", "証拠結束型の開発契約（MAIA 2.0）", "证据绑定的开发契约（MAIA 2.0）"],
-     "steps": [["prepare", "", "done"], ["sub", "2026-12-14", "now"]]},
+    {"leaf": ["A", 3], "st": "editor", "rec": "maia2", "name": ["증거 결속 개발 계약 (MAIA 2.0)", "Evidence-bound development contract (MAIA 2.0)", "証拠結束型の開発契約（MAIA 2.0）", "证据绑定的开发契约（MAIA 2.0）"],
+     "steps": [["prepare", "", "done"], ["sub", "2026-12-14", "done"], ["editor", "", "now"]]},
+    {"leaf": ["A", 4], "st": "sub", "rec": "maia3", "name": ["MAIA 3.0 · 투고 전 기록과 심사 의견 92건 대조", "MAIA 3.0 · Tracing 92 review comments to pre-submission records", "MAIA 3.0・投稿前の記録と査読意見92件の照合", "MAIA 3.0 · 对照投稿前记录与92条评审意见"],
+     "steps": [["prepare", "", "done"], ["sub", "2026-12-19", "now"]]},
     {"leaf": ["C", 0], "st": "editor", "rec": "energy", "name": ["마이크로그리드 계층형 에너지 관리", "Microgrid energy management", "マイクログリッドの階層型エネルギー管理", "微电网分层能量管理"],
      "steps": [["sub", "2026-11-11", "done"], ["received", "", "done"], ["editor", "", "now"]]},
     {"leaf": ["B", 4], "st": "sub", "rec": "sttt", "name": ["래더 로그 모호성·관측 선택", "Ladder-log ambiguity and observation selection", "ラダーログの曖昧性・観測選択", "梯形图日志歧义与观测选择"],
@@ -59,10 +61,12 @@ const DATA=
      "steps": [["dev", "", "now"]]},
     {"leaf": ["C", 2], "st": "dev", "name": ["엣지 AI 부하 전력 계측", "Edge-AI load power measurement", "エッジAI負荷の電力計測", "边缘AI负荷电力测量"],
      "steps": [["dev", "", "now"]]},
-    {"leaf": ["C", 3], "st": "sub", "rec": "dc800v", "name": ["800 V 직류 배전 단락전류 계산 검증", "Short-circuit calculation check for 800 V DC distribution", "800 V直流配電の短絡電流計算の検証", "800 V直流配电短路电流计算验证"],
-     "steps": [["design", "", "done"], ["sub", "2026-12-06", "now"], ["measure", "", "next"]]},
-    {"leaf": ["C", 6], "st": "sub", "rec": "reactor", "name": ["전력계통 안정화 설비 대수 타당성 분석 · 전압표 기반", "Grid-stabilisation equipment sizing · voltage-table analysis", "電力系統安定化設備の台数妥当性分析・電圧表ベース", "电网稳定设备台数可行性分析 · 基于电压表"],
-     "steps": [["dev", "", "done"], ["sub", "2026-12-06", "now"]]},
+    {"leaf": ["C", 3], "st": "rev", "rec": "dc800v", "name": ["800 V 직류 배전 단락전류 계산 검증", "Short-circuit calculation check for 800 V DC distribution", "800 V直流配電の短絡電流計算の検証", "800 V直流配电短路电流计算验证"],
+     "steps": [["design", "", "done"], ["sub", "2026-12-06", "done"], ["review", "", "now"], ["measure", "", "next"]]},
+    {"leaf": ["C", 6], "st": "rev", "rec": "reactor", "name": ["전력계통 안정화 설비 대수 타당성 분석 · 전압표 기반", "Grid-stabilisation equipment sizing · voltage-table analysis", "電力系統安定化設備の台数妥当性分析・電圧表ベース", "电网稳定设备台数可行性分析 · 基于电压表"],
+     "steps": [["dev", "", "done"], ["sub", "2026-12-06", "done"], ["review", "", "now"]]},
+    {"leaf": ["C", 7], "st": "rev", "rec": "reactor-size", "name": ["분로리액터 1대 정지 시 최소 추가 용량", "Minimum additional capacity with one shunt reactor out", "分路リアクトル1台停止時の最小追加容量", "单台并联电抗器停运时的最小新增容量"],
+     "steps": [["prepare", "", "done"], ["sub", "2026-12-14", "done"], ["review", "", "now"]]},
     {"leaf": ["C", 4], "st": "dev", "name": ["실계통 데이터 기반 배전망 동적특성 해석", "Distribution-grid dynamics from field data", "実系統データに基づく配電網の動特性解析", "基于实际电网数据的配电网动态特性分析"],
      "steps": [["design", "", "now"]]},
     {"leaf": ["C", 5], "st": "dev", "name": ["분산자원 배전망 운전가능영역", "Operating envelope of a distribution grid", "分散電源を含む配電網の運転可能領域", "含分布式资源配电网的运行可行域"],
@@ -83,5 +87,5 @@ const DATA=
 }
 ;
 function freeze(x){Object.values(x).forEach(v=>{if(v&&typeof v==='object')freeze(v)});return Object.freeze(x)}
-window.PROGRESS=freeze({asof:'2026-12-12',steps:DATA.steps,projects:DATA.projects});
+window.PROGRESS=freeze({asof:'2026-12-19',steps:DATA.steps,projects:DATA.projects});
 })();
