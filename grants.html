@@ -44,7 +44,7 @@
 .dem .gr small{font-size:10.5px;margin-top:0;line-height:1.25}
 .s-sub,.s-ini,.s-loi{color:#9fb8d0;border-color:rgba(159,184,208,.5)}
 .s-rev{color:#c9a96e;border-color:rgba(201,169,110,.5)}
-.s-contract{color:#b7c9da;border-color:rgba(183,201,218,.55)}
+.s-active{color:#b7c9da;border-color:rgba(183,201,218,.55)}
 .s-sel{color:#d6bf86;border-color:rgba(214,191,134,.7);background:rgba(185,163,122,.12)}
 .s-pre{color:#8fae9a;border-color:rgba(143,174,154,.5)}
 @media (max-width:900px),(max-height:500px){
@@ -103,12 +103,12 @@ const GOV = [
     "BRL2027"
   ],
   [
-    "12/14",
+    "12/19",
     "KDI 예타·사업계획 적정성 검토 외부연구진",
     "KDI feasibility and project-plan review team",
-    "전력계통 안정화 설비 수요 분석 · 계통해석 완료 · 계약 절차 진행 중",
-    "Grid-stabilisation equipment demand · power-flow analysis completed · contracting in progress",
-    "contract",
+    "전력계통 안정화 설비 수요 분석 · 계약 체결 완료 · 계통해석 완료",
+    "Grid-stabilisation equipment demand · contract signed · power-flow analysis completed",
+    "active",
     "KDI-PREEVAL2026-2"
   ],
   [
@@ -309,7 +309,7 @@ const DEM = [
   ['12/10', '국가기술표준원 · 제품안전정책', 'KATS · product safety policy', '직류 전기용품의 절연협조', 'Insulation coordination for DC electrical equipment'],
   ['12/10', '국가기술표준원 · 표준정책', 'KATS · standards policy', 'IEC 표준의 KS 부합화 절차 개선 · 12/14 검토 예정 회신', 'Aligning KS with IEC standards · review planned per 14 Dec reply'],
 ];
-const ST = {"sub": ["제출 완료", "Submitted"], "ini": ["1차 제출", "Stage 1"], "loi": ["의향서", "LOI"], "pre": ["준비", "Preparing"], "draft": ["초안 작성", "Drafted"], "wait": ["회신 대기", "Awaiting reply"], "partner": ["기관 협의", "Partner talks"], "call": ["공고 대기", "Call pending"], "supp": ["보완 중", "Supplementing"], "sel": ["선정", "Selected"], "contract": ["계약 절차 중", "Contracting"], "measure": ["실측 중", "Measuring"], "plan": ["신청 예정", "Planned"]};
+const ST = {"sub": ["제출 완료", "Submitted"], "ini": ["1차 제출", "Stage 1"], "loi": ["의향서", "LOI"], "pre": ["준비", "Preparing"], "draft": ["초안 작성", "Drafted"], "wait": ["회신 대기", "Awaiting reply"], "partner": ["기관 협의", "Partner talks"], "call": ["공고 대기", "Call pending"], "supp": ["보완 중", "Supplementing"], "sel": ["선정", "Selected"], "active": ["연구 수행 중", "Research in progress"], "measure": ["실측 중", "Measuring"], "plan": ["신청 예정", "Planned"]};
 document.getElementById('govHead').outerHTML = '<div class="ck" data-ko="정부·공공 과제 ' + GOV.length + '건" data-en="GOVERNMENT AND PUBLIC · ' + GOV.length + '" data-ja="政府・公共の課題 ' + GOV.length + '件" data-zh="政府与公共项目 ' + GOV.length + '项">정부·공공 과제 ' + GOV.length + '건</div>';
 document.getElementById('prvHead').outerHTML = '<div class="ck" data-ko="민간·재단 과제 ' + PRV.length + '건" data-en="PRIVATE AND FOUNDATIONS · ' + PRV.length + '" data-ja="民間・財団の課題 ' + PRV.length + '件" data-zh="民间与基金会项目 ' + PRV.length + '项">민간·재단 과제 ' + PRV.length + '건</div>';
 document.getElementById('demHead').outerHTML = '<div class="ck" data-ko="기술수요조사 제출 ' + DEM.length + '건 · 2026" data-en="DEMAND SURVEYS SUBMITTED · ' + DEM.length + ' · 2026" data-ja="技術需要調査 提出 ' + DEM.length + '件 · 2026" data-zh="技术需求调查 已提交' + DEM.length + '项 · 2026">기술수요조사 제출 ' + DEM.length + '건 · 2026</div>';
@@ -321,7 +321,7 @@ document.getElementById('prvRows').innerHTML = PRV.map(row).join('') + '<div cla
 document.getElementById('demRows').innerHTML = DEM.map(r =>
   '<div class="gr"><span class="d">' + r[0] + '</span><div><b data-ko="' + r[1] + '" data-en="' + r[2] + '">' + r[1] + '</b><small data-ko="' + r[3] + '" data-en="' + r[4] + '">' + r[3] + '</small></div></div>').join('');
 </script>
-<script src="assets/i18n.js?v=20261219a"></script>
+<script src="assets/i18n.js?v=20261219b"></script>
 <script src="assets/site.js?v=20261208a"></script>
 </body>
 </html>

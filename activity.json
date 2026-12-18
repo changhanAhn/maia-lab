@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:35:48+09:00",
-  "content_updated_at": "2026-12-19T01:33:07+09:00",
-  "source_revision": "b627f11bcd97ace182e2b0bebfe553d8ed3993e4",
+  "generated_at": "2026-12-19T01:56:31+09:00",
+  "content_updated_at": "2026-12-19T01:55:08+09:00",
+  "source_revision": "9e9d04853df15de6dd0ac1b3bd565062f82dbcdb",
   "cards": [
     {
       "id": "inline",
@@ -851,26 +851,26 @@
         "KDI 预可研与项目计划适当性审查外部研究人员"
       ],
       "now": [
-        "계약 절차 중",
-        "Contracting",
-        "契約手続き中",
-        "合同手续办理中"
+        "연구 수행 중",
+        "Research in progress",
+        "研究実施中",
+        "研究进行中"
       ],
       "last": [
-        "계약 절차 착수",
-        "Contracting started",
-        "契約手続き開始",
-        "启动合同手续"
+        "계약 체결 확인",
+        "Signed contract confirmed",
+        "契約締結を確認",
+        "确认合同已签署"
       ],
       "next": [
-        "계약 진행 상황 확인 · 분석 결과 보고",
-        "Check contracting progress and report findings",
-        "契約状況を確認し分析結果を報告",
-        "确认合同进展并报告分析结果"
+        "수요 분석 및 중간보고 준비",
+        "Analyse demand and prepare the interim report",
+        "需要分析と中間報告の準備",
+        "进行需求分析并准备中期报告"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2",
-      "date": "2026-12-14",
-      "fingerprint": "34097fdbe243b713"
+      "date": "2026-12-19",
+      "fingerprint": "0ba45df738bebcc5"
     },
     {
       "id": "GRAIL-GENESIS-T8",
@@ -1529,6 +1529,23 @@
       "href": "record.html#inline"
     },
     {
+      "id": "KDI-PREEVAL2026-2",
+      "date": "2026-12-19",
+      "name": [
+        "KDI 예타·사업계획 적정성 검토 외부연구진",
+        "KDI feasibility and project-plan review team",
+        "KDI 予備妥当性・事業計画適正性検討 外部研究者",
+        "KDI 预可研与项目计划适当性审查外部研究人员"
+      ],
+      "text": [
+        "계약 체결 확인",
+        "Signed contract confirmed",
+        "契約締結を確認",
+        "确认合同已签署"
+      ],
+      "href": "grants.html#KDI-PREEVAL2026-2"
+    },
+    {
       "id": "SAMPURA-2027",
       "date": "2026-12-18",
       "name": [
@@ -1680,23 +1697,6 @@
         "已发表"
       ],
       "href": "record.html#maia-index"
-    },
-    {
-      "id": "KDI-PREEVAL2026-2",
-      "date": "2026-12-14",
-      "name": [
-        "KDI 예타·사업계획 적정성 검토 외부연구진",
-        "KDI feasibility and project-plan review team",
-        "KDI 予備妥当性・事業計画適正性検討 外部研究者",
-        "KDI 预可研与项目计划适当性审查外部研究人员"
-      ],
-      "text": [
-        "계약 절차 착수",
-        "Contracting started",
-        "契約手続き開始",
-        "启动合同手续"
-      ],
-      "href": "grants.html#KDI-PREEVAL2026-2"
     },
     {
       "id": "research-E-3",
@@ -2067,9 +2067,9 @@
     "research-E-3",
     "OPENAI-RAP2026"
   ],
-  "content_hash": "d8351b6c0ff9f273",
+  "content_hash": "e24020d135ac41db",
   "work": {
-    "collected_at": "2026-12-19T01:35:48+09:00",
+    "collected_at": "2026-12-19T01:56:31+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
@@ -2082,7 +2082,29 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-19T01:32:53+09:00"
+        "last_at": "2026-12-19T01:56:11+09:00"
+      },
+      {
+        "id": "kdi",
+        "name": [
+          "KDI 계통해석 프로그램 V7.8",
+          "KDI power-flow program V7.8",
+          "KDI 系統解析プログラム V7.8",
+          "KDI 电网潮流分析程序 V7.8"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-19T01:56:11+09:00"
+      },
+      {
+        "id": "grants",
+        "name": [
+          "정부·민간 과제",
+          "Public and private applications",
+          "政府・民間研究申請",
+          "政府与民间项目申请"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-19T01:56:11+09:00"
       },
       {
         "id": "inline",
@@ -2094,28 +2116,6 @@
         ],
         "pending": 0,
         "last_at": "2026-12-19T01:02:36+09:00"
-      },
-      {
-        "id": "grants",
-        "name": [
-          "정부·민간 과제",
-          "Public and private applications",
-          "政府・民間研究申請",
-          "政府与民间项目申请"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-18T21:53:45+09:00"
-      },
-      {
-        "id": "kdi",
-        "name": [
-          "KDI 계통해석 프로그램 V7.8",
-          "KDI power-flow program V7.8",
-          "KDI 系統解析プログラム V7.8",
-          "KDI 电网潮流分析程序 V7.8"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-18T09:41:15+09:00"
       },
       {
         "id": "maia",
@@ -2163,6 +2163,34 @@
       }
     ],
     "entries": [
+      {
+        "id": "e0e015b876113a18",
+        "at": "2026-12-19T01:56:11+09:00",
+        "topic": "kdi",
+        "kinds": [
+          "document"
+        ],
+        "files": 1
+      },
+      {
+        "id": "336a941cc5c080ab",
+        "at": "2026-12-19T01:56:11+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 8
+      },
+      {
+        "id": "25405e11835581fa",
+        "at": "2026-12-19T01:56:11+09:00",
+        "topic": "grants",
+        "kinds": [
+          "data"
+        ],
+        "files": 2
+      },
       {
         "id": "168d05c255b94325",
         "at": "2026-12-19T01:32:53+09:00",
@@ -2913,37 +2941,6 @@
           "document"
         ],
         "files": 8
-      },
-      {
-        "id": "a4de78619647ec49",
-        "at": "2026-12-15T10:20:11+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 7
-      },
-      {
-        "id": "7b0003d0da7d4775",
-        "at": "2026-12-15T10:05:51+09:00",
-        "topic": "runtime",
-        "kinds": [
-          "data",
-          "figure"
-        ],
-        "files": 57
-      },
-      {
-        "id": "22af0dcfabced602",
-        "at": "2026-12-15T10:02:32+09:00",
-        "topic": "inline",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 2
       }
     ],
     "pending_files": 0
