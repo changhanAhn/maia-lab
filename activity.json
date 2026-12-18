@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:56:31+09:00",
-  "content_updated_at": "2026-12-19T01:55:08+09:00",
-  "source_revision": "9e9d04853df15de6dd0ac1b3bd565062f82dbcdb",
+  "generated_at": "2026-12-19T02:05:14+09:00",
+  "content_updated_at": "2026-12-19T02:02:27+09:00",
+  "source_revision": "34e72cac6015cff80271d14e2eb0b541a53a807a",
   "cards": [
     {
       "id": "inline",
@@ -659,16 +659,16 @@
       "id": "research-E-2",
       "group": "research",
       "name": [
-        "중진공 재직자 PLC 교육",
-        "KOSME PLC training for workers",
-        "中小ベンチャー企業振興公団 在職者PLC研修",
-        "中小风险企业振兴公团在职人员PLC培训"
+        "중진공 PLC 연수",
+        "KOSME PLC training",
+        "KOSME PLC研修",
+        "KOSME PLC培训"
       ],
       "now": [
-        "예정",
-        "Scheduled",
-        "予定",
-        "计划中"
+        "일정 확정",
+        "Dates confirmed",
+        "日程確定",
+        "日期已定"
       ],
       "last": [
         "교육 실시",
@@ -677,14 +677,14 @@
         "已开课"
       ],
       "next": [
-        "PLC·센서 설비제어와 고장진단 · 2027.4.12~13, 9.2~3 예정",
-        "PLC and sensor control and troubleshooting · 12–13 Apr and 2–3 Sep 2027",
-        "PLC・センサー設備制御と故障診断・2027年4月12～13日、9月2～3日予定",
-        "PLC与传感器设备控制和故障诊断 · 预计2027年4月12至13日、9月2至3日"
+        "2027.4.12~13, 9.2~3",
+        "12–13 Apr & 2–3 Sep 2027",
+        "2027年4月12～13日・9月2～3日",
+        "2027年4月12–13日、9月2–3日"
       ],
       "href": "research-education.html",
       "date": "2026-11-19",
-      "fingerprint": "ead354f5aea7afc6"
+      "fingerprint": "9cd039c082c48dc6"
     },
     {
       "id": "research-E-3",
@@ -851,16 +851,16 @@
         "KDI 预可研与项目计划适当性审查外部研究人员"
       ],
       "now": [
-        "연구 수행 중",
+        "과제 수행 중",
         "Research in progress",
         "研究実施中",
         "研究进行中"
       ],
       "last": [
-        "계약 체결 확인",
-        "Signed contract confirmed",
-        "契約締結を確認",
-        "确认合同已签署"
+        "과제 수행 확인",
+        "Research status confirmed",
+        "研究実施を確認",
+        "确认项目正在开展"
       ],
       "next": [
         "수요 분석 및 중간보고 준비",
@@ -870,7 +870,7 @@
       ],
       "href": "grants.html#KDI-PREEVAL2026-2",
       "date": "2026-12-19",
-      "fingerprint": "0ba45df738bebcc5"
+      "fingerprint": "b238d06c23ecd050"
     },
     {
       "id": "GRAIL-GENESIS-T8",
@@ -1538,10 +1538,10 @@
         "KDI 预可研与项目计划适当性审查外部研究人员"
       ],
       "text": [
-        "계약 체결 확인",
-        "Signed contract confirmed",
-        "契約締結を確認",
-        "确认合同已签署"
+        "과제 수행 확인",
+        "Research status confirmed",
+        "研究実施を確認",
+        "确认项目正在开展"
       ],
       "href": "grants.html#KDI-PREEVAL2026-2"
     },
@@ -1770,10 +1770,10 @@
       "id": "research-E-2",
       "date": "2026-11-19",
       "name": [
-        "중진공 재직자 PLC 교육",
-        "KOSME PLC training for workers",
-        "中小ベンチャー企業振興公団 在職者PLC研修",
-        "中小风险企业振兴公团在职人员PLC培训"
+        "중진공 PLC 연수",
+        "KOSME PLC training",
+        "KOSME PLC研修",
+        "KOSME PLC培训"
       ],
       "text": [
         "교육 실시",
@@ -2067,9 +2067,9 @@
     "research-E-3",
     "OPENAI-RAP2026"
   ],
-  "content_hash": "e24020d135ac41db",
+  "content_hash": "01368c5821af9d14",
   "work": {
-    "collected_at": "2026-12-19T01:56:31+09:00",
+    "collected_at": "2026-12-19T02:05:14+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
@@ -2082,7 +2082,7 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-19T01:56:11+09:00"
+        "last_at": "2026-12-19T02:04:39+09:00"
       },
       {
         "id": "kdi",
@@ -2163,6 +2163,16 @@
       }
     ],
     "entries": [
+      {
+        "id": "c62e0c1e49f27aeb",
+        "at": "2026-12-19T02:04:39+09:00",
+        "topic": "web",
+        "kinds": [
+          "code",
+          "data"
+        ],
+        "files": 24
+      },
       {
         "id": "e0e015b876113a18",
         "at": "2026-12-19T01:56:11+09:00",
@@ -2931,16 +2941,6 @@
           "document"
         ],
         "files": 1
-      },
-      {
-        "id": "2534434caf179b97",
-        "at": "2026-12-15T10:25:22+09:00",
-        "topic": "kdi",
-        "kinds": [
-          "data",
-          "document"
-        ],
-        "files": 8
       }
     ],
     "pending_files": 0

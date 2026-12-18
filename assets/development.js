@@ -24,7 +24,7 @@ function validBoard(b){
  if(!w.entries.every(e=>e&&topicIds.has(e.topic)&&Number.isFinite(Date.parse(e.at))&&Array.isArray(e.kinds)&&e.kinds.length&&e.kinds.every(k=>['code','data','document','figure'].includes(k))&&Number.isInteger(e.files)&&e.files>0))return false;
  const ids=new Set();
  for(const c of b.cards){if(!c||typeof c.id!=='string'||ids.has(c.id)||!GROUPS[c.group]||c.group==='focus'
-  ||!['name','now','last'].every(k=>text(c[k]))||!safe(c.href)||typeof c.fingerprint!=='string')return false;ids.add(c.id)}
+  ||!['name','now','last','next'].every(k=>text(c[k]))||!safe(c.href)||typeof c.fingerprint!=='string')return false;ids.add(c.id)}
  if(new Set(b.focus).size!==b.focus.length||!b.focus.every(id=>ids.has(id)))return false;
  return b.events.every(e=>e&&ids.has(e.id)&&/^\d{4}-\d{2}-\d{2}$/.test(e.date)&&text(e.name)&&text(e.text)&&safe(e.href));
 }
@@ -87,7 +87,9 @@ function model(){
  function item(key){
   const id=key.slice(2);
   if(key[0]==='c'){const c=C.get(id);if(!c)return null;
-   return {key,id,card:true,name:tr(c.name),state:tr(c.now),meta:c.date?tr(T.logged)+c.date.slice(5).replace('-','.'):'',focus:F.has(id)}}
+   // Show both confirmed dates alongside the course name.
+   const training=id==='research-E-2';
+   return {key,id,card:true,name:tr(c.name)+(training?' · '+tr(c.next):''),state:tr(c.now),meta:!training&&c.date?tr(T.logged)+c.date.slice(5).replace('-','.'):'',focus:F.has(id)}}
   const t=TP.get(id);if(!t)return null;
   return {key,id,card:false,name:tr(t.name),meta:(t.last_at?hm(t.last_at):'')+(t.pending?(t.last_at?' · ':'')+T.editing(t.pending):''),hot:hot.has(id)};
  }
