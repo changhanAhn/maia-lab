@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:00:10+09:00",
+  "generated_at": "2026-12-20T22:00:08+09:00",
   "content_updated_at": "2026-12-19T02:02:27+09:00",
-  "source_revision": "01ee9e551aebfeb222190983838a956a303b049e",
+  "source_revision": "422d267030a457ad7a4a8b83f8d7ac294d5e510e",
   "cards": [
     {
       "id": "inline",
@@ -2069,10 +2069,21 @@
   ],
   "content_hash": "01368c5821af9d14",
   "work": {
-    "collected_at": "2026-12-19T22:00:10+09:00",
+    "collected_at": "2026-12-20T22:00:08+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
+      {
+        "id": "maia",
+        "name": [
+          "AI 업무분담 연구",
+          "AI task-allocation research",
+          "AI作業分担研究",
+          "AI任务分配研究"
+        ],
+        "pending": 0,
+        "last_at": "2026-12-20T21:58:28+09:00"
+      },
       {
         "id": "grants",
         "name": [
@@ -2083,17 +2094,6 @@
         ],
         "pending": 0,
         "last_at": "2026-12-19T13:54:00+09:00"
-      },
-      {
-        "id": "maia",
-        "name": [
-          "AI 업무분담 연구",
-          "AI task-allocation research",
-          "AI作業分担研究",
-          "AI任务分配研究"
-        ],
-        "pending": 0,
-        "last_at": "2026-12-19T13:29:28+09:00"
       },
       {
         "id": "web",
@@ -2163,6 +2163,15 @@
       }
     ],
     "entries": [
+      {
+        "id": "bd447bb32bbe8eec",
+        "at": "2026-12-20T21:58:28+09:00",
+        "topic": "maia",
+        "kinds": [
+          "document"
+        ],
+        "files": 2
+      },
       {
         "id": "5a0efb64185abfbb",
         "at": "2026-12-19T13:54:00+09:00",
@@ -2920,17 +2929,6 @@
           "document"
         ],
         "files": 1
-      },
-      {
-        "id": "7f8d4c2fddc66a0e",
-        "at": "2026-12-17T14:53:35+09:00",
-        "topic": "grants",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 5
       }
     ],
     "pending_files": 0
