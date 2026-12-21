@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T20:56:59+09:00",
-  "content_updated_at": "2026-12-21T20:56:59+09:00",
-  "source_revision": "e7869de23baa379ef49398ddf8c992f4d27fc8d4",
+  "generated_at": "2026-12-22T00:13:38+09:00",
+  "content_updated_at": "2026-12-22T00:10:00+09:00",
+  "source_revision": "0858e964de112dfe9bd8f3ce428f51bbb15bd6b1",
   "cards": [
     {
       "id": "inline",
@@ -101,10 +101,10 @@
       "id": "research-A-5",
       "group": "research",
       "name": [
-        "조선·해양 분야 · 설계 및 내부 개발 프로세스에 AI 도입",
-        "Shipbuilding and marine engineering · AI for design and internal development",
-        "造船・海洋分野の設計と社内開発プロセスへのAI導入",
-        "造船与海洋工程 · 在设计与内部开发流程中引入AI"
+        "한국선박기술 · 설계 및 내부 개발 프로세스에 AI 도입",
+        "KmsEmec · AI for design and internal development",
+        "KmsEmec・設計と社内開発プロセスへのAI導入",
+        "KmsEmec · 在设计与内部开发流程中引入AI"
       ],
       "now": [
         "검토 중",
@@ -126,7 +126,7 @@
       ],
       "href": "research-ai.html",
       "date": "",
-      "fingerprint": "d42afe31cefd651f"
+      "fingerprint": "6e22d5ac2d2ef7d4"
     },
     {
       "id": "maia-index",
@@ -2129,9 +2129,9 @@
     "research-E-3",
     "OPENAI-RAP2026"
   ],
-  "content_hash": "0d03c039aa44fe91",
+  "content_hash": "b1379cdf2d70b5b6",
   "work": {
-    "collected_at": "2026-12-21T20:56:59+09:00",
+    "collected_at": "2026-12-22T00:13:38+09:00",
     "period_days": 14,
     "scope": "versioned changes in public research topics",
     "topics": [
@@ -2144,7 +2144,7 @@
           "研究室网页"
         ],
         "pending": 0,
-        "last_at": "2026-12-21T20:56:36+09:00"
+        "last_at": "2026-12-22T00:11:44+09:00"
       },
       {
         "id": "kdi",
@@ -2225,6 +2225,24 @@
       }
     ],
     "entries": [
+      {
+        "id": "7a42a26d8c3733d6",
+        "at": "2026-12-22T00:11:44+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 1
+      },
+      {
+        "id": "85cdb7d0bb7fc80d",
+        "at": "2026-12-22T00:09:34+09:00",
+        "topic": "web",
+        "kinds": [
+          "code"
+        ],
+        "files": 11
+      },
       {
         "id": "36d5828836eb637e",
         "at": "2026-12-21T20:56:36+09:00",
@@ -2965,26 +2983,6 @@
       {
         "id": "d641585d177c1662",
         "at": "2026-12-18T19:39:32+09:00",
-        "topic": "maia",
-        "kinds": [
-          "document"
-        ],
-        "files": 2
-      },
-      {
-        "id": "0640537419327d16",
-        "at": "2026-12-18T15:44:28+09:00",
-        "topic": "maia",
-        "kinds": [
-          "code",
-          "data",
-          "document"
-        ],
-        "files": 6
-      },
-      {
-        "id": "cafc1e681bcd1522",
-        "at": "2026-12-18T15:30:38+09:00",
         "topic": "maia",
         "kinds": [
           "document"

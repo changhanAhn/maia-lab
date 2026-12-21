@@ -41,7 +41,7 @@ const DATA=
      "steps": [["data", "2026-10-11", "done"], ["sub", "2026-10-25", "done"], ["screen", "", "done"], ["review", "", "now"]]},
     {"leaf": ["B", 2], "st": "rev", "rec": "ladder", "name": ["래더 적합성 검사", "Ladder conformance checking", "ラダー適合性検査", "梯形图符合性检查"],
      "steps": [["prereg", "", "done"], ["line", "2026-10-17", "done"], ["data", "2026-10-17", "done"], ["sub", "2026-10-26", "done"], ["resub", "2026-11-02", "done"], ["received", "", "done"], ["review", "", "now"]]},
-    {"leaf": ["A", 5], "st": "assess", "name": ["조선·해양 분야 · 설계 및 내부 개발 프로세스에 AI 도입", "Shipbuilding and marine engineering · AI for design and internal development", "造船・海洋分野の設計と社内開発プロセスへのAI導入", "造船与海洋工程 · 在设计与内部开发流程中引入AI"],
+    {"leaf": ["A", 5], "st": "assess", "name": ["한국선박기술 · 설계 및 내부 개발 프로세스에 AI 도입", "KmsEmec · AI for design and internal development", "KmsEmec・設計と社内開発プロセスへのAI導入", "KmsEmec · 在设计与内部开发流程中引入AI"],
      "steps": [["assess", "", "now"]]},
     {"leaf": ["A", 0], "st": "pub", "rec": "maia-index", "name": ["MAIA 적용성 지수", "MAIA applicability index", "MAIA適用性指数", "MAIA适用性指数"],
      "steps": [["sub", "2026-09-19", "done"], ["revise", "", "done"], ["resub", "2026-11-15", "done"], ["review", "", "done"], ["accept", "2026-12-07", "done"], ["publish", "2026-12-14", "now"]]},
