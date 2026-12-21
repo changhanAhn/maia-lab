@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-published="2026-12-20" lang="ko">
+<html data-published="2026-12-21" lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -50,10 +50,21 @@
 .award svg{width:46px;height:46px;flex:none}
 .award b{display:block;font-family:var(--head);font-size:18px;font-weight:600;color:#ece8e1;letter-spacing:-.2px}
 .award span{display:block;font-size:12px;color:var(--mute);margin-top:3px}
-.kosme{border-top:1px solid var(--line);padding-top:12px;margin-top:8px}
+.side>.card{padding:13px 17px}
+.side .grants{flex:1;min-height:0;display:flex;flex-direction:column}
+.side .industry{--acc:#9fb8d0;flex:none}
+.side .training{--acc:#8fae9a;flex:none}
+.industry .g{margin-top:8px}
+.training .g{margin-top:8px}
+.training .g+.g{border-top:1px solid var(--line);padding-top:8px}
 .glist{display:flex;flex-direction:column;gap:0;margin-top:8px}
 .glist .g{flex:1 0 auto;max-height:80px;border-top:1px solid rgba(236,232,225,.07);padding:6px 0}
 .glist .g:first-child{border-top:0}
+@media (min-width:901px) and (min-height:501px){
+  .glist{scroll-snap-type:y proximity}
+  .glist .g{min-height:50%;max-height:none;scroll-snap-align:start}
+  html[lang="ko"] .glist .g{min-height:calc(100% / 3)}
+}
 .g{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;font-size:12.5px;font-weight:600;color:#e2e8f0}
 .g small{display:block;font-size:11px;color:var(--mute);font-weight:500}
 /* paper videos: English narration; captions in EN/KO/JA/ZH drawn by the page */
@@ -121,7 +132,7 @@
 
   <div class="head">
     <div class="ck" data-ko="실적" data-en="TRACK RECORD">실적</div>
-    <div class="h2" data-ko="<em>연구</em> 실적" data-en="<em>Research</em> record"><em>연구</em> 실적</div>
+    <div class="h2" data-ko="<em>연구</em> 실적과 대외 활동" data-en="<em>Research</em> and external activities" data-ja="<em>研究</em>実績と対外活動" data-zh="<em>研究</em>成果与对外活动"><em>연구</em> 실적과 대외 활동</div>
   </div>
 
   <div class="card papers rise">
@@ -156,18 +167,27 @@
   </div>
 
   <div class="side">
-    <div class="card rise" style="animation-delay:.16s;flex:1;min-height:0;display:flex;flex-direction:column">
-      <div class="ck"><a href="grants.html" data-ko="연구과제 · 2026 →" data-en="GRANTS · 2026 →">연구과제 · 2026 →</a></div>
-      <div class="glist">
+    <section class="card rise grants" aria-labelledby="grant-heading" style="animation-delay:.16s">
+      <div class="ck" id="grant-heading"><a href="grants.html" data-ko="연구과제·기술수요조사 →" data-en="GRANTS &amp; DEMAND SURVEYS →" data-ja="研究課題・技術需要調査 →" data-zh="科研项目与技术需求调查 →">연구과제·기술수요조사 →</a></div>
+      <div class="glist" tabindex="0" role="region" aria-labelledby="grant-heading">
         <div class="g"><div><span data-ko="KDI 예타·사업계획 적정성 검토 외부연구진" data-en="KDI feasibility and project-plan review team">KDI 예타·사업계획 적정성 검토 외부연구진</span><small data-ko="전력계통 안정화 설비 수요 분석" data-en="Grid-stabilisation equipment demand analysis">전력계통 안정화 설비 수요 분석</small></div><span class="pill s-active" data-ko="과제 수행 중" data-en="Research in progress">과제 수행 중</span></div>
+        <div class="g" data-grant="BRL2027"><div><a href="grants.html#BRL2027" data-ko="2027 기초연구실(BRL) · 교수 4인" data-en="2027 Basic Research Lab (BRL) · 4 professors">2027 기초연구실(BRL) · 교수 4인</a><small data-ko="배터리·GaN 전력반도체 잡음 연구" data-en="Noise in batteries and GaN power devices">배터리·GaN 전력반도체 잡음 연구</small></div><span class="pill s-pre" data-ko="공동 준비 중" data-en="Preparing jointly">공동 준비 중</span></div>
         <div class="g" data-grant="NRF2027"><div><span data-ko="NRF 2027 개인기초연구" data-en="NRF 2027 basic research">NRF 2027 개인기초연구</span><small data-ko="배전망 운전가능영역 · 연구책임자 제출(12/3) · 기관 승인 완료(12/8)" data-en="distribution-grid operating envelope · submitted by the PI (3 Dec) · institution approved (8 Dec)">배전망 운전가능영역 · 연구책임자 제출(12/3) · 기관 승인 완료(12/8)</small></div><span class="pill s-sub" data-ko="제출 완료" data-en="Submitted">제출 완료</span></div>
         <div class="g"><div><span data-ko="LG에너지솔루션 BIC-K" data-en="LG Energy Solution BIC-K">LG에너지솔루션 BIC-K</span><small data-ko="1,500 V급 LFP ESS 랙 직류 보호협조 · 접수 재개 및 새 마감일 안내 대기" data-en="DC protection coordination for 1,500 V LFP ESS racks · awaiting portal reopening and a new deadline">1,500 V급 LFP ESS 랙 직류 보호협조 · 접수 재개 및 새 마감일 안내 대기</small></div><span class="pill s-pre" data-ko="준비" data-en="Preparing">준비</span></div>
         <div class="g"><div data-ko="기술수요조사 11건 제출<small>KEIT 7 · 국방기술품질원 · KIRIA · 국가기술표준원 2</small>" data-en="Technology demand surveys submitted: 11<small>KEIT 7 · DTaQ · KIRIA · KATS 2</small>">기술수요조사 11건 제출<small>KEIT 7 · 국방기술품질원 · KIRIA · 국가기술표준원 2</small></div><span class="pill s-sub" data-ko="제출 완료" data-en="Submitted">제출 완료</span></div>
         <div class="g"><div data-ko="삼성미래기술육성사업 2027 상반기<small>촬영 조건 변화와 판정 유지 범위 · 표면 검사</small>" data-en="Samsung Science and Technology Foundation · 2027 H1<small>surface inspection as shooting conditions change</small>">삼성미래기술육성사업 2027 상반기<small>촬영 조건 변화와 판정 유지 범위 · 표면 검사</small></div><span class="pill s-sub" data-ko="제출 완료" data-en="Submitted">제출 완료</span></div>
         <div class="g"><div data-ko="해외 연구과제 8건 · 본제안 6 · 1차 제출 1 · 의향서 1<small>Foresight · Sentient · Mozilla 2 · Microsoft · Amazon · MIT Solve · Mazak</small>" data-en="8 overseas grants · 6 full proposals · 1 stage one · 1 letter of intent<small>Foresight · Sentient · Mozilla 2 · Microsoft · Amazon · MIT Solve · Mazak</small>">해외 연구과제 8건 · 본제안 6 · 1차 제출 1 · 의향서 1<small>Foresight · Sentient · Mozilla 2 · Microsoft · Amazon · MIT Solve · Mazak</small></div><span class="pill s-sub" data-ko="제출 완료" data-en="Submitted">제출 완료</span></div>
       </div>
-      <div class="g kosme" id="kosme"><div><a href="research-education.html" data-ko="중진공 대구경북연수원 · PLC 제어와 고장진단" data-en="KOSME Daegu–Gyeongbuk · PLC control and troubleshooting">중진공 대구경북연수원 · PLC 제어와 고장진단</a><small data-ko="2027년 4월 12~13일 · 9월 2~3일 · 회당 14시간" data-en="12–13 Apr & 2–3 Sep 2027 · 14 hours each">2027년 4월 12~13일 · 9월 2~3일 · 회당 14시간</small></div><span class="pill s-active" data-ko="일정 확정" data-en="Dates confirmed">일정 확정</span></div>
-    </div>
+    </section>
+    <section class="card rise industry" aria-labelledby="industry-heading" style="animation-delay:.18s">
+      <div class="ck" id="industry-heading"><a href="research-ai.html" data-ko="기업 AI 도입 검토 →" data-en="AI ADOPTION IN INDUSTRY →" data-ja="企業のAI導入検討 →" data-zh="企业AI应用评估 →">기업 AI 도입 검토 →</a></div>
+      <div class="g"><div><span data-ko="조선·해양 분야" data-en="Shipbuilding and marine engineering" data-ja="造船・海洋分野" data-zh="造船与海洋工程">조선·해양 분야</span><small data-ko="설계 및 내부 개발 프로세스에 AI 도입" data-en="AI for design and internal development processes" data-ja="設計と社内開発プロセスへのAI導入" data-zh="在设计与内部开发流程中引入AI">설계 및 내부 개발 프로세스에 AI 도입</small></div><span class="pill s-pre" data-ko="검토 중" data-en="Under consideration">검토 중</span></div>
+    </section>
+    <section class="card rise training" aria-labelledby="training-heading" style="animation-delay:.20s">
+      <div class="ck" id="training-heading"><a href="research-education.html" data-ko="대외 교육·강의 →" data-en="EXTERNAL TRAINING &amp; LECTURES →" data-ja="外部研修・講義 →" data-zh="对外培训与讲座 →">대외 교육·강의 →</a></div>
+      <div class="g" id="kosme"><div><a href="research-education.html" data-ko="중진공 대구경북연수원 · PLC 제어와 고장진단" data-en="KOSME Daegu–Gyeongbuk · PLC control and troubleshooting">중진공 대구경북연수원 · PLC 제어와 고장진단</a><small data-ko="2027년 4월 12~13일 · 9월 2~3일 · 회당 14시간" data-en="12–13 Apr & 2–3 Sep 2027 · 14 hours each">2027년 4월 12~13일 · 9월 2~3일 · 회당 14시간</small></div><span class="pill s-active" data-ko="일정 확정" data-en="Dates confirmed">일정 확정</span></div>
+      <div class="g" id="hyundai"><div><a href="research-education.html" data-ko="현대자동차 사외강의" data-en="Hyundai Motor guest lecture">현대자동차 사외강의</a><small data-ko="2027년 10월" data-en="October 2027" data-ja="2027年10月" data-zh="2027年10月">2027년 10월</small></div><span class="pill s-pre" data-ko="예정" data-en="Planned">예정</span></div>
+    </section>
   </div>
 
   <div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-labelledby="vtitle" hidden>
@@ -178,10 +198,10 @@
     </div>
   </div>
 
-  <div class="foot"><a href="index.html" data-ko="← 홈으로" data-en="← Home">← 홈으로</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 19일 기준" data-en="As of 19 December 2026" data-ja="2026年12月19日時点" data-zh="截至2026年12月19日">2026년 12월 20일 기준</span></div>
+  <div class="foot"><a href="index.html" data-ko="← 홈으로" data-en="← Home">← 홈으로</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 19일 기준" data-en="As of 19 December 2026" data-ja="2026年12月19日時点" data-zh="截至2026年12月19日">2026년 12월 21일 기준</span></div>
 
 </div></div>
-<script src="assets/i18n.js?v=20261219c"></script>
+<script src="assets/i18n.js?v=20261221a"></script>
 <script src="assets/site.js?v=20261208a"></script>
 <script>
 (function(){

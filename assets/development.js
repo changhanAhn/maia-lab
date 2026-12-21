@@ -34,18 +34,18 @@ function validBoard(b){
    research or paper card left out, so a new card gets a deliberate place. */
 const AREAS=[
  {id:'A',w:196,sub:['MAIA 지수 · 비보상 관문','MAIA index · gate contract','MAIA指数・非補償ゲート','MAIA指数 · 非补偿门控'],
-  tool:['t:maia','t:hari'],papers:['maia-index','hari','maia2','maia3']},
+  field:['c:research-A-5'],tool:['t:maia','t:hari'],papers:['maia-index','hari','maia2','maia3']},
  {id:'B',w:294,sub:['인라인·반복 검사 · 래더 · 시험 라인 · 스마트안경','Inline and repeat inspection · ladder · test line · smart glasses','インライン・反復検査・ラダー・試験ライン・スマートグラス','在线与重复检测 · 梯形图 · 试验线 · 智能眼镜'],
   field:['c:research-B-3'],tool:['t:ladder','t:runtime','t:inline','t:repeat','t:cellcontract','c:research-B-6'],meas:['c:AMAZON-ARA-FALL2026','t:amazon'],
   papers:['inline','repeat','ladder','sttt','cellcontract'],dataset:true},
  {id:'C',w:222,sub:['마이크로그리드 EMS · PV/ESS','Microgrid EMS · PV/ESS','マイクログリッドEMS・PV/ESS','微电网EMS · PV/ESS'],
-  tool:['t:kdi','t:energy','t:dcfault','c:research-C-3','c:research-C-4','c:research-C-5'],meas:['c:KDI-PREEVAL2026-2','c:research-C-1','c:research-C-2','c:research-C-6','c:research-C-7'],papers:['energy','dc800v','reactor','reactor-size']},
+  field:['c:BRL2027'],tool:['t:kdi','t:energy','t:dcfault','c:research-C-3','c:research-C-4','c:research-C-5'],meas:['c:KDI-PREEVAL2026-2','c:research-C-1','c:research-C-2','c:research-C-6','c:research-C-7'],papers:['energy','dc800v','reactor','reactor-size']},
  {id:'D',w:148,sub:['공정 이벤트 동기 전력','Event-synced power','工程イベント同期電力','工序事件同步电力'],tool:['c:research-D-0']},
- {id:'E',w:152,sub:['PLC · 비전 · 데이터 실습','PLC · vision · data','PLC・ビジョン・データ実習','PLC · 视觉 · 数据实训'],field:['c:research-E-0','c:research-E-2'],papers:['research-E-3','research-E-4','research-E-5']}
+ {id:'E',w:152,sub:['PLC · 비전 · 데이터 실습','PLC · vision · data','PLC・ビジョン・データ実習','PLC · 视觉 · 数据实训'],field:['c:research-E-0','c:research-E-2','c:research-E-6'],papers:['research-E-3','research-E-4','research-E-5']}
 ];
 const TOPIC_AREA={ladder:'B',inline:'B',repeat:'B',runtime:'B',amazon:'B',cellcontract:'B',maia:'A',hari:'A',energy:'C',dcfault:'C',kdi:'C'};
 const BANDS=[
- {id:'field',name:['현장·운영','On site','現場・運用','现场与运行'],sub:['설비·실습 운영','Equipment and classes in use','設備・実習の運用','设备与实训运行']},
+ {id:'field',name:['활동·계획','Activities','活動・計画','活动与计划'],sub:['협력·과제·교육','Industry, grants, training','連携・課題・教育','合作、项目与培训']},
  {id:'tool',name:['코드·도구','Code & tools','コード・ツール','代码与工具'],sub:['바뀌는 코드·자료','Code and data in change','更新中のコード・資料','修改中的代码与资料']},
  {id:'meas',name:['실측·분석','Measurement','実測・分析','实测与分析'],sub:['측정·해석 중','Measuring, analysing','計測・解析中','测量与分析中']},
  {id:'open',name:['성과·공개','Outputs','成果・公開','成果与公开'],sub:['논문·데이터·수상','Papers, data, awards','論文・データ・受賞','论文、数据与获奖']}
@@ -87,8 +87,8 @@ function model(){
  function item(key){
   const id=key.slice(2);
   if(key[0]==='c'){const c=C.get(id);if(!c)return null;
-   // Show both confirmed dates alongside the course name.
-   const training=id==='research-E-2';
+   // Training dates belong with the course. Its state distinguishes planned and confirmed.
+   const training=id==='research-E-2'||id==='research-E-6';
    return {key,id,card:true,name:tr(c.name)+(training?' · '+tr(c.next):''),state:tr(c.now),meta:!training&&c.date?tr(T.logged)+c.date.slice(5).replace('-','.'):'',focus:F.has(id)}}
   const t=TP.get(id);if(!t)return null;
   return {key,id,card:false,name:tr(t.name),meta:(t.last_at?hm(t.last_at):'')+(t.pending?(t.last_at?' · ':'')+T.editing(t.pending):''),hot:hot.has(id)};
@@ -237,7 +237,11 @@ function drawMap(m){
  tx(tr(T.changes),'band',{x:0,y:S+19},strip);
  if(m.lastDay){el('circle',{cx:4,cy:S+31,r:3.4,fill:'#b9a37a',class:'blip'},strip);tx(tr(T.latest)+m.lastDay,'meta',{x:13,y:S+35},strip)}
  const n=Math.max(1,m.topics.length),cw=(VW-X0-6*(n-1))/n;
- const names=m.topics.map(t=>wrap2(t.name,'nm',cw-12)),kinds=m.topics.map(t=>wrap2(t.kinds,'meta',cw-12));
+ const names=m.topics.map(t=>{
+  const lines=wrap2(t.name,'nm',cw-12);
+  if(t.id==='kdi'&&lines.some(s=>s.endsWith('…')))return ['KDI',t.name.split(' ').pop()];
+  return lines;
+ }),kinds=m.topics.map(t=>wrap2(t.kinds,'meta',cw-12));
  const dy=14*(Math.max(1,...names.map(x=>x.length))-1),dk=13*(Math.max(1,...kinds.map(x=>x.length))-1);
  let bottom=S+50+dy+dk;
  m.topics.forEach((t,i)=>{
