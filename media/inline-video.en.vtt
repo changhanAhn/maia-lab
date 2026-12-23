@@ -1,201 +1,165 @@
 WEBVTT
 
 1
-00:00:03.180 --> 00:00:05.560
-Two inspection engines.
+00:00:00.780 --> 00:00:04.120
+This inspection engine is almost six times faster
 
 2
-00:00:05.560 --> 00:00:09.220
-The same verdict on every comparable
-frame.
+00:00:04.120 --> 00:00:05.860
+than the one it replaces.
 
 3
-00:00:09.220 --> 00:00:11.550
-Both passed this defect.
+00:00:05.860 --> 00:00:08.640
+The two agree on every decision we replayed.
 
 4
-00:00:12.110 --> 00:00:15.310
-When an inspection engine on a production
-line is
+00:00:08.640 --> 00:00:11.790
+And both pass 7 of 14 defective cells.
 
 5
-00:00:15.310 --> 00:00:18.880
-replaced by a faster one, three questions
-follow.
+00:00:12.793 --> 00:00:15.713
+The station inspects both faces of a coin cell
 
 6
-00:00:19.450 --> 00:00:24.990
-On this coin-cell station, two cameras
-inspect the top and bottom faces.
+00:00:15.713 --> 00:00:17.253
+with two cameras.
 
 7
-00:00:24.990 --> 00:00:28.850
-The PLC keeps control: it latches the
-verdict and grants
+00:00:17.253 --> 00:00:19.153
+A PLC runs the line:
 
 8
-00:00:28.850 --> 00:00:32.540
-the tray move, and the PC may write only 4
-bits.
+00:00:19.153 --> 00:00:21.933
+it latches the verdict and grants the tray move.
 
 9
-00:00:33.110 --> 00:00:38.130
-The new engine changes 4 stages and keeps
-the decision model.
+00:00:21.933 --> 00:00:24.383
+The PC may write only four bits.
 
 10
-00:00:38.130 --> 00:00:42.310
-The main change replaces a
-singular-value-decomposition illumination
+00:00:25.447 --> 00:00:30.187
+The optimized engine replaces a singular-value-decomposition fit
 
 11
-00:00:42.310 --> 00:00:45.930
-fit with regularized normal equations.
+00:00:30.187 --> 00:00:32.537
+with regularized normal equations,
 
 12
-00:00:45.930 --> 00:00:51.170
-In an offline benchmark, the decision path
-drops from 4,542
+00:00:32.537 --> 00:00:35.927
+and reuses intermediate computations.
 
 13
-00:00:51.170 --> 00:00:55.110
-to 769 milliseconds per frame.
+00:00:35.927 --> 00:00:38.647
+Offline, the median processing time falls
 
 14
-00:00:55.680 --> 00:01:00.140
-The paper adds three things: latency seen
-through the PLC,
+00:00:38.647 --> 00:00:44.417
+from 4,542 to 769 milliseconds per frame.
 
 15
-00:01:00.140 --> 00:01:04.740
-with every started cycle accounted for;
-equivalence reported in layers,
+00:00:45.387 --> 00:00:48.547
+Do the two engines compute the same values?
 
 16
-00:01:04.740 --> 00:01:09.410
-with margins; and engine agreement kept
-apart from detection fitness.
+00:00:48.547 --> 00:00:51.927
+On 256 comparable image pairs,
 
 17
-00:01:09.980 --> 00:01:13.360
-Equivalence is checked in 3 layers.
+00:00:51.927 --> 00:00:56.417
+all eleven feature values are bit-identical in exactly half.
 
 18
-00:01:13.360 --> 00:01:18.140
-On 276 development frames, 256 pairs are
+00:00:56.417 --> 00:00:58.427
+So each score change is set against
 
 19
-00:01:18.140 --> 00:01:22.780
-comparable, and the feature bounds hold
-for only 3 of 11 features.
+00:00:58.427 --> 00:01:01.627
+the distance to the nearest decision threshold.
 
 20
-00:01:22.780 --> 00:01:26.080
-Yet all 256 pairs keep the same verdict
+00:01:01.627 --> 00:01:06.027
+On 66 archived images from cycles with an acquisition retry,
 
 21
-00:01:26.080 --> 00:01:29.710
-and the same driving feature, under both
-decision models.
+00:01:06.027 --> 00:01:09.527
+four scores changed, the largest by about one hundredth,
 
 22
-00:01:29.710 --> 00:01:34.050
-9 pairs lie closer to a threshold than the
-largest score change.
+00:01:09.527 --> 00:01:11.897
+and all 66 decisions agreed.
 
 23
-00:01:34.610 --> 00:01:37.630
-Can a failure become a pass?
+00:01:12.833 --> 00:01:15.633
+Can a recorded PASS be trusted?
 
 24
-00:01:37.630 --> 00:01:42.630
-Three failure classes were injected in
-software at the top view: a missing region
+00:01:15.633 --> 00:01:18.893
+We traced each write to its recorded source.
 
 25
-00:01:42.630 --> 00:01:47.250
-of interest, a decision exception, and a
-simulated camera time-out.
+00:01:18.893 --> 00:01:22.013
+Of 19 PASS commands in the traced cycles,
 
 26
-00:01:47.250 --> 00:01:50.490
-Each ended in a hold, with no verdict
-written.
+00:01:22.013 --> 00:01:26.213
+18 carried a demonstration marker or an operator override.
 
 27
-00:01:50.490 --> 00:01:55.080
-With one run per class, this shows the
-behaviour, not a failure rate.
+00:01:26.213 --> 00:01:28.253
+A PASS in the log does not show
 
 28
-00:01:55.650 --> 00:02:00.630
-How long does the verdict take, seen from
-the PC that polls the PLC?
+00:01:28.253 --> 00:01:30.023
+that the engine decided it.
 
 29
-00:02:00.630 --> 00:02:05.560
-In 20 valid cycles of one session, from
-conveyor stop to verdict latch:
+00:01:31.173 --> 00:01:33.013
+And on the line?
 
 30
-00:02:05.560 --> 00:02:09.620
-on the early-reject path, 22 to 54
-milliseconds,
+00:01:33.013 --> 00:01:36.993
+From the observed timer contact to the verdict latch,
 
 31
-00:02:09.620 --> 00:02:13.550
-which is the write and its latch, of the
-order of the polling gap.
+00:01:36.993 --> 00:01:41.893
+the median interval was 18 seconds over nine pilot transfers,
 
 32
-00:02:13.550 --> 00:02:16.940
-On the bottom-view path, a median of 18
-seconds,
+00:01:41.893 --> 00:01:43.853
+including robot handling.
 
 33
-00:02:16.940 --> 00:02:20.500
-a quarter of the PLC cycle, dominated by
-the robot transfer.
+00:01:43.853 --> 00:01:47.953
+Bottom-view inference occupied about 5% of that interval.
 
 34
-00:02:21.080 --> 00:02:24.380
-This does not establish detection fitness,
+00:01:47.953 --> 00:01:51.093
+Only the optimized engine ran in the measured blocks,
 
 35
-00:02:24.380 --> 00:02:27.690
-a failure rate, or the line effect of the
-old engine.
+00:01:51.093 --> 00:01:53.143
+so no line speedup is claimed.
 
 36
-00:02:28.250 --> 00:02:31.710
-No pass was written in the measured line
-runs, because the
+00:01:54.373 --> 00:01:58.573
+Finally, the shared verdict was checked against specimen labels.
 
 37
-00:02:31.710 --> 00:02:35.270
-deployed model judged every bottom view as
-defective.
+00:01:58.573 --> 00:02:01.953
+In the first round, both engines produced the same scores
 
 38
-00:02:35.270 --> 00:02:38.690
-Scored afterwards on 186 labeled face
+00:02:01.953 --> 00:02:03.693
+for all 60 valid faces,
 
 39
-00:02:38.690 --> 00:02:43.090
-acquisitions, with the bottom-view prior
-matched to the current optics,
+00:02:03.693 --> 00:02:07.503
+and passed 7 of 14 defective cells.
 
 40
-00:02:43.090 --> 00:02:47.150
-both engines agreed on every verdict, yet
-both passed 29
+00:02:07.503 --> 00:02:09.593
+In a historical analysis,
 
 41
-00:02:47.150 --> 00:02:50.690
-of 48 confirmed-defect face acquisitions.
-
-42
-00:02:50.690 --> 00:02:53.460
-Agreement does not establish detection
-fitness.
-
+00:02:09.593 --> 00:02:13.483
+29 of 48 defect-labelled face acquisitions passed.
