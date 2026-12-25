@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-published="2026-12-23" lang="ko">
+<html data-published="2026-12-26" lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -78,7 +78,7 @@
     <div class="rows" id="demRows"></div>
   </div>
 
-  <div class="foot"><a href="record.html" data-ko="← 실적" data-en="← Track record">← 실적</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 19일 기준" data-en="As of 19 December 2026" data-ja="2026年12月19日時点" data-zh="截至2026年12月19日">2026년 12월 23일 기준</span></div>
+  <div class="foot"><a href="record.html" data-ko="← 실적" data-en="← Track record">← 실적</a><span>Esc</span><span class="r" data-asof data-ko="2026년 12월 19일 기준" data-en="As of 19 December 2026" data-ja="2026年12月19日時点" data-zh="截至2026年12月19日">2026년 12월 26일 기준</span></div>
 
 </div></div>
 <script>
@@ -278,6 +278,15 @@ const PRV = [
 ];
 const SUP = [
   [
+    "12/22",
+    "Anthropic · AI for Science",
+    "Anthropic · AI for Science",
+    "코인셀 외관 검사 연구 · Claude 크레딧 최대 8,000달러 승인 · 12/23 1차 4,000달러 지급",
+    "Coin-cell inspection · Up to $8,000 in Claude credits approved · First $4,000 received on 23 Dec",
+    "sel",
+    "ANTHROPIC-AIS2026"
+  ],
+  [
     "10/28",
     "Google · Gemini Academic Program",
     "Google · Gemini Academic Program",
@@ -317,11 +326,11 @@ const row = r =>
   '<div class="gr" id="' + r[6] + '"><span class="d">' + r[0] + '</span><div><b data-ko="' + r[1] + '" data-en="' + r[2] + '">' + r[1] + '</b><small data-ko="' + r[3] + '" data-en="' + r[4] + '">' + r[3] + '</small></div>' +
   '<span class="pill s-' + r[5] + '" data-ko="' + ST[r[5]][0] + '" data-en="' + ST[r[5]][1] + '">' + ST[r[5]][0] + '</span></div>';
 document.getElementById('govRows').innerHTML = GOV.map(row).join('');
-document.getElementById('prvRows').innerHTML = PRV.map(row).join('') + '<div class="ck" data-ko="연구지원 · API 크레딧 ' + SUP.length + '건" data-en="Research support · ' + SUP.length + ' API-credit applications" data-ja="研究支援 · APIクレジット申請' + SUP.length + '件" data-zh="研究支持 · ' + SUP.length + '项API额度申请">연구지원 · API 크레딧 ' + SUP.length + '건</div>' + SUP.map(row).join('');
+document.getElementById('prvRows').innerHTML = PRV.map(row).join('') + '<div class="ck" data-ko="연구지원 · 사용 크레딧 ' + SUP.length + '건" data-en="Research support · ' + SUP.length + ' credit awards and applications" data-ja="研究支援 · 利用クレジット' + SUP.length + '件" data-zh="研究支持 · ' + SUP.length + '项使用额度支持与申请">연구지원 · 사용 크레딧 ' + SUP.length + '건</div>' + SUP.map(row).join('');
 document.getElementById('demRows').innerHTML = DEM.map(r =>
   '<div class="gr"><span class="d">' + r[0] + '</span><div><b data-ko="' + r[1] + '" data-en="' + r[2] + '">' + r[1] + '</b><small data-ko="' + r[3] + '" data-en="' + r[4] + '">' + r[3] + '</small></div></div>').join('');
 </script>
-<script src="assets/i18n.js?v=20261221a"></script>
+<script src="assets/i18n.js?v=20261226a"></script>
 <script src="assets/site.js?v=20261208a"></script>
 </body>
 </html>
