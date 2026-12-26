@@ -1,0 +1,23 @@
+.daylog-link{display:inline-flex;align-items:center;vertical-align:middle;margin-left:16px;padding:3px 12px;border:1px solid #847451;border-radius:20px;color:#ebd29b;letter-spacing:.02em;font-size:13px;font-weight:600;line-height:1.45;text-transform:none;white-space:nowrap;pointer-events:auto;position:relative;z-index:2}
+.daylog-link:hover,.daylog-link:focus-visible{background:#eed9ad;color:#13181e}
+dialog.daylog{margin:auto;box-sizing:border-box;padding:0;width:min(900px,94vw);max-width:94vw;height:min(84dvh,840px);max-height:90vh;color:#eeeae2;background:#11171e;border:1px solid #47473f;border-radius:14px;box-shadow:0 20px 80px #0008;overflow:hidden;text-align:left;letter-spacing:normal}
+.daylog[open]{display:flex;flex-direction:column}
+.daylog::backdrop{background:#060a0ed9}
+.daylog header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid #303942}
+.daylog h2{font-size:23px;font-weight:600;margin:0;letter-spacing:-.03em}
+.daylog-close{flex:none;width:40px;height:40px;line-height:1;color:inherit;font-size:27px;border-radius:50%;background:#202932;border:0;cursor:pointer}
+.daylog-body{padding:0 28px 28px;overflow:auto;overscroll-behavior:contain;min-height:0;flex:1;scrollbar-color:#656c72 #151d24}
+.daylog-caption{font-size:13px;color:#a6b4c1;margin:18px 0}
+.daylog section{display:grid;grid-template-columns:138px minmax(0,1fr);gap:12px;border-top:1px solid #39414a;padding:18px 0}
+.daylog h3{font:600 16px/1.5 var(--mono);margin:0;color:#e1c593}
+.daylog-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);gap:12px;color:#edf1f5;line-height:1.55;font-size:15px;text-decoration:none;overflow-wrap:anywhere;word-break:keep-all;padding:9px 0;border-bottom:1px solid #ffffff12}
+.daylog-entry:first-child{padding-top:0}
+.daylog-entry b{font-weight:550}
+.daylog-entry span{color:#b5c8d9}
+.daylog-entry:hover span,.daylog-entry:focus-visible span{color:#efcf94}
+.daylog summary{cursor:pointer;color:#d5bb89;font-size:14px;padding:10px 0}
+.daylog-detail{display:flex;gap:10px;justify-content:space-between;line-height:1.55;padding:5px 0;font-size:14px}
+.daylog-detail span:last-child{color:#a1b3c3;text-align:right}
+@media(max-width:800px){.daylog-link{font-size:12px;min-height:32px;margin-left:10px;padding:2px 9px}.daylog header{padding:10px 16px}.daylog h2{font-size:19px}.daylog-body{padding:0 16px 18px}.daylog section,.daylog-entry{grid-template-columns:1fr;gap:4px}.daylog-caption{font-size:12px}.daylog-detail{font-size:13px;flex-wrap:wrap}.daylog-entry{font-size:14px}}
+
+@media(min-width:901px){.head>.ck:has(.daylog-link){height:16px}.head>.ck .daylog-link{padding:2px 11px;font-size:12px}}

@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 const L=window.LAB, tr=a=>L.T(...a), $=id=>document.getElementById(id);
-const GROUPS={focus:['지금 주목할 일','Current focus','現在の重点','当前重点'],research:['연구·개발','Research & development','研究・開発','研究与开发'],papers:['논문','Papers','論文','论文'],grants:['연구과제','Applications','研究課題','科研项目'],support:['연구지원','Research support','研究支援','研究支持']};
+const GROUPS={competitions:['경진대회','Competitions','競技会','竞赛'],focus:['지금 주목할 일','Current focus','現在の重点','当前重点'],research:['연구·개발','Research & development','研究・開発','研究与开发'],papers:['논문','Papers','論文','论文'],grants:['연구과제','Applications','研究課題','科研项目'],support:['연구지원','Research support','研究支援','研究支持']};
 let board=null,boardFailed=false,loading=false;
 let P=window.PULSE,reloadFailed=false;
 const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
@@ -101,7 +101,7 @@ function model(){
  });
  const color=id=>{const a=areas.find(a=>a.id===TOPIC_AREA[id]);return a?a.c:'#8b877d'};
  const topics=w.topics.slice().sort((a,b)=>(Date.parse(b.last_at)||0)-(Date.parse(a.last_at)||0)).map(t=>({id:t.id,name:tr(t.name),c:color(t.id),
-  // entries hold the newest 80 changes only; an older topic keeps its time without the kinds
+  // Only the current reporting period has change details.
   time:t.last_at?hm(t.last_at):'',kinds:lastKinds.has(t.id)?lastKinds.get(t.id).kinds.map(k=>tr(KIND[k])).join(' · '):t.last_at?'':tr(T.noRecord),
   pending:t.pending,hot:hot.has(t.id)}));
  return {areas,topics,lastDay:latest?md(latest):''};

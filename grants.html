@@ -53,6 +53,7 @@
   .gov .gr,.dem .gr{flex:none;max-height:none}
 }
 </style>
+<link rel="stylesheet" href="assets/daily.css?v=20261226">
 </head>
 <body data-page="record" data-back="record.html">
 <div class="stage" id="stage"><div class="page" id="page">
@@ -132,13 +133,22 @@ const GOV = [
 ];
 const PRV = [
   [
-    "12/18",
+    "12/26",
     "Sampura Research",
     "Sampura Research",
     "AI 정렬 평가 데이터셋",
     "Datasets for AI alignment evaluation",
-    "pre",
+    "sub",
     "SAMPURA-2027"
+  ],
+  [
+    "12/25",
+    "Research Software Catalyst Fund",
+    "Research Software Catalyst Fund",
+    "연구 소프트웨어 탐색 과제",
+    "Exploratory research software proposal",
+    "sub",
+    "CATALYST-2026"
   ],
   [
     "12/18",
@@ -281,8 +291,8 @@ const SUP = [
     "12/22",
     "Anthropic · AI for Science",
     "Anthropic · AI for Science",
-    "코인셀 외관 검사 연구 · Claude 크레딧 최대 8,000달러 승인 · 12/23 1차 4,000달러 지급",
-    "Coin-cell inspection · Up to $8,000 in Claude credits approved · First $4,000 received on 23 Dec",
+    "코인셀 외관 검사 연구 · 12/23 Claude 사용 지원 시작",
+    "Coin-cell inspection · Claude credits received on 23 Dec",
     "sel",
     "ANTHROPIC-AIS2026"
   ],
@@ -330,7 +340,8 @@ document.getElementById('prvRows').innerHTML = PRV.map(row).join('') + '<div cla
 document.getElementById('demRows').innerHTML = DEM.map(r =>
   '<div class="gr"><span class="d">' + r[0] + '</span><div><b data-ko="' + r[1] + '" data-en="' + r[2] + '">' + r[1] + '</b><small data-ko="' + r[3] + '" data-en="' + r[4] + '">' + r[3] + '</small></div></div>').join('');
 </script>
-<script src="assets/i18n.js?v=20261226a"></script>
+<script src="assets/i18n.js?v=20261226b"></script>
 <script src="assets/site.js?v=20261208a"></script>
+<script src="assets/daily.js?v=20261226"></script>
 </body>
 </html>
